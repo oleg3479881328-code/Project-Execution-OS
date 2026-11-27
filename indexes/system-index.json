@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "4d2c2f6f309eb3fefbe1e226ab4c1fbdbfd8a2e1",
-  "generated_at": "2026-11-20T11:06:26-05:00",
+  "repository_commit": "7bed7d7d158178af51eeff651c1e262c8160494c",
+  "generated_at": "2026-11-27T16:55:24-05:00",
   "artifact_count": 635,
   "artifacts": [
     {
@@ -4678,15 +4678,16 @@
       "title": "Video Production Ready Solutions",
       "type": "domain-block-artifact",
       "domain": "video-production",
-      "status": "strong external execution donor / candidate ready solution; MIT license according to the repository.",
+      "status": "LOCAL-PROVEN for one owner-run authorized Shorts download on 2026-11-27. Colab executes yt-dlp/FFmpeg and uploads the verified MP4 directly to Drive using the authenticated Drive API; file size, checksum and destination parent are checked. No local bulk transfer or new server required. ChatGPT Drive metadata readback was successful. Automatic ChatGPT-to-Colab invocation, broader platform coverage and production reliability are not validated. Reuse the project textbook and frozen notebook; do not promote `media.download` to a packaged validated capability on this evidence alone.",
       "date": null,
-      "sha256": "4b984d40337f21c4a53a9a7c98abc2110bbf164c9de15209ec68da90c5a2b9bd",
+      "sha256": "5b4fdee5d531ad797c39f239a7d4dff7ab8c9e0f45ddfb20cdca7adc16175d17",
       "headings": [
         "Video Production Ready Solutions",
         "Purpose",
         "Core Rule",
         "Source Import / Download",
         "yt-dlp",
+        "Google Colab + yt-dlp + Drive API — manual cloud pilot",
         "Direct Upload / Local Import",
         "Video Processing",
         "ffmpeg",
@@ -10725,7 +10726,7 @@
       "domain": "ROUTER.md",
       "status": null,
       "date": null,
-      "sha256": "240f9c1049c135cc330e8e7fb76ed641133239d7ebb5c8d88ed4a54574117d64",
+      "sha256": "0c017c8da5bcd96a0de751ad85d03b1a959a58478104a61f9ddfa9d2fa4fab80",
       "headings": [
         "Projects Router",
         "Purpose",
