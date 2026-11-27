@@ -20,6 +20,12 @@ Use for:
 - obtaining metadata;
 - subtitle retrieval when available.
 
+### Google Colab + yt-dlp + Drive API — manual cloud pilot
+
+Status: LOCAL-PROVEN for one owner-run authorized Shorts download on 2026-11-27. Colab executes yt-dlp/FFmpeg and uploads the verified MP4 directly to Drive using the authenticated Drive API; file size, checksum and destination parent are checked. No local bulk transfer or new server required. ChatGPT Drive metadata readback was successful. Automatic ChatGPT-to-Colab invocation, broader platform coverage and production reliability are not validated. Reuse the project textbook and frozen notebook; do not promote `media.download` to a packaged validated capability on this evidence alone.
+
+Canonical project: [Google Colab — Media Automation](https://docs.google.com/document/d/1czVbEVqiN1fAK1_RwHkwYRDdAdT3nNiz/edit). Download only authorized media in compliance with platform rules.
+
 ### Direct Upload / Local Import
 
 Use when:
