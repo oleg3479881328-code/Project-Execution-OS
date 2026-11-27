@@ -18,6 +18,8 @@ A project may route onward through its own routers, registries, indexes, collect
 
 ## Registered Projects
 
+- Google Colab / Google Cobal / Colab Pro / Media Automation / video URL to Google Drive / cloud media execution -> [canonical Drive project entrypoint](https://docs.google.com/document/d/1czVbEVqiN1fAK1_RwHkwYRDdAdT3nNiz/edit)
+
 - AWS / AWS infrastructure / Olga Polo remote workstation -> `aws/PROJECT.md`
 - Green Apple / `20260516-green-apple` -> `20260516-green-apple/PROJECT.md`
 - AI Hands -> `ai-hands/PROJECT.md`
