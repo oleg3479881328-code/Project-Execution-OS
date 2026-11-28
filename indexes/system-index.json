@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "fd55f9c634e4551d4d313f1062cdf00b08d66fa4",
-  "generated_at": "2026-11-28T18:53:26-05:00",
+  "repository_commit": "67b37382a2d6ad3cfefefd86dc3682495d7cc7fa",
+  "generated_at": "2026-11-28T18:54:12-05:00",
   "artifact_count": 636,
   "artifacts": [
     {
@@ -8416,7 +8416,7 @@
       "domain": "knowledge:README.md",
       "status": null,
       "date": null,
-      "sha256": "fae6fa518502bb1d2ed72f7e4574e8dcd79147c24f84377853e14559e2c9b0e8",
+      "sha256": "3ce2d5973c23ef2980f404a2361e70b6a5b6cd13a8f19c1a8b0bcac427d0db45",
       "headings": [
         "Central Knowledge Library",
         "Purpose",
@@ -8424,7 +8424,8 @@
         "Review Before Active Reuse",
         "Useful Entry Categories",
         "Entry Content",
-        "Anti-Dump Rule"
+        "Anti-Dump Rule",
+        "Reviewed cross-project solutions"
       ]
     },
     {
@@ -10783,7 +10784,7 @@
       "domain": "ai-hands",
       "status": null,
       "date": null,
-      "sha256": "275d1fa68df4aca4b9f0ad20c06baea3cfb346cef9ff30d25711f6e890c42415",
+      "sha256": "586be811dc39573f6bf5184ea41b33ec45523b6bbeffbd5511586978a7f3d235",
       "headings": [
         "AI Hands",
         "Current workstream — read first (2026-11-28)",
@@ -10812,9 +10813,10 @@
       "domain": "ai-hands",
       "status": "two bounded native application smoke tests PASS (Blender and FFmpeg); ComfyUI health BLOCKED; no arbitrary project-file execution, production readiness, or unrestricted remote shell. Next safe action: confirm owner starts existing ComfyUI instance (not install a new one); verify its actual loopback endpoint; then separately run reviewed fixed native API health check and a known approved workflow before promoting ComfyUI. Do not repeat Blender/FFmpeg research. Temporary runner must be stopped with Ctrl+C after test review; stop not verified. For broader use, first establish independent workflow mutation/access controls and isolated execution account/VM; do not enable general-purpose remote execution, arbitrary code or unattended persistence. Preserve evidence in canonical storage and record every validation.",
       "date": null,
-      "sha256": "b483f14bdb2bd3c21b1a299c1280af0eba8938d54ea28541b73bd6a7259a4677",
+      "sha256": "35945f13c8e850a58ec9c7a120a3b0ec6857e417109cc613312df667c941a9f7",
       "headings": [
         "AI Hands — Project State",
+        "Critical verified knowledge — 2026-11-28",
         "2026-11-28 — ComfyUI installation inventory",
         "2026-11-28 — multi-application capability pilot",
         "Controller smoke test — PASS (2026-11-28)",
@@ -10871,9 +10873,10 @@
       "domain": "ai-hands",
       "status": "two bounded native application smoke tests PASS (Blender and FFmpeg); ComfyUI health BLOCKED; no arbitrary project-file execution, production readiness, or unrestricted remote shell. Next safe action: confirm owner starts existing ComfyUI instance (not install a new one); verify its actual loopback endpoint; then separately run reviewed fixed native API health check and a known approved workflow before promoting ComfyUI. Do not repeat Blender/FFmpeg research. Temporary runner must be stopped with Ctrl+C after test review; stop not verified. For broader use, first establish independent workflow mutation/access controls and isolated execution account/VM; do not enable general-purpose remote execution, arbitrary code or unattended persistence. Preserve evidence in canonical storage and record every validation.",
       "date": null,
-      "sha256": "fa676e5c1a2681655f4722d77930d88cfec8a13a17bf2fd2bab98b84e323631f",
+      "sha256": "f092b20271526d5aa97cde85f8cf12f7ec2032db7afe6a8c561de9b00701945c",
       "headings": [
         "AI Hands — Latest Log",
+        "2026-11-28 — Central knowledge preservation",
         "2026-11-28 — ComfyUI installation inventory",
         "2026-11-28 — multi-application capability pilot",
         "Controller smoke test — PASS (2026-11-28)",
@@ -12000,7 +12003,7 @@
       "domain": "soft",
       "status": null,
       "date": null,
-      "sha256": "7b7db81d4327e9bade9eff8b5b26a74051a040ecc808bcf940e1859af68c490f",
+      "sha256": "16b0b69f49246b112e34a66bc818bf4bd474d1e28de1bb9aacfdbbd58aa4f834",
       "headings": [
         "SOFT — PROJECT.md",
         "Project",
@@ -12014,6 +12017,7 @@
         "Current Focus",
         "Next Practical Step",
         "Key Decisions And Constraints",
+        "Shared local execution route — 2026-11-28",
         "Read Next"
       ]
     },
