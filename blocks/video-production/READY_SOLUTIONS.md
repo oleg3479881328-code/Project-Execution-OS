@@ -26,6 +26,8 @@ Status: LOCAL-PROVEN for one owner-run authorized Shorts download on 2026-11-27.
 
 Canonical project: [Google Colab — Media Automation](https://docs.google.com/document/d/1czVbEVqiN1fAK1_RwHkwYRDdAdT3nNiz/edit). Download only authorized media in compliance with platform rules.
 
+**2026-11-28 update — owner-run PASS:** [Universal Video Downloader Auto Stop v1.1](https://colab.research.google.com/drive/1JqpDxENA-fEGC3BXNJ4MOjKf7OFbCnTD) is the current reusable manual downloader. Two editable fields (video URL including Markdown, Drive folder URL/ID); default Download video test folder. Real Shorts result [MP4](https://drive.google.com/file/d/1KlDEJfHMitcByow3knUQcP1BAowzvf29/view), 59.05 s and 36,435,037 bytes; independent Drive metadata confirmed correct size, MIME and parent. CPU only; native `runtime.unassign()` is invoked after success/error per latest owner requirement; actual VM release/compute-unit cessation not independently confirmed. Autonomous invocation and wider platform coverage remain unvalidated. Reuse current [project textbook](https://drive.google.com/file/d/1Y_x-bx6NQGjOJeqfhjoELuUM_1zKqCdi/view) and [state](https://drive.google.com/file/d/1P9LlpcDmJ5Z_7yY1d5ymh8TBQVg3bsnc/view). Colab is a supporting download/oversized-media preparation resource, not the default editing engine.
+
 ### Direct Upload / Local Import
 
 Use when:
