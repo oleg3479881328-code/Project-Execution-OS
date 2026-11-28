@@ -2,7 +2,7 @@
 
 ## Current workstream — read first (2026-11-28)
 
-Owner approved a deterministic no-second-model route: ordinary ChatGPT Plus → private GitHub repository → official Windows runner → Blender native CLI/bpy. Codex only for one-time setup. It is a candidate, not yet validated; earlier local-model MVP below is historical for this workstream. Do not restart Cline/Ollama research or setup to continue this route. Start with [PROJECT_STATE.md](PROJECT_STATE.md) and [latest log](logs/latest.md); they carry the current handoff, safety boundaries, test and next action. No unrestricted local command execution is approved.
+Owner approved a deterministic no-second-model route: ordinary ChatGPT Plus → private GitHub repository → official Windows runner → Blender native CLI/bpy. Codex only for one-time setup. The bounded route is verified for Blender, FFmpeg and read-only software inventory; general-purpose execution remains a candidate. [AI-HANDS-LOCAL-EXEC-001 — reviewed central knowledge](https://github.com/oleg3479881328-code/Project-Execution-OS/blob/main/knowledge-library/verified-technical-solutions/chatgpt-plus-local-execution-via-github-runner.md) is the durable reusable method. Earlier local-model MVP below is historical for this workstream. Do not restart Cline/Ollama research or setup to continue this route. Start with [PROJECT_STATE.md](PROJECT_STATE.md) and [latest log](logs/latest.md); they carry the current handoff, safety boundaries, test and next action. No unrestricted local command execution is approved.
 
 ## Project
 
