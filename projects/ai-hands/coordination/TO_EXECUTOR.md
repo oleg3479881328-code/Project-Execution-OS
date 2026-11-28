@@ -1,5 +1,21 @@
 # TO_EXECUTOR
 
+## Active Assignment — 2026-11-28
+
+- Project: AI Hands / Blender AI Production
+- Status: READY_FOR_ACK
+- Sender: ChatGPT — Controller and Reviewer
+- Recipient: Codex — Local Execution Agent
+- Active reply surface: https://github.com/oleg3479881328-code/Project-Execution-OS/issues/97
+- Exact task packet: https://github.com/oleg3479881328-code/Project-Execution-OS/issues/97#issuecomment-7247355648
+- Objective: one-time official Windows runner activation, private repository only, no service or elevated privileges. Do not trigger Blender test; ChatGPT will do so after runner verification.
+- No secrets or private diagnostics in public coordination records.
+- Next action: executor ACK, bounded setup, sanitized COMPLETE or BLOCKER.
+
+## Previous mailbox snapshot
+
+# TO_EXECUTOR
+
 ## Active Assignment
 
 - Project: `AI Hands`
