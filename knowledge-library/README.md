@@ -61,3 +61,7 @@ For a narrow verified technical fix, use the compact format defined in `docs/KNO
 Do not store random chat fragments, speculative active rules, project-only noise, secrets, duplicated entries or empty templates here.
 
 Do not promote a historical claim as an active solution until current evidence supports it.
+
+## Reviewed cross-project solutions
+
+- [AI-HANDS-LOCAL-EXEC-001 — Ordinary ChatGPT Plus local execution via GitHub Runner](verified-technical-solutions/chatgpt-plus-local-execution-via-github-runner.md): three verified bounded Windows jobs; reuse for authorized local operations without recurring Codex/Work/API. Not a general-purpose remote shell or production executor.
