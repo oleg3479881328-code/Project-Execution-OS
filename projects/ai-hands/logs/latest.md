@@ -1,5 +1,11 @@
 # AI Hands — Latest Log
 
+## 2026-11-28 — Central knowledge preservation
+
+At owner's explicit request, captured and reviewed [AI-HANDS-LOCAL-EXEC-001](https://github.com/oleg3479881328-code/Project-Execution-OS/blob/main/knowledge-library/verified-technical-solutions/chatgpt-plus-local-execution-via-github-runner.md) in PEOS central knowledge library. Re-read three exact Actions run records and matching job log result markers; preserved identifiers and result data independently of transient logs. Updated entrypoint and state to distinguish verified bounded execution from unverified broad control. Binary evidence Drive transfer still unresolved. No runtime change made.
+
+---
+
 ## 2026-11-28 — ComfyUI installation inventory
 
 Owner requested direct read-only check on Windows via AI Hands. Fixed private workflow [inventory](https://github.com/oleg3479881328-code/AI-Hands-Runner/blob/comfyui-inventory-v1/.github/workflows/comfyui-inventory.yml), blob 0b231d68d3a52712b87237539b0bd5799a1f7d7a; trigger 6b1232c9cf48d97c460c24173ecc2457fd9caaad. [Run](https://github.com/oleg3479881328-code/AI-Hands-Runner/actions/runs/46203418378), job 141160534386, completed success on AI-Hands-Windows. Verified logs: project portable directory exists, but run_nvidia_gpu.bat, ComfyUI/main.py, python_embeded/python.exe absent; standard desktop executable paths and two additional known portable paths absent; Start menu and uninstall registry NOT_FOUND; default loopback API UNAVAILABLE. No recursive disk scan, installation, download, application launch or file modification on Windows performed by inventory. This is a scoped negative finding, not proof of absence everywhere. Previous installation handoff in AI-Coordination-Hub Issue #9 had no completion report. Likely incomplete portable installation. Next decision: owner approval for official installation/recovery if needed, respecting existing project and avoiding duplicate installations or overwriting existing files. Stop temporary runner after review; stop not verified.
