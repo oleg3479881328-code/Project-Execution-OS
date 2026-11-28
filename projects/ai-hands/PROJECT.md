@@ -1,5 +1,9 @@
 # AI Hands
 
+## Current workstream — read first (2026-11-28)
+
+Owner approved a deterministic no-second-model route: ordinary ChatGPT Plus → private GitHub repository → official Windows runner → Blender native CLI/bpy. Codex only for one-time setup. It is a candidate, not yet validated; earlier local-model MVP below is historical for this workstream. Do not restart Cline/Ollama research or setup to continue this route. Start with [PROJECT_STATE.md](PROJECT_STATE.md) and [latest log](logs/latest.md); they carry the current handoff, safety boundaries, test and next action. No unrestricted local command execution is approved.
+
 ## Project
 
 - Name: `AI Hands`
