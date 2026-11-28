@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "6667d9a4a6277c4d3eeec350b2de546b21bc3114",
-  "generated_at": "2026-11-28T18:49:48-05:00",
-  "artifact_count": 635,
+  "repository_commit": "fd55f9c634e4551d4d313f1062cdf00b08d66fa4",
+  "generated_at": "2026-11-28T18:53:26-05:00",
+  "artifact_count": 636,
   "artifacts": [
     {
       "path": "AGENTS.md",
@@ -9048,6 +9048,24 @@
         "Architecture boundary",
         "License note",
         "Maintenance rule"
+      ]
+    },
+    {
+      "path": "knowledge-library/verified-technical-solutions/chatgpt-plus-local-execution-via-github-runner.md",
+      "title": "AI Hands — ChatGPT Plus local execution via GitHub Actions Runner",
+      "type": "knowledge-entry",
+      "domain": "knowledge:verified-technical-solutions",
+      "status": null,
+      "date": null,
+      "sha256": "f6a9b9ee74152c7d0112e7d51d9ddffe13501aa400134790de6b3671c78894be",
+      "headings": [
+        "AI Hands — ChatGPT Plus local execution via GitHub Actions Runner",
+        "Core finding (RU / EN)",
+        "Reusable architecture",
+        "Source evidence — three actual runs",
+        "Implementation and continuity pointers",
+        "Reuse and safety boundary",
+        "Do not repeat"
       ]
     },
     {
