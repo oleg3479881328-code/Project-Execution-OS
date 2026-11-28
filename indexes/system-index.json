@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "b655db69bd1f545a9b6d380d5701634872e3ec1e",
-  "generated_at": "2026-11-28T18:37:23-05:00",
+  "repository_commit": "d943dc111d81a3c10305f7830ee74acb279ce56f",
+  "generated_at": "2026-11-28T18:39:05-05:00",
   "artifact_count": 635,
   "artifacts": [
     {
@@ -10794,9 +10794,10 @@
       "domain": "ai-hands",
       "status": null,
       "date": null,
-      "sha256": "944600001a0b7a3ef5a1081eac06b6d9c53ce984ee749f0f3070d619a4ede2fe",
+      "sha256": "0fced922965d275b06f6b43fe483f56005a89e64e0913578cf412f0ed47d97e0",
       "headings": [
         "AI Hands — Project State",
+        "Controller smoke test — PASS (2026-11-28)",
         "State Snapshot",
         "Owner-approved decision — 2026-11-28",
         "Verified current state",
@@ -10805,7 +10806,7 @@
         "Security / stop boundaries",
         "Previous work / do not restart",
         "Controller-triggered test — 2026-11-28",
-        "Pending / next safe action",
+        "Historical pre-completion actions (superseded by PASS above)",
         "Preservation rule"
       ]
     },
@@ -10850,9 +10851,10 @@
       "domain": "ai-hands",
       "status": null,
       "date": null,
-      "sha256": "00817f1ad6d36f65c92ee0e48c0006aa5872c741c050155904c4786522ef508f",
+      "sha256": "1f702b67058bc397c5a470112b502d24926a6dee8d9208c938ce0a61f1abd309",
       "headings": [
         "AI Hands — Latest Log",
+        "Controller smoke test — PASS (2026-11-28)",
         "2026-11-28 — Codex runner setup complete",
         "2026-08-02 — Project bootstrap",
         "Request",
@@ -11009,9 +11011,10 @@
       "domain": "blender-ai-production",
       "status": null,
       "date": null,
-      "sha256": "5c5fa2e27bdf21ff397fef9168d1b78fc163fc1646ce660f46f665c5a0b19e05",
+      "sha256": "1744ce38e539afa232360346f395fbb89cffcab67088edc57268c0c90a3e0934",
       "headings": [
         "Blender AI Production — PROJECT_STATE.md",
+        "Controller smoke test — PASS (2026-11-28)",
         "Current execution priority — 2026-11-28",
         "Status",
         "Current Objective",
@@ -11047,9 +11050,10 @@
       "domain": "blender-ai-production",
       "status": null,
       "date": null,
-      "sha256": "f04bbc686482051d63012a1a1aa1afa5483526d4a0bd773f869ab3ebb2800137",
+      "sha256": "097694016725335c5efefbb12d45106311b4a54a3c4d59dd82760f5ebfe0a32f",
       "headings": [
         "Blender AI Production — latest log",
+        "Controller smoke test — PASS (2026-11-28)",
         "2026-11-28 — ChatGPT Plus direct deterministic execution candidate",
         "2026-09-12 — Deep GitHub donor sweep + architecture refinement",
         "Owner intent",
