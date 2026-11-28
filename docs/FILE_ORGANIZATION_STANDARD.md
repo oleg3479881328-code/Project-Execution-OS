@@ -67,6 +67,12 @@ Storage routing:
 
 The executor should perform this persistence step proactively. The owner should not need to say “save this to Drive” each time.
 
+## Google Drive First — Owner reaffirmation 2026-11-28
+
+Mandatory across new chats, agents and projects: save all valuable deliverables and working materials needed for future reuse to the correct Google Drive folder proactively. For media this includes final videos, full-quality masters, useful derivative clips, editable timelines, manifests, QA reports and reproducibility packages. ChatGPT file storage and runtime workspaces are temporary processing/staging only, not the delivery or archive destination. Do not substitute a sandbox download link for durable Drive delivery. Before reporting delivery complete, verify Drive file ID, destination parent, size and available integrity evidence; provide a direct Drive link. After verified persistence, release temporary runtime resources and clean up regenerable working copies when safe and supported; do not delete original user files or unverified unique outputs. GitHub canonical source code and standards retain their existing authority.
+
+For oversized outputs, check the actual input and output connector limits separately before rendering/upload. On 2026-11-28, a 218,939,536-byte master could not be uploaded in one file through the ChatGPT Drive connector (100 MiB outgoing limit) or the mounted file library. Do not silently reduce quality or call a smaller preview the master. Use an existing supported cloud route for intact delivery where available; if blocked, explicitly report the limitation and preserve a recoverable byte-exact archive with ordered parts and checksum manifest when appropriate, clearly distinguishing it from a playable single MP4. Do not repeatedly retry a confirmed size-limit failure. For video-specific delivery and QA follow [AI VIDEO EDITING — UNIVERSAL WORKFLOW](https://docs.google.com/document/d/1cwHf8H7_f9OrZYoAyWjkZ-Dv_aKw2ijREIIH_VgqQIA/edit).
+
 ## Canonical Placement Rules
 
 1. Keep all files belonging to one project inside that project's folder tree.
