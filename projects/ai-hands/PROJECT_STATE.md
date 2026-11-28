@@ -4,8 +4,8 @@
 
 - Updated: 2026-11-28
 - Status: active; current workstream: ordinary ChatGPT-controlled deterministic local execution.
-- Phase: runner ready; controller-triggered fixed Blender smoke test pending.
-- Health: runner registration and readiness verified; end-to-end Blender smoke test pending.
+- Phase: controller-triggered fixed Blender smoke test in progress.
+- Health: controller trigger verified; Actions run in progress; final acceptance pending.
 
 ## Owner-approved decision — 2026-11-28
 
@@ -55,9 +55,16 @@ A self-hosted runner executes repository workflows with its local account permis
 - Existing research and Blender production architecture: ../blender-ai-production/PROJECT.md and PROJECT_STATE.md.
 - Do not recreate repo, workflow, template, or repeat donor research without a concrete blocker. GitHub workflow code is canonical in private execution repo; this state is the canonical continuation pointer.
 
+## Controller-triggered test — 2026-11-28
+
+- Ordinary ChatGPT created the sole fixed trigger file on the approved branch: commit `e0c01131f259256705082b4d293142e1654bf484`.
+- Actions run: https://github.com/oleg3479881328-code/AI-Hands-Runner/actions/runs/46202455718 ; job `141157509173`.
+- Controller readback confirmed private repository, exact workflow blob, and initial branch diff limited to fixed workflow; runner online/idle was reported by Codex, not independently queried (runner-list endpoint unavailable through connector).
+- GitHub reported run in progress, setup completed successfully, fixed Blender step running. Acceptance still pending.
+
 ## Pending / next safe action
 
-1. Ordinary ChatGPT, not Codex, creates only `jobs/blender-smoke-trigger.txt` on `blender-runner-test` through the approved GitHub path.
+1. Trigger already created; do not create a duplicate. Inspect the existing run linked above.
 2. Verify the resulting fixed workflow run, exact run URL, `result.json`, nonempty `smoke.blend` and `preview.png`, and visual output where the connector permits; report binary-artifact limitations honestly.
 3. Record acceptance or the specific failure, then stop the temporary foreground runner with `Ctrl+C` after review.
 4. Preserve accepted evidence and only then consider a separate bounded reusable mechanism under Existing Solution First.
