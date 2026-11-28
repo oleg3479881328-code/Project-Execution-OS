@@ -1,15 +1,17 @@
 # AI Hands — Latest Log
 
-## 2026-11-28 — Codex runner setup started
+## 2026-11-28 — Codex runner setup complete
 
-Owner-approved handoff is active in Issue #97 for one-time setup of the official Windows x64 self-hosted runner in the private `AI-Hands-Runner` repository.
+Owner-approved one-time runner activation is complete for the private `AI-Hands-Runner` repository.
 
-- Exact handoff retrieved through GitHub CLI from comment https://github.com/oleg3479881328-code/Project-Execution-OS/issues/97#issuecomment-7247355648.
-- Signed ACK posted at https://github.com/oleg3479881328-code/Project-Execution-OS/issues/97#issuecomment-7247396801.
-- Read-only gates verified: Windows 11 x64; non-administrator process; PowerShell 7.6.9; Blender 5.2.1 LTS at the approved machine installation; target repository private with owner-only collaborator access; Actions enabled.
-- Fixed workflow blob remains `4926d343f65eeaa8b65edb9897ceb7a7969d7841` on `blender-runner-test`; no trigger file and no workflow runs are present; no runner is registered.
-- Official `actions/runner` Windows x64 release `v2.338.2` and published SHA-256 were verified. Local runner installation folder is absent; registration and foreground launch remain pending.
-- Next automatic action: download the official package to the dedicated per-user folder, verify SHA-256 before extraction, configure only the named private repository with a fresh short-lived token, and start the visible no-service runner. No test trigger will be created.
+- Exact handoff: https://github.com/oleg3479881328-code/Project-Execution-OS/issues/97#issuecomment-7247355648
+- Signed ACK: https://github.com/oleg3479881328-code/Project-Execution-OS/issues/97#issuecomment-7247396801
+- Progress heartbeat: https://github.com/oleg3479881328-code/Project-Execution-OS/issues/97#issuecomment-7247513086
+- Signed COMPLETE report: https://github.com/oleg3479881328-code/Project-Execution-OS/issues/97#issuecomment-7247517931
+- Official runner v2.338.2 package SHA-256 verified: `a1f17aa987fc8158bc7521d284912267a0d01b7c2c4684b33c86783b5e8221cc`.
+- `AI-Hands-Windows` is online and idle with labels `self-hosted`, `Windows`, `X64`, `ai-hands-blender`; visible listener diagnostics show `Listening for Jobs`.
+- Verified Windows x64, non-administrator process, PowerShell 7.6.9, Blender 5.2.1 LTS, private owner-only target repository, no service, unchanged workflow blob `4926d343f65eeaa8b65edb9897ceb7a7969d7841`, no trigger file, and zero workflow runs.
+- Runner console remains open for the controller-triggered fixed Blender smoke test. No end-to-end test was run by Codex.
 
 ---
 

@@ -4,8 +4,8 @@
 
 - Updated: 2026-11-28
 - Status: active; current workstream: ordinary ChatGPT-controlled deterministic local execution.
-- Phase: bounded Windows runner setup / first Blender smoke test.
-- Health: GitHub preparation verified; local registration and end-to-end execution pending.
+- Phase: runner ready; controller-triggered fixed Blender smoke test pending.
+- Health: runner registration and readiness verified; end-to-end Blender smoke test pending.
 
 ## Owner-approved decision — 2026-11-28
 
@@ -25,6 +25,14 @@ The approach is intended to be reusable for other tools (FFmpeg, ComfyUI, etc.) 
 - Controller-to-Codex exact installation packet: https://github.com/oleg3479881328-code/Project-Execution-OS/issues/97#issuecomment-7247355648
 - Named response surface: https://github.com/oleg3479881328-code/Project-Execution-OS/issues/97 . The exact task comment disambiguates it from historical assignments. Only sanitized status belongs in public records.
 - Owner chose to delegate one-time registration to Codex instead of manually running PowerShell.
+
+## Runner setup result — 2026-11-28
+
+- Codex completed the owner-approved one-time setup and published the signed report: https://github.com/oleg3479881328-code/Project-Execution-OS/issues/97#issuecomment-7247517931
+- Official `actions/runner` Windows x64 v2.338.2 package was SHA-256 verified before extraction: `a1f17aa987fc8158bc7521d284912267a0d01b7c2c4684b33c86783b5e8221cc`.
+- Repository-level runner `AI-Hands-Windows` is online and idle with `self-hosted`, `Windows`, `X64`, and `ai-hands-blender`; visible foreground listener is active and diagnostics show `Listening for Jobs`.
+- PowerShell 7.6.9 and Blender 5.2.1 LTS were verified; no service was installed; no trigger file or workflow run exists; the fixed workflow blob remains `4926d343f65eeaa8b65edb9897ceb7a7969d7841`.
+- This proves runner readiness only. The controller must create the single fixed trigger and verify the Blender workflow and artifacts; do not mark the architecture reusable or end-to-end accepted yet.
 
 ## Bounded first test contract
 
@@ -49,10 +57,10 @@ A self-hosted runner executes repository workflows with its local account permis
 
 ## Pending / next safe action
 
-1. Read exact Codex handoff and latest signed ACK/COMPLETE/BLOCKER in Issue #97; reconcile with FROM_EXECUTOR and logs/latest.md. At last controller verification, handoff was published, no runner evidence received yet.
-2. Confirm private repo runner online/idle, labels, Blender version and pwsh; check no test already triggered. If blocked, diagnose the approved path.
-3. From ordinary ChatGPT create only the fixed trigger file on blender-runner-test; verify resulting run, evidence and visual output; record run URL and result.
-4. Record acceptance or specific failure, stop temporary runner after review, and only then consider a separate bounded reusable mechanism under Existing Solution First. Do not mark this candidate validated before real evidence.
+1. Ordinary ChatGPT, not Codex, creates only `jobs/blender-smoke-trigger.txt` on `blender-runner-test` through the approved GitHub path.
+2. Verify the resulting fixed workflow run, exact run URL, `result.json`, nonempty `smoke.blend` and `preview.png`, and visual output where the connector permits; report binary-artifact limitations honestly.
+3. Record acceptance or the specific failure, then stop the temporary foreground runner with `Ctrl+C` after review.
+4. Preserve accepted evidence and only then consider a separate bounded reusable mechanism under Existing Solution First.
 
 ## Preservation rule
 
