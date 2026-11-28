@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "536f9e2cdca07e109863fed70c327d69772c128b",
-  "generated_at": "2026-11-28T18:35:34-05:00",
+  "repository_commit": "b655db69bd1f545a9b6d380d5701634872e3ec1e",
+  "generated_at": "2026-11-28T18:37:23-05:00",
   "artifact_count": 635,
   "artifacts": [
     {
@@ -10794,7 +10794,7 @@
       "domain": "ai-hands",
       "status": null,
       "date": null,
-      "sha256": "49dd18c2da3be51a6c7d26672ec5277ba4eb2e69ae69b3a0cea6367ab36374ac",
+      "sha256": "944600001a0b7a3ef5a1081eac06b6d9c53ce984ee749f0f3070d619a4ede2fe",
       "headings": [
         "AI Hands — Project State",
         "State Snapshot",
@@ -10804,6 +10804,7 @@
         "Bounded first test contract",
         "Security / stop boundaries",
         "Previous work / do not restart",
+        "Controller-triggered test — 2026-11-28",
         "Pending / next safe action",
         "Preservation rule"
       ]
