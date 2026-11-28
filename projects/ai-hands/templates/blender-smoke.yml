@@ -1,0 +1,103 @@
+# INACTIVE TEMPLATE — copy ONLY to a dedicated private repository.
+# Destination: .github/workflows/blender-smoke.yml
+# Register a restricted Windows runner with the ai-hands-blender label first.
+name: AI Hands Blender smoke
+on:
+  workflow_dispatch:
+  push:
+    branches: [blender-runner-test]
+    paths:
+      - '.github/workflows/blender-smoke.yml'
+      - 'jobs/blender-smoke-trigger.txt'
+permissions: {}
+concurrency:
+  group: ai-hands-blender-smoke
+  cancel-in-progress: false
+jobs:
+  smoke:
+    runs-on: [self-hosted, Windows, X64, ai-hands-blender]
+    timeout-minutes: 10
+    steps:
+      - name: Fixed headless Blender test (no checkout or user commands)
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $cmd = Get-Command blender.exe -ErrorAction SilentlyContinue
+          if ($cmd) {
+            $blender = $cmd.Source
+          } else {
+            $root = Join-Path $env:ProgramFiles 'Blender Foundation'
+            if (-not (Test-Path $root)) { throw 'Blender not found in PATH or default install directory' }
+            $matches = @(Get-ChildItem -LiteralPath $root -Directory | ForEach-Object {
+              $p = Join-Path $_.FullName 'blender.exe'
+              if (Test-Path -LiteralPath $p -PathType Leaf) { Get-Item -LiteralPath $p }
+            })
+            if ($matches.Count -ne 1) { throw 'Exactly one Blender installation required; resolve manually before retrying' }
+            $blender = $matches[0].FullName
+          }
+          $out = Join-Path $env:RUNNER_TEMP ("ai-hands-blender-" + $env:GITHUB_RUN_ID + "-" + $env:GITHUB_RUN_ATTEMPT)
+          if (Test-Path -LiteralPath $out) { throw 'Output already exists; refusing overwrite' }
+          New-Item -ItemType Directory -Path $out | Out-Null
+          "BLENDER_SMOKE_DIR=$out" >> $env:GITHUB_ENV
+          $script = Join-Path $out 'smoke.py'
+          @'
+          import bpy, json, os
+          from pathlib import Path
+          from mathutils import Vector
+
+          output = Path(os.environ["BLENDER_SMOKE_DIR"])
+          # Factory startup creates an independent scene; never open user files.
+          scene = bpy.context.scene
+          cube = bpy.data.objects.get("Cube")
+          assert cube is not None and cube.type == "MESH", "Factory cube missing"
+          cube.name = "AI_HANDS_SMOKE_CUBE"
+          cube.location = (1.0, 2.0, 3.0)
+          bpy.context.view_layer.update()
+          assert tuple(cube.location) == (1.0, 2.0, 3.0)
+          camera = scene.camera
+          assert camera is not None
+          camera.location = (7.0, -6.0, 7.0)
+          camera.rotation_euler = (Vector(cube.location) - camera.location).to_track_quat("-Z", "Y").to_euler()
+          light = bpy.data.objects.get("Light")
+          assert light is not None
+          light.location = (4.0, -2.0, 8.0)
+          light.data.energy = 1600
+          scene.render.engine = "CYCLES"
+          scene.cycles.device = "CPU"
+          scene.cycles.samples = 8
+          scene.render.resolution_x = 320
+          scene.render.resolution_y = 240
+          scene.render.resolution_percentage = 100
+          scene.render.image_settings.file_format = "PNG"
+          scene.render.filepath = str(output / "preview.png")
+          bpy.ops.wm.save_as_mainfile(filepath=str(output / "smoke.blend"))
+          bpy.ops.render.render(write_still=True)
+          for name in ("preview.png", "smoke.blend"):
+              assert (output / name).is_file() and (output / name).stat().st_size > 0, name
+          result = {
+              "status": "PASS", "blender_version": bpy.app.version_string,
+              "object": cube.name, "location": list(cube.location),
+              "resolution": [320, 240], "render_device": "CPU"
+          }
+          (output / "result.json").write_text(json.dumps(result, indent=2), encoding="utf-8")
+          print("AI_HANDS_SMOKE_RESULT=" + json.dumps(result))
+          '@ | Set-Content -LiteralPath $script -Encoding utf8
+          $env:BLENDER_SMOKE_DIR = $out
+          & $blender --background --factory-startup --disable-autoexec --python-exit-code 1 --python $script
+          if ($LASTEXITCODE -ne 0) { throw "Blender failed: $LASTEXITCODE" }
+          foreach ($name in @('smoke.blend','preview.png','result.json')) {
+            $f = Join-Path $out $name
+            if (-not (Test-Path -LiteralPath $f -PathType Leaf)) { throw "Missing $name" }
+            if ((Get-Item -LiteralPath $f).Length -le 0) { throw "Empty $name" }
+          }
+          Get-Content -LiteralPath (Join-Path $out 'result.json')
+      - name: Upload only synthetic smoke-test evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: blender-smoke-evidence
+          path: |
+            ${{ env.BLENDER_SMOKE_DIR }}/preview.png
+            ${{ env.BLENDER_SMOKE_DIR }}/result.json
+            ${{ env.BLENDER_SMOKE_DIR }}/smoke.blend
+          if-no-files-found: error
+          retention-days: 3
