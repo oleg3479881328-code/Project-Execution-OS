@@ -1,15 +1,15 @@
 # AI Hands — Latest Log
 
-## 2026-11-28 — Deterministic runner route / setup handoff
+## 2026-11-28 — Codex runner setup started
 
-Owner approved ordinary ChatGPT Plus as controller, GitHub as transport, official Windows self-hosted runner as mechanical executor, Blender CLI/bpy as first target. Codex only for one-time setup. No ongoing Work, Codex, secondary model, or paid AI API dependency; ordinary chat limits remain. Candidate, not yet validated.
+Owner-approved handoff is active in Issue #97 for one-time setup of the official Windows x64 self-hosted runner in the private `AI-Hands-Runner` repository.
 
-- Checked public/private boundary; owner created dedicated private AI-Hands-Runner repository.
-- Fixed test workflow prepared and verified by readback: https://github.com/oleg3479881328-code/AI-Hands-Runner/blob/blender-runner-test/.github/workflows/blender-smoke.yml. Commit 54365963d094563bd2c0cef2bd9ce418cc2e2f10; no runs at preparation time.
-- Signed Codex setup handoff: https://github.com/oleg3479881328-code/Project-Execution-OS/issues/97#issuecomment-7247355648; TO_EXECUTOR mailbox updated. No secrets in public records.
-- Runner registration, online/idle status, version checks and real test execution are still pending at controller's last verification.
-- Next action: read Codex response; after verification controller alone triggers fixed workflow, checks evidence, and records acceptance/failure. No generic remote shell, public repo runner, service, auto-start or production scene mutation.
-- Full continuation and decisions: ../PROJECT_STATE.md. Owner reaffirmed continuous durable capture; update state/log after meaningful progress without a separate request.
+- Exact handoff retrieved through GitHub CLI from comment https://github.com/oleg3479881328-code/Project-Execution-OS/issues/97#issuecomment-7247355648.
+- Signed ACK posted at https://github.com/oleg3479881328-code/Project-Execution-OS/issues/97#issuecomment-7247396801.
+- Read-only gates verified: Windows 11 x64; non-administrator process; PowerShell 7.6.9; Blender 5.2.1 LTS at the approved machine installation; target repository private with owner-only collaborator access; Actions enabled.
+- Fixed workflow blob remains `4926d343f65eeaa8b65edb9897ceb7a7969d7841` on `blender-runner-test`; no trigger file and no workflow runs are present; no runner is registered.
+- Official `actions/runner` Windows x64 release `v2.338.2` and published SHA-256 were verified. Local runner installation folder is absent; registration and foreground launch remain pending.
+- Next automatic action: download the official package to the dedicated per-user folder, verify SHA-256 before extraction, configure only the named private repository with a fresh short-lived token, and start the visible no-service runner. No test trigger will be created.
 
 ---
 
@@ -23,9 +23,9 @@ Create AI Hands as a full project governed by Project Execution OS. MVP 1 should
 
 ### Actions Completed
 
-- Classified AI Hands as a real technical system project.
+- Classified AI Hands as a full technical system project.
 - Selected internal project placement under `projects/ai-hands/`.
-- Preserved the parent repository as the only Git boundary; no nested repository was created.
+- Preserved the parent `Project-Execution-OS` repository as the only Git boundary; no nested repository was created.
 - Created the project entrypoint and local agent instructions.
 - Created the initial transfer-ready project state.
 - Connected the project to its Notion registry page.
