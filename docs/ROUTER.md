@@ -22,6 +22,10 @@ Do not read every route target by default.
 
 Do not append an unrelated next-project question after answering the active request.
 
+## Cross-cutting storage route (mandatory when files are involved)
+
+For any task that creates, edits, processes, imports, exports, saves or delivers a valuable file artifact, including video and audio, open `docs/FILE_ORGANIZATION_STANDARD.md` in addition to the selected project/domain route before execution and apply its delivery acceptance rule before completion. This applies on every new chat and agent re-entry, even when the primary route is already known. Use the standard as the single canonical storage policy; do not duplicate it here.
+
 ## Routes
 
 - existing project selection, project registry, project list, project catalogue, choosing or locating an existing project, or entry into a specific existing project when a narrower direct route is not already available -> `projects/ROUTER.md`
