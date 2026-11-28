@@ -1,5 +1,9 @@
 # Blender AI Production — PROJECT.md
 
+## Current continuation (2026-11-28)
+
+For the owner-approved ordinary ChatGPT Plus → GitHub → Windows runner → Blender CLI/bpy experiment, first read [current state](PROJECT_STATE.md) and the [AI Hands canonical continuation](../ai-hands/PROJECT_STATE.md). This bounded candidate route needs no ongoing Codex/Work/paid AI API, but has not passed end-to-end validation. The existing Blender MCP research and production scope below remain relevant for later work; do not repeat them to install the runner.
+
 ## Project
 
 - Name: `Blender AI Production`
