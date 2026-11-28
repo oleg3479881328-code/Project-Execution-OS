@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "56d57f906d5d1768ab1357e0b2594c8f5406f87e",
-  "generated_at": "2026-11-28T18:19:51-05:00",
+  "repository_commit": "9bba70798f7426a725731240acd4b729c945b639",
+  "generated_at": "2026-11-28T18:21:33-05:00",
   "artifact_count": 635,
   "artifacts": [
     {
@@ -10793,18 +10793,17 @@
       "domain": "ai-hands",
       "status": null,
       "date": null,
-      "sha256": "dd415cfc02bf59a8c4c161e530e68d9777b785d0883a4a6d902dca619c1aca5b",
+      "sha256": "1fac231d70ef9c1eda441d959d4acd6c13258bb89f069c84c3b879c41a78be43",
       "headings": [
         "AI Hands — Project State",
         "State Snapshot",
-        "Objective",
-        "Confirmed Decisions",
-        "Unknowns To Verify",
-        "Active Work Package",
-        "WP-001 — Local environment inventory",
-        "WP-002 — Executor donor smoke test",
-        "Risks",
-        "Next Practical Step"
+        "Owner-approved decision — 2026-11-28",
+        "Verified current state",
+        "Bounded first test contract",
+        "Security / stop boundaries",
+        "Previous work / do not restart",
+        "Pending / next safe action",
+        "Preservation rule"
       ]
     },
     {
