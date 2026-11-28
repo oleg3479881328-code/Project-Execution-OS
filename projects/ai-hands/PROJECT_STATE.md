@@ -1,11 +1,17 @@
 # AI Hands — Project State
 
+## Controller smoke test — PASS (2026-11-28)
+
+Ordinary ChatGPT directly created the approved trigger commit e0c01131f259256705082b4d293142e1654bf484. [Run](https://github.com/oleg3479881328-code/AI-Hands-Runner/actions/runs/46202455718) completed successfully; job 141157509173 ran on AI-Hands-Windows v2.338.2. No Codex, Work or additional AI model was used for this test. Actual logs: PASS, Blender 5.2.1 LTS, AI_HANDS_SMOKE_CUBE, location (1,2,3), CPU Cycles, 320x240. All steps passed. [Artifact](https://github.com/oleg3479881328-code/AI-Hands-Runner/actions/runs/46202455718/artifacts/15286710404) downloaded and inspected: ZIP 161817 bytes, SHA256 d5898173dc707c01b69d03e96625eaeb7d287ab60e6cc9e3b40483a5ef3ca74a matched GitHub digest. Contents: preview.png 65573 bytes, result.json 218 bytes, smoke.blend 96103 bytes; PNG decoded at 320x240 and visually inspected, showing the lit cube. Blend file present; not independently reopened. No GPU, live MCP, production or general-purpose execution verified. Drive upload rejected cross-connector reference; durable Drive archive not yet confirmed. Actions artifact expires after three days. Owner should stop temporary runner via Ctrl+C after review; stop not verified. No general remote execution or persistent service approved. Next: preserve archive durably, then review least-privilege bounded execution contract before another use.
+
+---
+
 ## State Snapshot
 
 - Updated: 2026-11-28
 - Status: active; current workstream: ordinary ChatGPT-controlled deterministic local execution.
-- Phase: controller-triggered fixed Blender smoke test in progress.
-- Health: controller trigger verified; Actions run in progress; final acceptance pending.
+- Phase: fixed Blender smoke test passed; temporary runner stop and archive persistence pending.
+- Health: bounded execution, numeric and visual smoke test passed; archive persistence and runner stop pending.
 
 ## Owner-approved decision — 2026-11-28
 
@@ -62,7 +68,7 @@ A self-hosted runner executes repository workflows with its local account permis
 - Controller readback confirmed private repository, exact workflow blob, and initial branch diff limited to fixed workflow; runner online/idle was reported by Codex, not independently queried (runner-list endpoint unavailable through connector).
 - GitHub reported run in progress, setup completed successfully, fixed Blender step running. Acceptance still pending.
 
-## Pending / next safe action
+## Historical pre-completion actions (superseded by PASS above)
 
 1. Trigger already created; do not create a duplicate. Inspect the existing run linked above.
 2. Verify the resulting fixed workflow run, exact run URL, `result.json`, nonempty `smoke.blend` and `preview.png`, and visual output where the connector permits; report binary-artifact limitations honestly.
