@@ -1,5 +1,11 @@
 # Blender AI Production — latest log
 
+## 2026-11-28 — ChatGPT Plus direct deterministic execution candidate
+
+Owner approved no ongoing Codex/Work/API route. Reused AI Hands project; dedicated private GitHub runner repository created by owner and fixed headless Blender smoke workflow committed/read back by ChatGPT. One-time registration delegated to Codex. See [AI Hands state](../../ai-hands/PROJECT_STATE.md) for authoritative transport, exact task and QA/security boundaries. Runtime/visual proof still pending; do not claim Blender is connected. The first test uses a disposable cube, not the existing frozen-champagne project. Preserve results and lessons as they arrive.
+
+---
+
 ## 2026-09-12 — Deep GitHub donor sweep + architecture refinement
 
 ### Owner intent
