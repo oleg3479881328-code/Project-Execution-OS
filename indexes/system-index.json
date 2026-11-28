@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "d943dc111d81a3c10305f7830ee74acb279ce56f",
-  "generated_at": "2026-11-28T18:39:05-05:00",
+  "repository_commit": "d7938d847b3f41d6ee0f43817821c52b0ffd2e70",
+  "generated_at": "2026-11-28T18:44:40-05:00",
   "artifact_count": 635,
   "artifacts": [
     {
@@ -10792,11 +10792,12 @@
       "title": "AI Hands — Project State",
       "type": "project-artifact",
       "domain": "ai-hands",
-      "status": null,
+      "status": "two bounded native application smoke tests PASS (Blender and FFmpeg); ComfyUI health BLOCKED; no arbitrary project-file execution, production readiness, or unrestricted remote shell. Next safe action: confirm owner starts existing ComfyUI instance (not install a new one); verify its actual loopback endpoint; then separately run reviewed fixed native API health check and a known approved workflow before promoting ComfyUI. Do not repeat Blender/FFmpeg research. Temporary runner must be stopped with Ctrl+C after test review; stop not verified. For broader use, first establish independent workflow mutation/access controls and isolated execution account/VM; do not enable general-purpose remote execution, arbitrary code or unattended persistence. Preserve evidence in canonical storage and record every validation.",
       "date": null,
-      "sha256": "0fced922965d275b06f6b43fe483f56005a89e64e0913578cf412f0ed47d97e0",
+      "sha256": "6febe1dcfc89f939fabbdff76a9c382105ac7bd6e409232b7eaba2a1f0e5a766",
       "headings": [
         "AI Hands — Project State",
+        "2026-11-28 — multi-application capability pilot",
         "Controller smoke test — PASS (2026-11-28)",
         "State Snapshot",
         "Owner-approved decision — 2026-11-28",
@@ -10849,11 +10850,12 @@
       "title": "AI Hands — Latest Log",
       "type": "project-artifact",
       "domain": "ai-hands",
-      "status": null,
+      "status": "two bounded native application smoke tests PASS (Blender and FFmpeg); ComfyUI health BLOCKED; no arbitrary project-file execution, production readiness, or unrestricted remote shell. Next safe action: confirm owner starts existing ComfyUI instance (not install a new one); verify its actual loopback endpoint; then separately run reviewed fixed native API health check and a known approved workflow before promoting ComfyUI. Do not repeat Blender/FFmpeg research. Temporary runner must be stopped with Ctrl+C after test review; stop not verified. For broader use, first establish independent workflow mutation/access controls and isolated execution account/VM; do not enable general-purpose remote execution, arbitrary code or unattended persistence. Preserve evidence in canonical storage and record every validation.",
       "date": null,
-      "sha256": "1f702b67058bc397c5a470112b502d24926a6dee8d9208c938ce0a61f1abd309",
+      "sha256": "c8688b8edab7a3e60c1e139b0a3c97b0275c7dc81dcd3b9d2de05f7387d73bd1",
       "headings": [
         "AI Hands — Latest Log",
+        "2026-11-28 — multi-application capability pilot",
         "Controller smoke test — PASS (2026-11-28)",
         "2026-11-28 — Codex runner setup complete",
         "2026-08-02 — Project bootstrap",
