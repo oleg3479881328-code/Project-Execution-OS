@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "9bba70798f7426a725731240acd4b729c945b639",
-  "generated_at": "2026-11-28T18:21:33-05:00",
+  "repository_commit": "3c69a72ae2eec84a23af42e95b908e128ef0a02f",
+  "generated_at": "2026-11-28T18:22:10-05:00",
   "artifact_count": 635,
   "artifacts": [
     {
@@ -10765,9 +10765,10 @@
       "domain": "ai-hands",
       "status": null,
       "date": null,
-      "sha256": "b587c2bc5e5a711e500f269970e90ddcb2492dfb242e279f9b5ef88ff064cdb5",
+      "sha256": "275d1fa68df4aca4b9f0ad20c06baea3cfb346cef9ff30d25711f6e890c42415",
       "headings": [
         "AI Hands",
+        "Current workstream — read first (2026-11-28)",
         "Project",
         "Purpose",
         "System Entry Point",
@@ -10847,9 +10848,10 @@
       "domain": "ai-hands",
       "status": null,
       "date": null,
-      "sha256": "5e731b2ede4cc3dd3982abb5d54b6209c0a2b8a444f25fcc25196c828c64995c",
+      "sha256": "1ae7d872f7a1e5c7daa018fa83f0da0238b497038a3b701e0c402ed6dd2bad26",
       "headings": [
         "AI Hands — Latest Log",
+        "2026-11-28 — Deterministic runner route / setup handoff",
         "2026-08-02 — Project bootstrap",
         "Request",
         "Actions Completed",
@@ -10982,9 +10984,10 @@
       "domain": "blender-ai-production",
       "status": null,
       "date": null,
-      "sha256": "00022f960c25e9c295b88735118d2e8f65d840564746e349118872eddb2ff8d1",
+      "sha256": "ab111edc97a9b53603f227e273e63348a52521263357b911b13fa85183d31759",
       "headings": [
         "Blender AI Production — PROJECT.md",
+        "Current continuation (2026-11-28)",
         "Project",
         "Purpose",
         "Source Of Truth",
@@ -11004,9 +11007,10 @@
       "domain": "blender-ai-production",
       "status": null,
       "date": null,
-      "sha256": "d16efc9441992a3c7ee3d6c58abf990504ca40b7b090dd7888e4578bf8f1fe6f",
+      "sha256": "5c5fa2e27bdf21ff397fef9168d1b78fc163fc1646ce660f46f665c5a0b19e05",
       "headings": [
         "Blender AI Production — PROJECT_STATE.md",
+        "Current execution priority — 2026-11-28",
         "Status",
         "Current Objective",
         "Current Architecture",
@@ -11041,9 +11045,10 @@
       "domain": "blender-ai-production",
       "status": null,
       "date": null,
-      "sha256": "f3060c639e5f244629efa66091e7034ed33f81436cafec0bb6cb49e95a2b91d4",
+      "sha256": "f04bbc686482051d63012a1a1aa1afa5483526d4a0bd773f869ab3ebb2800137",
       "headings": [
         "Blender AI Production — latest log",
+        "2026-11-28 — ChatGPT Plus direct deterministic execution candidate",
         "2026-09-12 — Deep GitHub donor sweep + architecture refinement",
         "Owner intent",
         "Research completed",
