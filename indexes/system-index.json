@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "94a0bc31b80ab9d03a100f3d666dd89bde59ce7c",
-  "generated_at": "2026-11-28T15:46:06-05:00",
+  "repository_commit": "56d57f906d5d1768ab1357e0b2594c8f5406f87e",
+  "generated_at": "2026-11-28T18:19:51-05:00",
   "artifact_count": 635,
   "artifacts": [
     {
@@ -10827,8 +10827,11 @@
       "domain": "ai-hands",
       "status": null,
       "date": null,
-      "sha256": "174afeac5b497c6ccef0aa061483bba3687841580ebcfcc5a383f529a6ee3ae9",
+      "sha256": "50c54382231afdfe50aa9f71df0f9808b4c07cb38aa0c64e7ae26a668589f249",
       "headings": [
+        "TO_EXECUTOR",
+        "Active Assignment — 2026-11-28",
+        "Previous mailbox snapshot",
         "TO_EXECUTOR",
         "Active Assignment",
         "Objective",
