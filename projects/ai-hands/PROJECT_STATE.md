@@ -2,71 +2,59 @@
 
 ## State Snapshot
 
-- Date: `2026-08-02`
-- Status: `active`
-- Mode: `execution`
-- Phase: `MVP 1 bootstrap and environment discovery`
-- Health: `green with unverified local-environment dependency`
+- Updated: 2026-11-28
+- Status: active; current workstream: ordinary ChatGPT-controlled deterministic local execution.
+- Phase: bounded Windows runner setup / first Blender smoke test.
+- Health: GitHub preparation verified; local registration and end-to-end execution pending.
 
-## Objective
+## Owner-approved decision — 2026-11-28
 
-Prove that a local model can execute a bounded task prepared by ChatGPT against an approved local repository and return a verifiable result.
+Use **ordinary ChatGPT Plus chat** as the reasoning/controller layer, GitHub as the existing transport, official GitHub Actions self-hosted Runner on Windows as the mechanical executor, and Blender's native background CLI / bpy as the first application. No ongoing Codex, Work, additional model, or paid OpenAI API dependency. Ordinary chat usage limits still apply. Codex is authorized for one-time local setup only. This is a candidate architecture, not yet a verified reusable execution service.
 
-## Confirmed Decisions
+The approach is intended to be reusable for other tools (FFmpeg, ComfyUI, etc.) only after separate scoped validation and approval; no unrestricted remote shell or general command execution is approved. The existing AI Hands local-model experiment is preserved as prior work, not a prerequisite for this route.
 
-- Project name: `AI Hands`.
-- Project ID: `ai-hands`.
-- Project location: `projects/ai-hands/` inside `Project-Execution-OS`.
-- Durable layers: GitHub and Notion.
-- MVP architecture: controller task -> local executor -> approved workspace -> isolated Git branch -> validation -> diff/report.
-- Existing-solution candidates: Goose, OpenHands, Cline CLI/SDK; custom adapter only if these are inadequate.
-- Automatic merge and unrestricted shell access are outside MVP 1.
+## Verified current state
 
-## Unknowns To Verify
+- Parent Project Execution OS and AI-Handoff-Builder are public; never attach a personal Windows runner to them.
+- Dedicated private execution repository: https://github.com/oleg3479881328-code/AI-Hands-Runner — owner created it; ChatGPT connector verified private visibility and write access.
+- Default branch main remains untouched by the runner workflow; test branch: blender-runner-test.
+- Fixed workflow: https://github.com/oleg3479881328-code/AI-Hands-Runner/blob/blender-runner-test/.github/workflows/blender-smoke.yml
+- Workflow commit: 54365963d094563bd2c0cef2bd9ce418cc2e2f10; blob SHA: 4926d343f65eeaa8b65edb9897ceb7a7969d7841.
+- Initial inactive template: https://github.com/oleg3479881328-code/Project-Execution-OS/blob/ai-hands/blender-runner-smoke/projects/ai-hands/templates/blender-smoke.yml
+- ChatGPT verified the workflow readback and found no runs at preparation time. No claim of runtime validation.
+- Controller-to-Codex exact installation packet: https://github.com/oleg3479881328-code/Project-Execution-OS/issues/97#issuecomment-7247355648
+- Named response surface: https://github.com/oleg3479881328-code/Project-Execution-OS/issues/97 . The exact task comment disambiguates it from historical assignments. Only sanitized status belongs in public records.
+- Owner chose to delegate one-time registration to Codex instead of manually running PowerShell.
 
-- Operating system and local development environment.
-- CPU, RAM, GPU, and available VRAM.
-- Installed local model servers.
-- Exact installed models and quantizations.
-- Docker and WSL availability.
-- Which candidate executor is already installed or easiest to adapt.
-- Which model produces reliable tool calls on the actual machine.
+## Bounded first test contract
 
-## Active Work Package
+- Official GitHub runner only, repository scope, Windows x64, runner name AI-Hands-Windows; default labels self-hosted, Windows, X64 plus ai-hands-blender.
+- Dedicated per-user installation; standard non-elevated visible foreground console; no service, no auto-start, no inbound ports; verify official package checksum and use a fresh short-lived registration token without logging it.
+- Fixed workflow uses a private-repository/branch gate, empty GitHub token permissions, no checkout, 10-minute timeout, and a pinned artifact action. It uses a new isolated factory-startup Blender scene; does not open user scenes.
+- The controller, NOT Codex, must create jobs/blender-smoke-trigger.txt on the exact test branch after runner online/idle verification. This push is the existing workflow trigger. Do not assume workflow_dispatch is available when workflow is not present on default branch.
+- Blender script must create/rename factory cube AI_HANDS_SMOKE_CUBE at (1, 2, 3), save smoke.blend, render preview.png at 320x240 with CPU Cycles and return result.json with assertions and version. Expected evidence: successful workflow, matching JSON, nonempty blend and PNG, visual inspection where accessible.
+- Check exact Actions run and evidence from ordinary ChatGPT; if connector cannot retrieve binary artifacts, state this blocker rather than asserting visual QA. Synthetic artifacts retained only three days; preserve meaningful accepted evidence durably under the file organization standard.
+- No GPU rendering, live MCP interaction, general bpy task submission, production scene mutation or universal execution is accepted by this test.
 
-### WP-001 — Local environment inventory
+## Security / stop boundaries
 
-Collect verified machine and software facts without changing the environment.
+A self-hosted runner executes repository workflows with its local account permissions. Private visibility is not a sandbox. Keep this first test temporary, dedicated and fixed-command. Do not connect public repos, expose a generic remote shell, accept arbitrary script inputs, enable persistence, change account permissions, use admin or disclose secrets. Use fresh registration token, not the exposed screenshot token. Before further jobs, review local isolation, repository access and workflow mutation controls. Stop the foreground runner with Ctrl+C when test/review is complete. No unrestricted remote execution is authorized.
 
-Required output:
+## Previous work / do not restart
 
-- system inventory;
-- installed runtimes and model servers;
-- installed model list;
-- candidate executor availability;
-- constraints and recommended first donor path.
+- WP-001 environment inventory: https://github.com/oleg3479881328-code/Project-Execution-OS/issues/96 — prior Windows environment evidence; reconfirm current Blender and pwsh during setup.
+- Prior local-model smoke run and unit/guardrail tests were reported by Codex in https://github.com/oleg3479881328-code/Project-Execution-OS/issues/97#issuecomment-5161363020 (qwen3:4b, 9/9 unit tests, 3/3 guardrail checks, validation passed; EOF newline normalization noted). This is historical executor-reported evidence, not a new controller acceptance and not needed for the no-second-model path.
+- Existing research and Blender production architecture: ../blender-ai-production/PROJECT.md and PROJECT_STATE.md.
+- Do not recreate repo, workflow, template, or repeat donor research without a concrete blocker. GitHub workflow code is canonical in private execution repo; this state is the canonical continuation pointer.
 
-### WP-002 — Executor donor smoke test
+## Pending / next safe action
 
-After WP-001, test the smallest adequate existing executor against a disposable repository with one harmless file-edit task.
+1. Read exact Codex handoff and latest signed ACK/COMPLETE/BLOCKER in Issue #97; reconcile with FROM_EXECUTOR and logs/latest.md. At last controller verification, handoff was published, no runner evidence received yet.
+2. Confirm private repo runner online/idle, labels, Blender version and pwsh; check no test already triggered. If blocked, diagnose the approved path.
+3. From ordinary ChatGPT create only the fixed trigger file on blender-runner-test; verify resulting run, evidence and visual output; record run URL and result.
+4. Record acceptance or specific failure, stop temporary runner after review, and only then consider a separate bounded reusable mechanism under Existing Solution First. Do not mark this candidate validated before real evidence.
 
-Required output:
+## Preservation rule
 
-- setup steps;
-- task packet used;
-- commands run;
-- file diff;
-- validation result;
-- failures and limitations;
-- go/no-go decision.
+Owner reaffirmed on 2026-11-28: preserve every meaningful decision, reusable method, verified result, failure, constraint and next action during work, not only at handoff. Follow ../../docs/ALWAYS_TRANSFER_READY_STATE_STANDARD.md and ../../docs/KNOWLEDGE_SYSTEM.md. Update state/log and narrow canonical decision records as facts change; do not restart from chat memory. Promote cross-project method centrally only after evidence and review. Existing system standards remain authoritative.
 
-## Risks
-
-- Small local models may produce malformed or unreliable tool calls.
-- Large context or model memory requirements may exceed the machine's resources.
-- Agent shells may claim local-provider support but fail in multi-step execution.
-- Unsafe command access could damage unrelated files without strict workspace and command boundaries.
-
-## Next Practical Step
-
-Prepare and execute WP-001 on the owner's computer, then update this file and `logs/latest.md` with verified findings.
