@@ -1,5 +1,13 @@
 # Blender AI Production — PROJECT_STATE.md
 
+## Current execution priority — 2026-11-28
+
+Owner requested Blender control by ordinary ChatGPT Plus, without ongoing Codex, Work or paid AI API. Selected candidate is existing GitHub transport + official private-repo Windows self-hosted runner + native headless Blender CLI/bpy. No extra AI model required for deterministic execution. Codex is used only once for registration. This is not yet verified, and does not prove live MCP or production VFX capabilities.
+
+Canonical runner decisions, security limits, test acceptance and exact next action: [AI Hands current state](../ai-hands/PROJECT_STATE.md). Fixed test workflow already saved and verified in private repo. Exact setup packet: https://github.com/oleg3479881328-code/Project-Execution-OS/issues/97#issuecomment-7247355648. Pending: receive online/idle evidence, controller-triggered synthetic cube test, inspect JSON/PNG/.blend, stop temporary runner and record result. No user scene changes. Preserve previous Blender research below; do not restart donor comparison for this task. Frozen-champagne production acceptance remains unchanged.
+
+The September status and plans below are prior research; follow the current priority above before continuing that work.
+
 ## Status
 
 - Project: `Blender AI Production`
