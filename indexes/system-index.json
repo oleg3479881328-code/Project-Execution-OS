@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "d864f300a84f25178717b3f28316465193c617b6",
-  "generated_at": "2026-11-28T20:39:39-05:00",
-  "artifact_count": 636,
+  "repository_commit": "ae0ab34aa933115cc9fded6bbac3c88b2775daa3",
+  "generated_at": "2026-11-29T13:32:26-05:00",
+  "artifact_count": 637,
   "artifacts": [
     {
       "path": "AGENTS.md",
@@ -9049,6 +9049,24 @@
         "Architecture boundary",
         "License note",
         "Maintenance rule"
+      ]
+    },
+    {
+      "path": "knowledge-library/verified-technical-solutions/chatgpt-browser-read-only-tab-context.md",
+      "title": "ChatGPT Browser — read-only live tab context",
+      "type": "knowledge-entry",
+      "domain": "knowledge:verified-technical-solutions",
+      "status": null,
+      "date": null,
+      "sha256": "4ee08c5abe383e97bfee6a5bcd3218533c03f20ac0aef048830b4fd4d6c2155a",
+      "headings": [
+        "ChatGPT Browser — read-only live tab context",
+        "Problem",
+        "Verified solution",
+        "Live evidence (2026-11-29)",
+        "Reuse procedure",
+        "Not established",
+        "Applies to"
       ]
     },
     {
