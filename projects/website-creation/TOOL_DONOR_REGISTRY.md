@@ -70,9 +70,56 @@ Role: mature CMS/ownership ecosystem where WordPress editing/plugin/deployment r
 
 ## Design / Style / Component Donors
 
-### Refero Styles / Refero MCP — STRONG DONOR / CANDIDATE
-Official: https://styles.refero.design/ and https://refero.design/mcp
-Role: design research, real product screens/flows, style-system references and token/design-language intelligence. Revalidate current access/pricing/limits.
+### AI-assisted design resource catalogue — RESEARCH CANDIDATES (2026-11-29)
+
+Source: [Mozg | Нейросети, 21 design resources](https://www.facebook.com/61584545097682/posts/122151571953151503/), six legible category cards supplied by the owner; all 21 names and category assignments captured. The Facebook post itself was not accessible in the earlier session. The following is a reusable selection guide, not a new architecture or proof of successful integration. Links are official project entrypoints supplied by the source or identified in the discussion. Pricing, license details, MCP/CLI availability and specific terms are time-sensitive; verify against official current docs and the actual selected component/asset before adoption. No installation, runtime integration or acceptance test has been performed as part of this capture.
+
+| # | Resource / official entry | Role / reuse path | Proposed priority | License/access notes to verify |
+|---|---|---|---|---|
+| 1 | [Motion](https://motion.dev/) | React/JS animation runtime; transitions, scroll and gallery reveals; package/docs and agent skill candidate | High | Open-source core; paid extras may exist; check version/license |
+| 2 | [Anime.js](https://animejs.com/) | General JS animation engine; npm/docs; alternative to Motion where stack fits | High | Check repository license and version |
+| 3 | [Motion Primitives](https://motion-primitives.com/) | Copyable animated React components; registry/CLI where supported | High | Check component license and dependencies |
+| 4 | [React Bits](https://reactbits.dev/) | Animated text, backgrounds, image effects; component code/CLI where documented | High | Earlier discussion noted MIT + Commons Clause; verify exact current license and redistribution restrictions |
+| 5 | [Open Peeps](https://openpeeps.com/) | Editable drawn people/illustrations; import assets into design | Conditional | Source states CC0; verify asset scope |
+| 6 | [3dicons](https://3dicons.co/) | 3D icon assets for product/SaaS interfaces | Conditional | Earlier discussion noted CC0 for V1 and separate Pro offering; verify edition |
+| 7 | [unDraw](https://undraw.co/) | Recolorable SVG illustrations; download selected assets | Conditional | Custom license; commercial use subject to restrictions on redistribution, competing libraries/integrations; verify current terms |
+| 8 | [21st.dev / Magic MCP](https://21st.dev/) | Search existing React sections/components, retrieve code; MCP candidate for Codex; normalize to site tokens | Very high | Access quotas, API keys and individual component rights may vary; verify current docs |
+| 9 | [shadcn/ui](https://ui.shadcn.com/) | Source-owned React components, CLI/registry and MCP discovery; candidate base for compatible renderer | Very high | Check core and third-party registry licenses separately |
+| 10 | [Aceternity UI](https://ui.aceternity.com/) | Animated hero/landing sections, backgrounds and cards; registry/copy route | High | Free and premium offerings; verify selected item |
+| 11 | [Magic UI](https://magicui.design/) | Animated React/shadcn components; registry and MCP candidate | High | Verify current OSS/Pro boundaries and selected item |
+| 12 | [getdesign.md](https://getdesign.md/) | Ready DESIGN.md files; CLI and agent/MCP candidate | Very high | Check current installation, source licenses and usage limits |
+| 13 | [Refero Styles / Refero MCP](https://styles.refero.design/) ([MCP](https://refero.design/mcp)) | Real product design languages/tokens, screens and flows; adapt design references into project DESIGN.md | Very high | Verify access/pricing/limits and reference rights; not permission to clone brands |
+| 14 | [awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | Open collection of DESIGN.md files; use selected Markdown as research input | High | Verify repo license plus underlying brand/asset rights |
+| 15 | [Mobbin](https://mobbin.com/) | Real application screens and flows; research catalog, MCP candidate | Conditional/high for SaaS | Full access generally paid; verify current access and terms |
+| 16 | [Httpster](https://httpster.net/) | Curated website donors, especially editorial/portfolio/creative design | High | Reference only; donor artwork and site code are not automatically licensed |
+| 17 | [Land-book](https://land-book.com/) | Landing-page and section discovery by style/industry | High | Verify free/paid access; reference only |
+| 18 | [Component Gallery](https://component.gallery/) | Examples of UI components from actual design systems; follow original system docs | High | Reference only; verify original system/code license |
+| 19 | [Spline](https://spline.design/) | Interactive 3D scenes for web; supported export/embed/runtime route when needed | Conditional | Verify plan, export/runtime rights, performance and ownership |
+| 20 | [mapcn](https://mapcn.dev/) | MapLibre/React/shadcn maps, markers and routes; CLI/agent skill candidate | Conditional/high for map-heavy sites | Verify package license and separate tile/geocoding/routing provider terms and costs |
+| 21 | [Uiverse](https://uiverse.io/) | Community buttons, loaders, toggles and CSS/React microinteractions; copy selected code | Conditional | Source states MIT; verify selected snippet and dependencies |
+
+Categories: animation 1–4; illustration/icons 5–7; landing components 8–11; agent style files 12–14; real-design inspiration 15–18; special details 19–21.
+
+#### Proposed use within the existing Website Creator / PEOS Design Block
+
+- **Research/design direction:** reuse existing Design Picker and donor research; consult Httpster/Land-book for websites, Mobbin for product flows, Component Gallery for proven UI states.
+- **Design specification:** adapt a suitable DESIGN.md from Refero Styles, getdesign.md or awesome-design-md to the accepted project style/tokens. A style file is input, not an override of existing specifications, Site Model, approved brand choices or exact donor geometry.
+- **Code implementation:** inspect current shared engine/component registry first, then search shadcn registry or 21st.dev; consider Magic UI/Aceternity for specific missing patterns. Use the supported CLI/MCP/docs path; review fetched source, license, dependencies and permissions before adding anything.
+- **Motion:** choose native CSS or one appropriate runtime (Motion or Anime.js); reuse Motion Primitives/React Bits only where required. Respect reduced motion, mobile performance and existing design QA. Avoid duplicate animation runtimes and decorative effects without a user purpose.
+- **Optional assets:** use Open Peeps, 3dicons, unDraw, Spline, mapcn or Uiverse only where product needs warrant them. Do not install the entire catalogue by default.
+- **Wix Studio 2 / visual builders:** React code is not a native Wix component. Treat these as donors unless an existing verified adapter can map the design to supported native elements. Preserve the target project's native-element/global-style constraints; use no custom code when those constraints forbid it.
+- **Figma:** asset imports or visual references are not equivalent to editable native Figma layers; verify the specific export/adapter.
+- **Architecture boundary:** preserve Website Creator's own Site Model/renderer/component registry and replaceable integrations. No hosted dependency becomes the default based on this catalogue.
+
+#### Acceptance before adoption
+
+1. Select a representative test page and compare against the same existing stack and accepted design spec.
+2. Verify current official docs, source license (including redistribution and commercial rights), pricing/limits, security and supported Codex MCP/CLI access; record source/date/version. Prefer official CLI or direct code reuse when sufficient.
+3. Prove discovery and installation of one relevant component via the supported path, normalize to project tokens, retain provenance and dependency lock.
+4. Run build/type/lint checks and existing Playwright responsive/accessibility/interaction QA; run the existing [Impeccable design QA gate](../../blocks/design/IMPECCABLE_DESIGN_QA_GATE.md) when applicable.
+5. Record actual success/failure, runtime costs and reuse limits before changing candidate status to adopted/proven. Never report MCP as connected or a page as completed without actual evidence.
+
+Proposed first test: shadcn/ui + a selected 21st.dev component + a selected DESIGN.md reference + Motion only if needed; optional effects after baseline acceptance. No blanket installation or adoption approved. Existing Refero and 21st.dev strong-donor/candidate status remains unchanged.
 
 ### Framer — STRONG DONOR / CANDIDATE
 Role: premium visual website builder, rapid demo surface, layout/motion/interaction donor and possible execution platform. Evaluate lock-in, export/ownership, CMS, hosting and cost per project.
@@ -90,9 +137,6 @@ Useful concepts:
 
 Use as a specialist layer under PEOS/Website Creator orchestration, not as the master project authority.
 
-### 21st.dev / Magic MCP — STRONG COMPONENT DONOR / CANDIDATE
-Role: Existing Solution First component/pattern discovery before custom generation. Normalize selected components into project tokens/requirements and still run accessibility/design QA.
-
 ### Impeccable — CANDIDATE FRONTEND QA
 Canonical PEOS gate: `../../blocks/design/IMPECCABLE_DESIGN_QA_GATE.md`
 Role: downstream visible frontend/design critique and polish. Complements deterministic QA.
@@ -101,7 +145,7 @@ Role: downstream visible frontend/design critique and polish. Complements determ
 Role: optional editorial pass for public-facing/client-tone copy. Do not frame as guaranteed detector bypass.
 
 ### Conditional component/motion donors
-Research has included ecosystems such as shadcn/ui, coss ui, Beautiful UI, beUI, Rare UI and Transitions.dev. Evaluate compatibility, license, accessibility and performance before use.
+Research has included ecosystems such as coss ui, Beautiful UI, beUI, Rare UI and Transitions.dev. Evaluate compatibility, license, accessibility and performance before use.
 
 ## Hosting / Deployment / Site Platforms
 
