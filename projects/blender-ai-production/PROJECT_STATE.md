@@ -1,5 +1,12 @@
 # Blender AI Production — PROJECT_STATE.md
 
+## 2026-11-28 — Red Square architectural diorama (static, owner delegated artistic choice)
+
+User requested a static scene of Moscow Red Square, not animation. Original stylized architectural miniature inspired by photographs of St Basil's Cathedral and Spasskaya Tower; not survey accurate. Reused proven animation-build workflow transport, native bpy, explicit shader nodes, Eevee. Fixed reviewed branch [red-square-diorama-v1](https://github.com/oleg3479881328-code/AI-Hands-Runner/blob/red-square-diorama-v1/.github/workflows/red-square.yml), workflow blob 3f85d1818466e44ef98b98daeab08a6c148d7c88, trigger 740dde8be6429e1a6c3ebd75965e4ba03f3019fb; [run 46205318479](https://github.com/oleg3479881328-code/AI-Hands-Runner/actions/runs/46205318479), job 141166546923 accepted by runner, in progress at checkpoint. Isolated new output folder under approved BLEND root, no animation, no external assets or downloads, no existing user scene mutation. Native editable geometry includes cathedral tent roof/eight surrounding chapels, patterned domes, arched windows, Kremlin wall, clock tower, paving stones, lights, camera, plinth. 1500x1100 still. Next: retrieve exact artifact and inspect actual image; verify output and upload separate PNG and complete ZIP to project Drive execution evidence folder. Do not repeat trigger while job active.
+
+---
+
+
 ## 2026-11-28 — Animation pilot completed; Google Drive delivery verified
 
 [Render run](https://github.com/oleg3479881328-code/AI-Hands-Runner/actions/runs/46204516793), job 141163989526, completed success on AI-Hands-Windows. AI_HANDS_VIDEO reports exact reviewed scene SHA256 115ec392030a4fa44a7f0dfb517c303a144eb2a3460f12074d6c76cdddf2043a, Eevee, 96 distinct frames, 640x360, 24 fps, 4.0 seconds, H.264 yuv420p, render 21.05 sec, MP4 181329 bytes, SHA256 5a7b13eaa94fcee20d7de981441899f2a2f3bb2ca4ab5612131995658ca70707. Downloaded complete [artifact](https://github.com/oleg3479881328-code/AI-Hands-Runner/actions/runs/46204516793/artifacts/15286648237), ZIP 2516766 bytes SHA256 1ec621d6d71d1a892be90be4bb7b5ea7b8aaf727ce0efa53ab5496ed30452382. Independently extracted exact MP4 (matching hash) and confirmed duration, codec, dimensions, fps and 96 decoded frames with ffprobe. Still visual gate already passed; full independent temporal visual review not performed in this delivery turn.
