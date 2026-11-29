@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "67b37382a2d6ad3cfefefd86dc3682495d7cc7fa",
-  "generated_at": "2026-11-28T18:54:12-05:00",
+  "repository_commit": "d09a164001bdce7dd6f88033c3fe4d42623330ae",
+  "generated_at": "2026-11-28T19:02:00-05:00",
   "artifact_count": 636,
   "artifacts": [
     {
@@ -11036,9 +11036,10 @@
       "domain": "blender-ai-production",
       "status": null,
       "date": null,
-      "sha256": "1744ce38e539afa232360346f395fbb89cffcab67088edc57268c0c90a3e0934",
+      "sha256": "ef3dcd0c206bd8b18a04b70330c56e307b945b23d65cda563cb98b7c5b678051",
       "headings": [
         "Blender AI Production — PROJECT_STATE.md",
+        "2026-11-28 — Animation pilot, build/still gate in progress",
         "Controller smoke test — PASS (2026-11-28)",
         "Current execution priority — 2026-11-28",
         "Status",
