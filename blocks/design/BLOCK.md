@@ -84,6 +84,8 @@ Smallest useful path:
 
 Do not load every file by default. Load the smallest path that fits the current task.
 
+For ready external design resources (component registries, animation libraries, DESIGN.md sources, donor galleries and assets), use the existing [Website Creator tool/donor registry — AI-assisted design resource catalogue](../../projects/website-creation/TOOL_DONOR_REGISTRY.md#ai-assisted-design-resource-catalogue--research-candidates-2026-11-29). It is a candidate selection guide, not an automatic dependency list or a replacement for project constraints. Follow its validation and acceptance rules before adopting any resource.
+
 ## Relationship To Frontend Execution
 
 This block does not replace frontend implementation.
