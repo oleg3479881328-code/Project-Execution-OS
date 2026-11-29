@@ -1,5 +1,12 @@
 # AI Hands — Project State
 
+## 2026-11-28 — Live visibility acceptance FAILED (owner observation)
+
+Owner explicitly reported not seeing Blender or the Golden Gate construction on the monitor. The previous GUI runtime, window-handle and staged construction checks remain valid, but do NOT establish visible foreground UI. Owner-facing live mode is NOT accepted. Preserve successful scene and Drive deliverables; diagnose desktop/session/visibility before any further construction. Added a read-only fixed probe [desktop-visibility.yml](https://github.com/oleg3479881328-code/AI-Hands-Runner/blob/golden-gate-live-v1/.github/workflows/desktop-visibility.yml), blob 2e87faa732ca57e01395fd090736754bbef89a5e, trigger 978077a63309f6bf89668d32761e60b0f8980c90. Probe checks active console session, input desktop, window visibility/minimization, and whether Explorer is in the runner session; no screenshot capture, window changes or persistent services. If same interactive desktop, investigate normal foreground-window activation and job cleanup; otherwise diagnose session mismatch, do not cross session boundaries or bypass OS controls. Owner observation mandatory before marking Live PASS.
+
+---
+
+
 ## 2026-11-28 — Golden Gate of Vladimir: live GUI construction PASS, owner visibility pending
 
 [Live run 46208220716](https://github.com/oleg3479881328-code/AI-Hands-Runner/actions/runs/46208220716), job 141175716808 completed success. Ordinary ChatGPT -> existing private GitHub Runner -> Blender 5.2.1 GUI (no --background). Interactive session guard passed; Windows MainWindowHandle observed True, bpy.app.background=false, windows=1. Actual timer progress: setup 4 objects / 2.31s; foundation 10 / 5.31s; main_walls 132 / 8.32s; buttresses 232 / 11.33s; chapel 302 / 14.33s; detailing 404 / 17.33s; finish 404 / 21.5s. Native bpy.app.timers staged geometry with UI redraw, not animation. 13 materials, 1500x1100 Eevee still, render 0.93s. Original ZIP SHA256 verified 3cfbc3007821a674042d04e93625c1432b301ee442535d7cdcc6f63c39c01cfc; original blend hash 9bd2801829db857112eacb732228c5dcc35387104bd68dc5056847fc32a48a42. GUI process may close under normal runner cleanup; actual owner seeing the window is not yet confirmed. No persistent service, custom server, Codex, Work, or existing scene mutation. [Workflow](https://github.com/oleg3479881328-code/AI-Hands-Runner/blob/golden-gate-live-v1/.github/workflows/golden-gate-live.yml).
