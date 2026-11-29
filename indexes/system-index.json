@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "c8cf55b11d83db2d9de434398ca526791ccaae85",
-  "generated_at": "2026-11-28T19:07:45-05:00",
+  "repository_commit": "2a16eec03999d3b3ff27f8e600ff716a9a16bd4a",
+  "generated_at": "2026-11-28T19:13:35-05:00",
   "artifact_count": 636,
   "artifacts": [
     {
@@ -11037,9 +11037,10 @@
       "domain": "blender-ai-production",
       "status": null,
       "date": null,
-      "sha256": "6fc1c3369b11096d2243b98e9c5dec5c231842b27fbc8bdc4493e245480654a9",
+      "sha256": "8d408e26b34ce2d16cb1aed54cb003f4fc1d99b7298c4d07d7fb89aa77fae80a",
       "headings": [
         "Blender AI Production — PROJECT_STATE.md",
+        "2026-11-28 — Red Square architectural diorama (static, owner delegated artistic choice)",
         "2026-11-28 — Animation pilot completed; Google Drive delivery verified",
         "2026-11-28 — Animation still gate PASS / render launched",
         "2026-11-28 — Animation pilot, build/still gate in progress",
