@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "2ca2d3fcc26388a4ca8a584bf8376a0601ff5ebd",
-  "generated_at": "2026-11-29T13:32:45-05:00",
+  "repository_commit": "22057f51d66d79482e78247aa533ca4fc32f29cd",
+  "generated_at": "2026-11-29T14:39:09-05:00",
   "artifact_count": 637,
   "artifacts": [
     {
@@ -11038,7 +11038,7 @@
       "domain": "blender-ai-production",
       "status": null,
       "date": null,
-      "sha256": "ab111edc97a9b53603f227e273e63348a52521263357b911b13fa85183d31759",
+      "sha256": "b9e52ae9e150af33f0af2a3ab8e676f04aa5861bc1c7804cda55322fcfb1a46e",
       "headings": [
         "Blender AI Production — PROJECT.md",
         "Current continuation (2026-11-28)",
@@ -11051,6 +11051,7 @@
         "Current Focus",
         "Next Practical Step",
         "Key Decisions And Constraints",
+        "OpenGame reference — research only",
         "Read Next"
       ]
     },
@@ -12044,7 +12045,7 @@
       "domain": "soft",
       "status": null,
       "date": null,
-      "sha256": "16b0b69f49246b112e34a66bc818bf4bd474d1e28de1bb9aacfdbbd58aa4f834",
+      "sha256": "eace156959515937b9298bce9b10f157b9be35946b6afbc4cfc594afcd974727",
       "headings": [
         "SOFT — PROJECT.md",
         "Project",
@@ -12059,6 +12060,7 @@
         "Next Practical Step",
         "Key Decisions And Constraints",
         "Shared local execution route — 2026-11-28",
+        "OpenGame reference — research only",
         "Read Next"
       ]
     },
