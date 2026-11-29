@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "180fbf632832361b903cdaa8613414193a4cd3eb",
-  "generated_at": "2026-11-29T15:27:13-05:00",
+  "repository_commit": "c8ad748b1eb264df8404a3bf9aa1d0fc392c75ec",
+  "generated_at": "2026-11-29T17:51:36-05:00",
   "artifact_count": 638,
   "artifacts": [
     {
@@ -4680,7 +4680,7 @@
       "domain": "video-production",
       "status": "LOCAL-PROVEN for one owner-run authorized Shorts download on 2026-11-27. Colab executes yt-dlp/FFmpeg and uploads the verified MP4 directly to Drive using the authenticated Drive API; file size, checksum and destination parent are checked. No local bulk transfer or new server required. ChatGPT Drive metadata readback was successful. Automatic ChatGPT-to-Colab invocation, broader platform coverage and production reliability are not validated. Reuse the project textbook and frozen notebook; do not promote `media.download` to a packaged validated capability on this evidence alone.",
       "date": null,
-      "sha256": "a9084f1e2d9fb5bd777ae0c517eae70e081bda6b75c5c8617e87c183a166b358",
+      "sha256": "9562e5dc815862019aa6b420690bbdb3cbeece30420a94d3201d63554182deab",
       "headings": [
         "Video Production Ready Solutions",
         "Purpose",
@@ -4695,6 +4695,7 @@
         "CapCut Desktop",
         "Remotion",
         "MoviePy",
+        "Reverse video analysis — REA-Video (candidate, 2026-11-29)",
         "Programmatic Explainer / Frame-Production Donors",
         "anything2explainer",
         "video-talkcraft",
