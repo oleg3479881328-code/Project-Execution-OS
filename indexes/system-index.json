@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "2a16eec03999d3b3ff27f8e600ff716a9a16bd4a",
-  "generated_at": "2026-11-28T19:13:35-05:00",
+  "repository_commit": "5f1643886fcf4439460381085f47f3c606e8dfd5",
+  "generated_at": "2026-11-28T19:36:02-05:00",
   "artifact_count": 636,
   "artifacts": [
     {
@@ -10813,9 +10813,10 @@
       "domain": "ai-hands",
       "status": "two bounded native application smoke tests PASS (Blender and FFmpeg); ComfyUI health BLOCKED; no arbitrary project-file execution, production readiness, or unrestricted remote shell. Next safe action: confirm owner starts existing ComfyUI instance (not install a new one); verify its actual loopback endpoint; then separately run reviewed fixed native API health check and a known approved workflow before promoting ComfyUI. Do not repeat Blender/FFmpeg research. Temporary runner must be stopped with Ctrl+C after test review; stop not verified. For broader use, first establish independent workflow mutation/access controls and isolated execution account/VM; do not enable general-purpose remote execution, arbitrary code or unattended persistence. Preserve evidence in canonical storage and record every validation.",
       "date": null,
-      "sha256": "450f0d6a20d4b51cb6ff26bb05ecd7ebb1bf27572973cc685b59abf435ec6e42",
+      "sha256": "dbfa0bbe8ace003b9201a624ee9351980f2be104cd6d50661651083c03235f56",
       "headings": [
         "AI Hands — Project State",
+        "2026-11-28 — Red Square static diorama completed and delivered",
         "2026-11-28 — Animation pilot completed; Google Drive delivery verified",
         "Critical verified knowledge — 2026-11-28",
         "2026-11-28 — ComfyUI installation inventory",
@@ -11037,9 +11038,10 @@
       "domain": "blender-ai-production",
       "status": null,
       "date": null,
-      "sha256": "8d408e26b34ce2d16cb1aed54cb003f4fc1d99b7298c4d07d7fb89aa77fae80a",
+      "sha256": "b863678c92a6c1a79e6d93d6906507afc819e60417cad8f0ef96a32262cbc39c",
       "headings": [
         "Blender AI Production — PROJECT_STATE.md",
+        "2026-11-28 — Red Square static diorama completed and delivered",
         "2026-11-28 — Red Square architectural diorama (static, owner delegated artistic choice)",
         "2026-11-28 — Animation pilot completed; Google Drive delivery verified",
         "2026-11-28 — Animation still gate PASS / render launched",
@@ -11080,9 +11082,10 @@
       "domain": "blender-ai-production",
       "status": null,
       "date": null,
-      "sha256": "70eb4520d171e74554928ba3df659718571ded63a0a8eea10ea51437eac3d99a",
+      "sha256": "82ba94e1a6c7b38d17e9457971d3d76bbdd5c163cabe6f7041c590e8ab6510cc",
       "headings": [
         "Blender AI Production — latest log",
+        "2026-11-28 — Red Square static diorama completed and delivered",
         "2026-11-28 — Animation pilot completed; Google Drive delivery verified",
         "Controller smoke test — PASS (2026-11-28)",
         "2026-11-28 — ChatGPT Plus direct deterministic execution candidate",
