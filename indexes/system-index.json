@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "6f242f52a7a359a0d17f2963a16a371b6c0a6b73",
-  "generated_at": "2026-11-28T19:49:55-05:00",
+  "repository_commit": "eb7dd97b6312b35e08ec31747f4f41b704dd81db",
+  "generated_at": "2026-11-28T19:53:07-05:00",
   "artifact_count": 636,
   "artifacts": [
     {
@@ -10813,9 +10813,10 @@
       "domain": "ai-hands",
       "status": "two bounded native application smoke tests PASS (Blender and FFmpeg); ComfyUI health BLOCKED; no arbitrary project-file execution, production readiness, or unrestricted remote shell. Next safe action: confirm owner starts existing ComfyUI instance (not install a new one); verify its actual loopback endpoint; then separately run reviewed fixed native API health check and a known approved workflow before promoting ComfyUI. Do not repeat Blender/FFmpeg research. Temporary runner must be stopped with Ctrl+C after test review; stop not verified. For broader use, first establish independent workflow mutation/access controls and isolated execution account/VM; do not enable general-purpose remote execution, arbitrary code or unattended persistence. Preserve evidence in canonical storage and record every validation.",
       "date": null,
-      "sha256": "dbfa0bbe8ace003b9201a624ee9351980f2be104cd6d50661651083c03235f56",
+      "sha256": "abb3270a2139ed9286f375f9ad8fb324e14f297ce0c7940f403856e88f2525b9",
       "headings": [
         "AI Hands — Project State",
+        "2026-11-28 — Golden Gate of Vladimir: live GUI construction PASS, owner visibility pending",
         "2026-11-28 — Red Square static diorama completed and delivered",
         "2026-11-28 — Animation pilot completed; Google Drive delivery verified",
         "Critical verified knowledge — 2026-11-28",
@@ -11038,9 +11039,10 @@
       "domain": "blender-ai-production",
       "status": null,
       "date": null,
-      "sha256": "f5e67293f22d74a204eb5c433fa1fa461123ad0e0b8ffcfe26051edef10bdd4c",
+      "sha256": "b7863d8e15daad5c703e4e3cd9ff57dbb366cbd451b0c6c926a40229ba7e1eee",
       "headings": [
         "Blender AI Production — PROJECT_STATE.md",
+        "2026-11-28 — Golden Gate of Vladimir: live GUI construction PASS, owner visibility pending",
         "2026-11-28 — Golden Gate of Vladimir live GUI pilot",
         "2026-11-28 — Red Square static diorama completed and delivered",
         "2026-11-28 — Red Square architectural diorama (static, owner delegated artistic choice)",
@@ -11083,9 +11085,10 @@
       "domain": "blender-ai-production",
       "status": null,
       "date": null,
-      "sha256": "82ba94e1a6c7b38d17e9457971d3d76bbdd5c163cabe6f7041c590e8ab6510cc",
+      "sha256": "1ad882bcfbe4e0f5511830b164fb5df7e6f71048b20bafd04737ac5fe3ec909d",
       "headings": [
         "Blender AI Production — latest log",
+        "2026-11-28 — Golden Gate of Vladimir: live GUI construction PASS, owner visibility pending",
         "2026-11-28 — Red Square static diorama completed and delivered",
         "2026-11-28 — Animation pilot completed; Google Drive delivery verified",
         "Controller smoke test — PASS (2026-11-28)",
