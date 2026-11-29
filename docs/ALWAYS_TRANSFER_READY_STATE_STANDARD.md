@@ -181,6 +181,18 @@ Before reporting meaningful work as complete, verify both:
 
 If preservation cannot be completed, report that limitation explicitly instead of claiming full completion.
 
+## Automatic New-Chat Continuation — owner reaffirmation 2026-11-29
+
+The owner must never need to request a routine chat migration, handoff summary, or reminder to preserve active project work. This is mandatory across all projects and executors, not a project-specific preference.
+
+**During execution:** after each meaningful change, including a partial run, failed test, new artifact, decision or blocker, update the existing canonical live state and relevant log/knowledge records proactively. Preserve valuable files according to `docs/FILE_ORGANIZATION_STANDARD.md`. Record exact recoverable artifact links/versions, validation scope, outstanding gaps, next safe action and do-not-repeat constraints. Verify the saved records and artifact accessibility; a successful write alone is insufficient. If persistence or access fails, record and disclose the precise blocker and which results remain unverified. Do not present an incomplete checkpoint as transfer-ready.
+
+**At the first actionable message in a new chat or executor session:** when project identity is available from the active project context or request, autonomously enter via global `START_HERE.md` and the live router, then read the canonical project entrypoint, current state, and only the relevant current log, decisions, operation registry and source artifacts. Restore the actual current phase and continue the requested work without waiting for a special migration command, asking for already recoverable information, or repeating verified experiments. Use incremental re-entry where applicable; never let a stale chat summary override durable truth. If identity or necessary access genuinely cannot be resolved, disclose the narrow gap rather than guess.
+
+**Completion gate:** before returning a meaningful work result, confirm that another authorized executor with no prior chat transcript can identify the current project, verified results, exact existing implementation/artifacts, open limitations, and next safe action via the canonical route. The ordinary response should identify any preservation blocker; no separate owner-requested documentation task is required. This is a documentation/readback acceptance gate, not permission to claim a live cross-chat test that was not performed.
+
+Do not create a separate migration document, duplicate live state, or new automation for ordinary chat continuation. Use existing canonical sources and the normal first-message startup route. Automatic continuation means the executor restores context when invoked with the necessary access; it does not require an agent to run in an unopened chat.
+
 ## Transfer Test
 
 An active repository-first project passes the transfer test if a new executor can read:
