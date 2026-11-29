@@ -90,6 +90,10 @@ For the next software item: Master Inventory → correct index → canonical sou
 
 Before proposing Codex, Work, paid API or a new local agent for authorized Windows software operations, check [AI-HANDS-LOCAL-EXEC-001 — ChatGPT Plus local execution](https://github.com/oleg3479881328-code/Project-Execution-OS/blob/main/knowledge-library/verified-technical-solutions/chatgpt-plus-local-execution-via-github-runner.md) and the [AI Hands live state](../ai-hands/PROJECT_STATE.md). Verified bounded Blender, FFmpeg and installation-inventory jobs; no general desktop or arbitrary remote execution. Keep runtime authority in AI Hands; do not duplicate implementation in SOFT.
 
+## OpenGame reference — research only
+
+- 2026-11-29 — [OpenGame canonical reviewed reference](https://github.com/oleg3479881328-code/Reference-Idea-Library/blob/main/reviewed/2026-11-29-opengame-codex-game-studio.md): EXTERNAL / CANDIDATE / NOT INSTALLED. Local Codex + stdio MCP, HTML5/Three.js templates, playtest and optional MP4 trailer. Potential 3D previz/animation donor; no film or Blender replacement claim. Drive index write blocked (403) on this capture; this pointer preserves discovery.
+
 ## Read Next
 
 1. `PROJECT_STATE.md`
