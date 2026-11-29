@@ -1,5 +1,14 @@
 # AI Hands — Project State
 
+## 2026-11-28 — Animation pilot completed; Google Drive delivery verified
+
+[Render run](https://github.com/oleg3479881328-code/AI-Hands-Runner/actions/runs/46204516793), job 141163989526, completed success on AI-Hands-Windows. AI_HANDS_VIDEO reports exact reviewed scene SHA256 115ec392030a4fa44a7f0dfb517c303a144eb2a3460f12074d6c76cdddf2043a, Eevee, 96 distinct frames, 640x360, 24 fps, 4.0 seconds, H.264 yuv420p, render 21.05 sec, MP4 181329 bytes, SHA256 5a7b13eaa94fcee20d7de981441899f2a2f3bb2ca4ab5612131995658ca70707. Downloaded complete [artifact](https://github.com/oleg3479881328-code/AI-Hands-Runner/actions/runs/46204516793/artifacts/15286648237), ZIP 2516766 bytes SHA256 1ec621d6d71d1a892be90be4bb7b5ea7b8aaf727ce0efa53ab5496ed30452382. Independently extracted exact MP4 (matching hash) and confirmed duration, codec, dimensions, fps and 96 decoded frames with ffprobe. Still visual gate already passed; full independent temporal visual review not performed in this delivery turn.
+
+Drive delivery: [playable MP4](https://drive.google.com/file/d/11Z5ij4_EUa7ghBP6tATAojHzKDmhFah3/view?usp=drivesdk) and [complete editable source/evidence ZIP](https://drive.google.com/file/d/112wNtpTMPU2qpAG2EyGM-GJMn97GBFZ4/view?usp=drivesdk), both verified via Drive metadata ID, MIME, exact sizes and parent folder 1fEJ2alXrECPAa5KaOcdxf49HbMP77hna, in Blender AI Production / 20 — EXECUTION & EVIDENCE / 2026-11-28 AI Hands Animation Pilot. Drive metadata did not return checksums; source MP4 hash independently matched. This resolves the earlier cross-connector delivery blocker for this package: use the mounted Google Drive Library file upload route with exact existing destination path, source file ref for exported ZIP, extracted container file for MP4; verify through live Drive metadata. No new Blender execution or runtime changes in this delivery turn. Earlier smoke/pilot archives remain separate outstanding archival items.
+
+---
+
+
 ## Critical verified knowledge — 2026-11-28
 
 Owner explicitly requested permanent preservation of the discovery that ordinary ChatGPT Plus can initiate bounded local Windows jobs through GitHub Runner without recurring Codex, Work or paid AI API. Central reviewed record: [AI-HANDS-LOCAL-EXEC-001](https://github.com/oleg3479881328-code/Project-Execution-OS/blob/main/knowledge-library/verified-technical-solutions/chatgpt-plus-local-execution-via-github-runner.md). All three run records and actual result markers were re-read by ChatGPT during capture. The proven scope is Blender synthetic scene/render, FFmpeg synthetic clip and Windows read-only software inventory. ComfyUI generation and general desktop/file/software control remain unverified. Reuse this method instead of rediscovering it; scope and security restrictions remain in force. No new Windows job was issued for this preservation request.
