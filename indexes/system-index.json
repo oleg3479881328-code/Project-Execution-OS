@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "26ffdfd83725ce7bc970fbfeed90ea90a418e6a8",
-  "generated_at": "2026-11-29T14:59:05-05:00",
+  "repository_commit": "35fe329a2db18430e05b6f8b6e08c3ab1159bc2b",
+  "generated_at": "2026-11-29T15:26:25-05:00",
   "artifact_count": 638,
   "artifacts": [
     {
@@ -927,7 +927,7 @@
       "domain": "design",
       "status": null,
       "date": null,
-      "sha256": "75f42342cc04256ec186960eb0e846a433324a16e57a5f3917a9ad791e42ec22",
+      "sha256": "24c59f1002ceb333b509790ce40d404da9dfb935e4b9ca3af1d369d58a4537ed",
       "headings": [
         "Design Block",
         "Purpose",
@@ -12842,7 +12842,7 @@
       "domain": "website-creation",
       "status": null,
       "date": null,
-      "sha256": "9956f21e037aa938dc4fb79282cd3e75fabea21dc87d5d6cc58ed182b0eef9c1",
+      "sha256": "e70c9f7a37d8c9b901f39d4b29559410aaf1c49005c1b78ce5aa595c68f2a6d7",
       "headings": [
         "Website Creator — TOOL_DONOR_REGISTRY.md",
         "Purpose",
@@ -12862,10 +12862,11 @@
         "Builder.io — RESEARCH CANDIDATE",
         "WordPress — EXTERNAL / CONDITIONAL",
         "Design / Style / Component Donors",
-        "Refero Styles / Refero MCP — STRONG DONOR / CANDIDATE",
+        "AI-assisted design resource catalogue — RESEARCH CANDIDATES (2026-11-29)",
+        "Proposed use within the existing Website Creator / PEOS Design Block",
+        "Acceptance before adoption",
         "Framer — STRONG DONOR / CANDIDATE",
         "UX-UI Agent Skills — STRONG DONOR / CANDIDATE",
-        "21st.dev / Magic MCP — STRONG COMPONENT DONOR / CANDIDATE",
         "Impeccable — CANDIDATE FRONTEND QA",
         "Humanizer — CANDIDATE TEXT QA",
         "Conditional component/motion donors",
