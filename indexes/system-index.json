@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "2907be3d480eff9d47dbfc117ee76b62857bd8c8",
-  "generated_at": "2026-11-28T19:56:34-05:00",
+  "repository_commit": "91c85beda9d9baeda6df9d2d72f1cb1610b45c33",
+  "generated_at": "2026-11-28T19:57:50-05:00",
   "artifact_count": 636,
   "artifacts": [
     {
@@ -10813,9 +10813,10 @@
       "domain": "ai-hands",
       "status": "two bounded native application smoke tests PASS (Blender and FFmpeg); ComfyUI health BLOCKED; no arbitrary project-file execution, production readiness, or unrestricted remote shell. Next safe action: confirm owner starts existing ComfyUI instance (not install a new one); verify its actual loopback endpoint; then separately run reviewed fixed native API health check and a known approved workflow before promoting ComfyUI. Do not repeat Blender/FFmpeg research. Temporary runner must be stopped with Ctrl+C after test review; stop not verified. For broader use, first establish independent workflow mutation/access controls and isolated execution account/VM; do not enable general-purpose remote execution, arbitrary code or unattended persistence. Preserve evidence in canonical storage and record every validation.",
       "date": null,
-      "sha256": "74952a98643dd8983882da5cfdf675f089828c72b261b3f474eb1022c2592125",
+      "sha256": "1b5778fd7be54d6bd40ac2524dba6a55beb278d75fcb614ba2afeebab0f407ea",
       "headings": [
         "AI Hands — Project State",
+        "2026-11-28 — Desktop diagnosis PASS; foreground-gated retry in progress",
         "2026-11-28 — Live visibility acceptance FAILED (owner observation)",
         "2026-11-28 — Golden Gate of Vladimir: live GUI construction PASS, owner visibility pending",
         "2026-11-28 — Red Square static diorama completed and delivered",
@@ -11040,9 +11041,10 @@
       "domain": "blender-ai-production",
       "status": null,
       "date": null,
-      "sha256": "780ced44ab13c1d7f81de68b0956bae9b0c89006e7d8a723028b5665f6b50d89",
+      "sha256": "dce9f83b1ed4e6d2c69c1bbe53743b341b6abfa7c01afaffa5f8502558782192",
       "headings": [
         "Blender AI Production — PROJECT_STATE.md",
+        "2026-11-28 — Desktop diagnosis PASS; foreground-gated retry in progress",
         "2026-11-28 — Live visibility acceptance FAILED (owner observation)",
         "2026-11-28 — Golden Gate of Vladimir: live GUI construction PASS, owner visibility pending",
         "2026-11-28 — Golden Gate of Vladimir live GUI pilot",
