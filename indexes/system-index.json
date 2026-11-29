@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "ae0ab34aa933115cc9fded6bbac3c88b2775daa3",
-  "generated_at": "2026-11-29T13:32:26-05:00",
+  "repository_commit": "2ca2d3fcc26388a4ca8a584bf8376a0601ff5ebd",
+  "generated_at": "2026-11-29T13:32:45-05:00",
   "artifact_count": 637,
   "artifacts": [
     {
@@ -8416,7 +8416,7 @@
       "domain": "knowledge:README.md",
       "status": null,
       "date": null,
-      "sha256": "3ce2d5973c23ef2980f404a2361e70b6a5b6cd13a8f19c1a8b0bcac427d0db45",
+      "sha256": "46385f144a9a39107c3cc7ba302311b695a0a67ffd41bee4ee50a340f1ace9d0",
       "headings": [
         "Central Knowledge Library",
         "Purpose",
@@ -10802,9 +10802,10 @@
       "domain": "ai-hands",
       "status": null,
       "date": null,
-      "sha256": "586be811dc39573f6bf5184ea41b33ec45523b6bbeffbd5511586978a7f3d235",
+      "sha256": "020c2e0bbb824f11e4467debc5b76be472c097ce3be11bdb6bc283ccef0ce03c",
       "headings": [
         "AI Hands",
+        "Browser read-only status channel — 2026-11-29",
         "Current workstream — read first (2026-11-28)",
         "Project",
         "Purpose",
