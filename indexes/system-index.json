@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "35fe329a2db18430e05b6f8b6e08c3ab1159bc2b",
-  "generated_at": "2026-11-29T15:26:25-05:00",
+  "repository_commit": "180fbf632832361b903cdaa8613414193a4cd3eb",
+  "generated_at": "2026-11-29T15:27:13-05:00",
   "artifact_count": 638,
   "artifacts": [
     {
@@ -5821,7 +5821,7 @@
       "domain": "system",
       "status": null,
       "date": null,
-      "sha256": "5a75d2fa2aa2730960a794a9ae3bc4de17ad0680918660b4730baa02cb2dc37c",
+      "sha256": "f697ce4bfa081074cbc183c1993132a0d5c73f1b9cd4eba383fe317b7589f25d",
       "headings": [
         "Always Transfer-Ready State Standard",
         "Purpose",
@@ -5833,6 +5833,7 @@
         "Active Minimum Set",
         "Maintenance Rule",
         "Completion Rule",
+        "Automatic New-Chat Continuation — owner reaffirmation 2026-11-29",
         "Transfer Test",
         "Anti-Bureaucracy Rule",
         "Related Standards",
