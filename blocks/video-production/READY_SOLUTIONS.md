@@ -104,6 +104,15 @@ Use when:
 - Python-based composition or experiments are useful;
 - lightweight scripted editing is enough.
 
+## Reverse video analysis — REA-Video (candidate, 2026-11-29)
+
+- Sources: https://github.com/JuneYaooo/rea-video ; https://www.reavideo.ai/ ; https://videomd.github.io/videomd/ . Apache-2.0; README rechecked 2026-11-29.
+- Agent-oriented CLI and skill for shot-by-shot breakdown of filmed, generated, or code-rendered video; layered VIDEO.md for agents and HTML/PDF reports for humans. Documentation describes shot boundaries, pacing, beat alignment, BPM, voice/music/effects, captions, visual evidence and remake guidance. Camera, lighting, composition, color and production-method inferences require visual verification rather than assuming ground truth. Highlight extraction is advertised. It does not itself render a finished video.
+- Official documented prerequisites: FFmpeg and Python 3.10+. Codex install route: `codex plugin marketplace add JuneYaooo/rea-video`, then `codex plugin add rea-video@rea-video`. Agent installs CLI on first breakdown. Claude Code has a separate documented plugin route. Offline tools-only mode first; optional Gemini or Doubao via authorized endpoint/key only with explicit consent to external media processing and costs. No paid calls or installation performed here.
+- Proposed integration: reference on Drive → REA-Video → VIDEO.md and human report → ChatGPT interprets narrative and selects verified actual source scenes → FFmpeg frame-exact edit and clean-cut QA → deliver MP4, timeline and analysis to Drive. Do not replace existing workflow until comparison passes. Preserve variable shot lengths, human actions and emotions; do not blindly imitate durations or fabricate missing footage.
+- Benchmark already available: [Provence reference](https://drive.google.com/file/d/1OQJbFUK9FFWnz6FVL1Ib_5vqhYQ0qKv9/view), [existing frame analysis archive](https://drive.google.com/file/d/1k-UkGRyz5ireFKWROT0H1y_dOTTJDiAK/view). Prior analysis: 968 frames, 23.976 FPS, 24 content shots and 3 outro intervals; audio beat analysis not performed. Compare exact frame/PTS boundaries (precision/recall and ±1 frame agreement), transitions, shot descriptions, rhythm, beat evidence, coverage, elapsed time and cost. Manually adjudicate differences; existing map is a baseline, not infallible ground truth. Preserve outputs on Drive. Secondary test on Allie & Cyrus source footage for Super 8 technical flashes and clean cuts only after reference test.
+- Status: documentation reviewed; CANDIDATE / NOT INSTALLED / NOT BENCHMARKED. Author's accuracy metrics are not our validation. No new analyzer or service until donor feasibility checked.
+
 ## Programmatic Explainer / Frame-Production Donors
 
 ### anything2explainer
