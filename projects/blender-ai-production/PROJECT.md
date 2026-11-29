@@ -167,6 +167,10 @@ Do not restart the neighboring experiment.
 - Do not claim Luna economics or production readiness until task-specific benchmark evidence exists.
 - Unverified names `RFingAdam`, `newo-ether`, and `comfyui-blender-temporal` are not project donors unless a real source is later established.
 
+## OpenGame reference — research only
+
+- 2026-11-29 — [OpenGame candidate donor](https://github.com/oleg3479881328-code/Reference-Idea-Library/blob/main/reviewed/2026-11-29-opengame-codex-game-studio.md): browser 3D environments, camera/character animation and gameplay video capture are a separate candidate experiment, not an accepted Blender/VFX replacement. No change to current runner validation or production priorities.
+
 ## Read Next
 
 1. `AGENTS.md`
