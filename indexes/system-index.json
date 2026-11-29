@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "22057f51d66d79482e78247aa533ca4fc32f29cd",
-  "generated_at": "2026-11-29T14:39:09-05:00",
-  "artifact_count": 637,
+  "repository_commit": "26ffdfd83725ce7bc970fbfeed90ea90a418e6a8",
+  "generated_at": "2026-11-29T14:59:05-05:00",
+  "artifact_count": 638,
   "artifacts": [
     {
       "path": "AGENTS.md",
@@ -8416,7 +8416,7 @@
       "domain": "knowledge:README.md",
       "status": null,
       "date": null,
-      "sha256": "46385f144a9a39107c3cc7ba302311b695a0a67ffd41bee4ee50a340f1ace9d0",
+      "sha256": "7c2dfc301c5a789a8b443dd5520a87b9c386578b2eca608c12b2ccf3158c630e",
       "headings": [
         "Central Knowledge Library",
         "Purpose",
@@ -8425,7 +8425,8 @@
         "Useful Entry Categories",
         "Entry Content",
         "Anti-Dump Rule",
-        "Reviewed cross-project solutions"
+        "Reviewed cross-project solutions",
+        "Candidate strategies pending validation"
       ]
     },
     {
@@ -9269,6 +9270,23 @@
         "Risks And Limits",
         "Related Standards",
         "Review Needed Before Activation"
+      ]
+    },
+    {
+      "path": "knowledge-library/workflow-lessons/chatgpt-plus-december-2026-usage-strategy.md",
+      "title": "ChatGPT Plus — December 2026 usage strategy",
+      "type": "knowledge-entry",
+      "domain": "knowledge:workflow-lessons",
+      "status": null,
+      "date": "2026-11-29",
+      "sha256": "f96a5c0a3d92b58ee2a1c947ee17e4269fce0aeca497e6469c27f0403f5f371d",
+      "headings": [
+        "ChatGPT Plus — December 2026 usage strategy",
+        "Confirmed provider facts (checked 2026-11-29)",
+        "Proposed operating strategy",
+        "Existing Project Execution OS leverage",
+        "Validation: first week of December 2026",
+        "Scope and triggers"
       ]
     },
     {
