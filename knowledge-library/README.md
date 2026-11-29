@@ -65,3 +65,4 @@ Do not promote a historical claim as an active solution until current evidence s
 ## Reviewed cross-project solutions
 
 - [AI-HANDS-LOCAL-EXEC-001 — Ordinary ChatGPT Plus local execution via GitHub Runner](verified-technical-solutions/chatgpt-plus-local-execution-via-github-runner.md): three verified bounded Windows jobs; reuse for authorized local operations without recurring Codex/Work/API. Not a general-purpose remote shell or production executor.
+- [CHATGPT-BROWSER-READ-001 — Read-only live browser tab context](verified-technical-solutions/chatgpt-browser-read-only-tab-context.md): verified ordinary-chat tab listing and textual page inspection; reuse before requesting screenshots when sufficient. No browser control or permanent availability established.
