@@ -115,6 +115,31 @@ Use when:
 
 ## Programmatic Explainer / Frame-Production Donors
 
+### Cinetic 2 — agent-directed motion films (2026-11-30)
+
+Status: **external candidate / documentation reviewed / not installed / not locally benchmarked**. Priority candidate for programmatic product videos; not a validated executable capability. Preserve existing Remotion/FFmpeg architecture; do not build a competing motion library before testing this donor.
+
+Sources (checked 2026-11-30):
+- [Repository / README](https://github.com/Leonxlnx/cinetic), [SKILL.md](https://github.com/Leonxlnx/cinetic/blob/main/skills/cinetic/SKILL.md), [releases](https://github.com/Leonxlnx/cinetic/releases), [MIT license](https://github.com/Leonxlnx/cinetic/blob/main/LICENSE).
+- [Official Cinetic 2 launch film — direct MP4](https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-2-launch.mp4): one minute, 1920×1080, with sound, made by an agent using the skill itself, per author.
+- [Comotion showcase](https://comotion.design/v/cinetic): 30-second launch film; accompanying prompt is a retrospective reconstruction, not the original prompt.
+- [Ordalin demos and independent test](https://ordalin.com/skills/cinetic): New in cinetic 1.1 (30 s), Kiln launch teaser (25 s), Ledgerly feature loop (10 s), Quire vertical 9:16 social (12 s), Halden logo sting (6 s). These five author demos were made with versions 1.0/1.1, not 2.0. Independent tests dated 2026-11-11 report Fable 5.2: 15.13 s, 18 min, $6.26, three failed forensic checks and 18 warnings; Opus 5.5: 13.97 s, 18 min, $3.60, four visual flags. Historical external results, not our cost or Codex benchmark. Older setup requirements do not override v2 documentation.
+- [MotionHunt Remotion gallery](https://motion-hunt.com/tools/remotion): general Remotion inspiration, not all Cinetic.
+- [Remotion licensing](https://www.remotion.dev/docs/license/pricing), [FAQ](https://www.remotion.dev/docs/license/faq), [terms](https://www.remotion.dev/docs/terms).
+- Discovery: owner-supplied screenshot of Sergey Pimenov Facebook post, 2026-11-30; original post URL not supplied. Reported 1511 stars is historical screenshot information, not a current metric. Primary repository confirms 192 motion pieces.
+
+What it provides:
+- Coding-agent skill plus Remotion 4 starter kit: 192 reusable motion pieces, 15 graphic worlds, typography, camera/3D, UI and pointer animation, transitions, imagery, logos/icons, sound cues; story-first direction rather than assembling generic slides.
+- Workflow: scaffold with new-film.mjs → BRIEF.md → story/concept/devices/BEATS.md → one frame timeline T and sections → visual checks → motion/polish passes → licensed music/SFX → final MP4, contact sheet and CREDITS.md.
+- QA: TypeScript check, 36-frame sheet, full-size stills, strips and every-frame join inspection, motion/check scripts; 20-point rubric with threshold 17, at least two motion passes and two polish passes. Automated checks do not guarantee artistic quality or absence of errors.
+- Official Skills CLI: `npx skills add Leonxlnx/cinetic`; pinned Codex route `npx skills add Leonxlnx/cinetic#v2.0.0 -a codex`. Verify installation and actual version before execution. Node 22+, FFmpeg 6+ with ffprobe, Chromium (Remotion downloads headless shell); network for dependencies and fetching audio/logos, local rendering possible offline afterward. Half-size previews; one render at a time; `CINETIC_GL=swangle` if GPU unstable. No Python required by current v2 README.
+- Cinetic MIT; Remotion separate license (free for qualifying individuals/teams up to 3 people, including commercial use, subject to terms). Music/SFX/marks require separate rights checks and attribution; Mixkit and CC BY 4.0 music are documented sources. No claim of zero agent/compute cost.
+
+PEOS role and proposed pilot:
+- ChatGPT brief/directorial task → Codex + Cinetic → Remotion exact-frame motion render → FFmpeg finishing/technical QA → MP4 + editable source + BRIEF/BEATS/CREDITS + contact sheet to canonical Drive destination. REA-Video remains reference-analysis candidate; FFmpeg remains media processing; Cinetic is motion-film authoring, not replacement for selecting real wedding footage.
+- Strong fit: product launches, Chrome extension demos, website/app UI walkthroughs, teasers, animated educational Shorts, typography, logo intros/outros. For Olga Polo wedding Reels, use selectively for title/logo/graphics; do not impose continuous-motion or rapid-beat rules on real cinematic footage.
+- First pilot: 15–30 s advertisement for an existing app/extension using real UI and brand; optional 9:16 adaptation after landscape acceptance. Use existing execution route; no new framework. Verify exact agreed duration/FPS/resolution, no clipped UI/text, smooth joins, synced music/effects, playback, rights/credits, editable source, elapsed time and agent/render costs, Drive readback. Compare with author examples; only promote after real acceptance. No installation, render, or capability status promotion authorized/performed during reference capture.
+
 ### anything2explainer
 
 Repository:
