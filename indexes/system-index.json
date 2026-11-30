@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "776e590dbca51b7d07744367d08012a07914490a",
-  "generated_at": "2026-11-30T13:39:12-05:00",
+  "repository_commit": "14617816373a27d0add7e7983cb7d3472ddc0f58",
+  "generated_at": "2026-11-30T13:55:55-05:00",
   "artifact_count": 638,
   "artifacts": [
     {
@@ -6683,14 +6683,14 @@
     },
     {
       "path": "docs/HARNESS_ENGINEERING_STANDARD.md",
-      "title": "Harness Engineering Standard v3",
+      "title": "Harness Engineering Standard v4",
       "type": "system-standard",
       "domain": "system",
       "status": null,
       "date": null,
-      "sha256": "c1566e5db45b1a24ac0152ebe687285023ffe64d575c1b9d83758fc2c4e20359",
+      "sha256": "e8aa4e9a1cd45bbc62d7ffb1a87f27f4c55901ed412672507b0f205754d0fd3d",
       "headings": [
-        "Harness Engineering Standard v3",
+        "Harness Engineering Standard v4",
         "Purpose",
         "Source Trail",
         "Scope",
@@ -6700,6 +6700,7 @@
         "Model-Visible Reconstruction Law",
         "Capability Seam Rule",
         "Fail-Closed Runtime Law",
+        "Mandatory Tool Access Verification Gate — owner-approved 2026-11-30",
         "Per-Call Policy Resolution",
         "Interruption Recovery Law",
         "Delegated Worker Lineage Rule",
@@ -7502,12 +7503,13 @@
       "domain": "system",
       "status": null,
       "date": null,
-      "sha256": "2ea35227f8d62fefd1a62935076c12069c906b696e85ec4eb4483438fb118ac7",
+      "sha256": "99c0cd19d12600d98b953aa58e0d7e159e6475207d6c5863f0dba0064c959c86",
       "headings": [
         "Project Execution OS Router",
         "Purpose",
         "Recursive Routing Rule",
         "Cross-cutting storage route (mandatory when files are involved)",
+        "Cross-cutting tool access verification (mandatory before unavailability claims)",
         "Routes",
         "Boundary",
         "Final Rule"
