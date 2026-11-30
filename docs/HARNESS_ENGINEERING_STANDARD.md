@@ -1,4 +1,4 @@
-# Harness Engineering Standard v3
+# Harness Engineering Standard v4
 
 ## Purpose
 
@@ -111,6 +111,21 @@ Examples:
 - enforcement is partial -> report partial, never full.
 
 Tool or provider errors should identify what failed rather than encourage the agent to invent an unverified workaround.
+
+### Mandatory Tool Access Verification Gate — owner-approved 2026-11-30
+
+Applies across all projects, clients, agents, connectors, tools and executor channels, including ordinary chat. Before claiming that a tool, write permission, connection, executor, or execution route is unavailable, or asking the owner to switch chats, reconnect, reinstall, or manually perform an otherwise executable task:
+
+1. Discover the actual tools currently exposed, including deferred/ discoverable actions where supported. Do not infer absence from an earlier assistant answer, a missing familiar tool name, or a different model/interface.
+2. Resolve the existing canonical execution route and perform the smallest safe live read/probe against the intended resource; inspect current permissions for the requested operation where supported.
+3. Distinguish tool discovery, connector authentication, resource authorization, operation/endpoint support, and downstream executor readiness. A failure of one endpoint does not establish that the entire connector or route is unavailable. Historical success is evidence of prior capability, not current runtime readiness.
+4. If the necessary authorized operation is available, execute it and verify its actual outcome. Do not require a new chat or return instructions instead of performing an already authorized task. Never perform an unnecessary write solely to prove access; use the real authorized task or a read-only probe.
+5. If a real call fails, inspect the exact error and the established recovery route. Re-discover/retry only where appropriate and safe; do not duplicate a potentially accepted mutation. Report the narrow verified failure, what remains unknown, and the minimum necessary owner action only if unavoidable. If discovery itself is unavailable, explicitly label that limitation rather than claiming a verified outage.
+6. Recheck after relevant session/permission changes or contradictory evidence. Never assert that a tool vanished without evidence. Do not imply that connector permissions confer owner authorization or bypass any safety/approval requirement.
+
+Regression case (2026-11-30): the same ChatGPT conversation successfully triggered a bounded Blender GUI job and subsequently twice claimed it lacked GitHub write/Runner access without checking. Fresh discovery and private-repository metadata confirmed read/write permission; the completed job returned SUCCESS. Direct runner-list endpoint was unsupported, so current Windows runner online/idle status remained unknown. Correct behavior is to retain the proven route, use supported checks and execute the next authorized bounded job, not invent a chat-switch requirement.
+
+Acceptance: before any unavailable-channel claim, the current turn contains actual discovery/probe evidence or a precise explanation of why that evidence cannot be obtained. Before reporting an execution result, verify the relevant downstream outcome separately. This is a mandatory behavioral gate, not proof that every model or host runtime mechanically enforces it.
 
 ### Per-Call Policy Resolution
 
