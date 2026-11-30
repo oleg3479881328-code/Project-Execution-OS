@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "7d313592be0098fdc99e60c88314e3c86bfe4736",
-  "generated_at": "2026-11-30T14:46:34-05:00",
-  "artifact_count": 638,
+  "repository_commit": "3b8ab3531e7ec06c80b432da82902fceb3790d17",
+  "generated_at": "2026-11-30T14:49:30-05:00",
+  "artifact_count": 639,
   "artifacts": [
     {
       "path": "AGENTS.md",
@@ -11132,6 +11132,25 @@
         "Do Not Repeat",
         "Next Safe Actions",
         "Durable Locations"
+      ]
+    },
+    {
+      "path": "projects/blender-ai-production/TEXTBOOK.md",
+      "title": "Blender AI Production — HARD TECHNICAL STANDARD — NEW CHAT START HERE — 2026-11-30",
+      "type": "project-artifact",
+      "domain": "blender-ai-production",
+      "status": "LOCAL-PROVEN for the fixed jobs and GUI mode below; not blanket production or arbitrary live control.",
+      "date": null,
+      "sha256": "b5f9e106d4c1d353b4bda5ca4c0a5c4916969a5a350263a7686b0e4df7856687",
+      "headings": [
+        "Blender AI Production — HARD TECHNICAL STANDARD — NEW CHAT START HERE — 2026-11-30",
+        "Purpose and authority",
+        "1. Proven bounded control of local Blender from ordinary ChatGPT",
+        "2. Visible foreground Blender build",
+        "3. Selective reuse of Blender Skills",
+        "4. Magazine / photo album page-turn template",
+        "5. Render and acceptance workflow",
+        "6. Durable method preservation and continuation"
       ]
     },
     {
