@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "14dcb469db7685aa38dafb9982a55861d9c67f99",
-  "generated_at": "2026-11-30T13:38:50-05:00",
+  "repository_commit": "776e590dbca51b7d07744367d08012a07914490a",
+  "generated_at": "2026-11-30T13:39:12-05:00",
   "artifact_count": 638,
   "artifacts": [
     {
@@ -11082,7 +11082,7 @@
       "domain": "blender-ai-production",
       "status": null,
       "date": null,
-      "sha256": "7a689fa032a466b724915336f2a8ea0018e0bad99824dac58c0669e40c7abbf1",
+      "sha256": "8b4730e8438da04fe2169fc8088d0b7a78be9978dfd9a11e6c059303e4e1675a",
       "headings": [
         "Blender AI Production — PROJECT_STATE.md",
         "2026-11-30 — Blender Skills visible donor pilot — owner screenshot confirms GUI and geometry",
