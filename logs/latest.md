@@ -5,6 +5,10 @@ Marker: PEOS_TOP_DOWN_ARCHITECTURE_AUDIT_ACCEPTED
 Task-ID: peos-top-down-architecture-audit-2026-09-09
 Status: Completed the top-down architecture review of Project Execution OS and integrated the accepted clarification into the canonical project entrypoint without creating a competing startup workflow, fixed hierarchy, or parallel architecture standard.
 
+## 2026-11-30 — Tool access verification gate
+
+Owner approved correction after repeated unverified claims that the GitHub/Runner route was unavailable. Existing harness standard reused; no parallel standard or new runtime created. Standard commit [da697913](https://github.com/oleg3479881328-code/Project-Execution-OS/commit/da69791346648687bb40cae67c84bb974ef918a5); router commit [14617816](https://github.com/oleg3479881328-code/Project-Execution-OS/commit/14617816373a27d0add7e7983cb7d3472ddc0f58). Both exact readbacks PASS. Documentation and route verification complete; independent cross-session behavioral enforcement not yet tested. Prior architecture audit below retained. No changes to local Runner or Blender performed by this correction.
+
 ## Verdict
 
 ```text
