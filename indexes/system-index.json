@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "3b8ab3531e7ec06c80b432da82902fceb3790d17",
-  "generated_at": "2026-11-30T14:49:30-05:00",
+  "repository_commit": "bde6673d7047dde1b689e17be9de884f5c1a1fe8",
+  "generated_at": "2026-11-30T14:49:51-05:00",
   "artifact_count": 639,
   "artifacts": [
     {
@@ -11003,7 +11003,7 @@
       "domain": "blender-ai-production",
       "status": null,
       "date": null,
-      "sha256": "298138fa93c06e791588581f3832a4fb121987ae54a925e93b45d0e5dec6c6e5",
+      "sha256": "5db4cf38b665ae1be07dcd45c65b4e72f5ab31b11083211fc6df3fd6fa332e84",
       "headings": [
         "Blender AI Production — Agent Instructions",
         "Required Entry Order",
@@ -11062,10 +11062,10 @@
       "domain": "blender-ai-production",
       "status": null,
       "date": null,
-      "sha256": "b9e52ae9e150af33f0af2a3ab8e676f04aa5861bc1c7804cda55322fcfb1a46e",
+      "sha256": "37980c45083d80a5b0bfd129c3deeb2a5acb0e324bd3ec13752b2730b5b0d786",
       "headings": [
         "Blender AI Production — PROJECT.md",
-        "Current continuation (2026-11-28)",
+        "Current continuation (2026-11-30)",
         "Project",
         "Purpose",
         "Source Of Truth",
