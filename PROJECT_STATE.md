@@ -9,6 +9,10 @@ active_branch: main
 
 # PROJECT_STATE.md
 
+## Cross-cutting reliability update — 2026-11-30
+
+Owner-approved mandatory tool access verification is now part of [Harness Engineering Standard v4](docs/HARNESS_ENGINEERING_STANDARD.md#mandatory-tool-access-verification-gate--owner-approved-2026-11-30), activated through the [global router](docs/ROUTER.md#cross-cutting-tool-access-verification-mandatory-before-unavailability-claims). Both documents were committed and exact content readback passed. This repairs false unavailable-channel claims; it does not change connector permissions, runtime architecture, or authorize new execution. Future agents must distinguish unsupported endpoints from whole-channel failure and verify live availability before escalating to the owner. Behavioral regression enforcement across independent sessions remains untested.
+
 ## Current State
 
 `Project Execution OS` is active and transfer-ready.
