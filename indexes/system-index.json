@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "14617816373a27d0add7e7983cb7d3472ddc0f58",
-  "generated_at": "2026-11-30T13:55:55-05:00",
+  "repository_commit": "9faf073dc71891af6d070e925311952a0d124df7",
+  "generated_at": "2026-11-30T14:08:08-05:00",
   "artifact_count": 638,
   "artifacts": [
     {
@@ -132,9 +132,10 @@
       "domain": "system",
       "status": "transfer_ready",
       "date": "- `docs/KNOWLEDGE_SYSTEM.md` -> v3;",
-      "sha256": "e1236aed563462016f0b9a4a2b386d2cc69d87c657a2c595ca8bad636074d5de",
+      "sha256": "1f3200a4a56fa5424825c0e3305fbc0a93eae7219a793bb8cea3bdffc996f228",
       "headings": [
         "PROJECT_STATE.md",
+        "Cross-cutting reliability update — 2026-11-30",
         "Current State",
         "Latest Architecture Milestone — 2026-09-09 — Top-Down Audit",
         "Latest Integration Milestone — 2026-08-30 — Archify Candidate",
@@ -9928,9 +9929,10 @@
       "domain": "system",
       "status": "Completed the top-down architecture review of Project Execution OS and integrated the accepted clarification into the canonical project entrypoint without creating a competing startup workflow, fixed hierarchy, or parallel architecture standard.",
       "date": "2026-09-09",
-      "sha256": "dbb89d82b6aeef0995ee41a00bb11ad7df127809d128492daa35a3a7aff3b3de",
+      "sha256": "7ad446c454c147c8a41507be65ddd81fce85f4c38d3b397804b7c8d98b0e0e92",
       "headings": [
         "Latest Executor Status",
+        "2026-11-30 — Tool access verification gate",
         "Verdict",
         "Canonical architecture now explicit",
         "Changes made",
@@ -11084,9 +11086,10 @@
       "domain": "blender-ai-production",
       "status": null,
       "date": null,
-      "sha256": "8b4730e8438da04fe2169fc8088d0b7a78be9978dfd9a11e6c059303e4e1675a",
+      "sha256": "e9c298a4a59d7422e0b93e93c183b8b482cb8d7061731ccf3c6b2d99cecafe36",
       "headings": [
         "Blender AI Production — PROJECT_STATE.md",
+        "2026-11-30 — Extended Golden Gate visible Blender Skills run — in progress",
         "2026-11-30 — Blender Skills visible donor pilot — owner screenshot confirms GUI and geometry",
         "2026-11-28 — Golden Gate 360 orbit — anchor gate PASS, render launched",
         "2026-11-28 — Foreground GUI visibility confirmed by owner screenshot",
@@ -11135,9 +11138,10 @@
       "domain": "blender-ai-production",
       "status": null,
       "date": null,
-      "sha256": "2842a758deb4b1b9a890d348372c3b6014190a9b90f33c09f5f98669087539d2",
+      "sha256": "7ec255dbb60576ca8566d84604ede53a1c27b2bbc743052058cbda8d7a1bf1eb",
       "headings": [
         "Blender AI Production — latest log",
+        "2026-11-30 — Extended Golden Gate visible Blender Skills run — in progress",
         "2026-11-28 — Foreground GUI visibility confirmed by owner screenshot",
         "2026-11-28 — Live visibility acceptance FAILED (owner observation)",
         "2026-11-28 — Golden Gate of Vladimir: live GUI construction PASS, owner visibility pending",
