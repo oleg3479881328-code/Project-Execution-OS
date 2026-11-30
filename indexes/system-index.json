@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "f5887ad87daaaa448085fe7982ba44cd62aef02c",
-  "generated_at": "2026-11-30T14:11:55-05:00",
+  "repository_commit": "d9f809721d6b73d12006b1d8a5b2d8051c597c26",
+  "generated_at": "2026-11-30T14:15:49-05:00",
   "artifact_count": 638,
   "artifacts": [
     {
@@ -11086,9 +11086,10 @@
       "domain": "blender-ai-production",
       "status": null,
       "date": null,
-      "sha256": "ad5f7e6a67c11ab70a3567f6cfca3d00475ed496376a20458f602c236f4756c4",
+      "sha256": "d47b42702dc351dba874c8c9a7797a331f994b55ddbf556c822630fa3f2c757b",
       "headings": [
         "Blender AI Production — PROJECT_STATE.md",
+        "2026-11-30 — Visible Blender Skills tests completed; archive integrity verified; Drive upload blocked",
         "2026-11-30 — Extended Golden Gate visible Blender Skills run — in progress",
         "2026-11-30 — Blender Skills visible donor pilot — owner screenshot confirms GUI and geometry",
         "2026-11-28 — Golden Gate 360 orbit — anchor gate PASS, render launched",
@@ -11138,9 +11139,10 @@
       "domain": "blender-ai-production",
       "status": null,
       "date": null,
-      "sha256": "7ec255dbb60576ca8566d84604ede53a1c27b2bbc743052058cbda8d7a1bf1eb",
+      "sha256": "a4d30b267ba0fbf4a055058abc6d624547e8efd581861b7f7694af091325e027",
       "headings": [
         "Blender AI Production — latest log",
+        "2026-11-30 — Visible Blender Skills tests completed; archive integrity verified; Drive upload blocked",
         "2026-11-30 — Extended Golden Gate visible Blender Skills run — in progress",
         "2026-11-28 — Foreground GUI visibility confirmed by owner screenshot",
         "2026-11-28 — Live visibility acceptance FAILED (owner observation)",
