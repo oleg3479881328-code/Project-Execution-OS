@@ -26,6 +26,10 @@ Do not append an unrelated next-project question after answering the active requ
 
 For any task that creates, edits, processes, imports, exports, saves or delivers a valuable file artifact, including video and audio, open `docs/FILE_ORGANIZATION_STANDARD.md` in addition to the selected project/domain route before execution and apply its delivery acceptance rule before completion. This applies on every new chat and agent re-entry, even when the primary route is already known. Use the standard as the single canonical storage policy; do not duplicate it here.
 
+## Cross-cutting tool access verification (mandatory before unavailability claims)
+
+Before declaring a tool, connector, permission, execution channel or executor unavailable, or requesting that the owner switch chats or manually execute an otherwise supported action, apply the `Mandatory Tool Access Verification Gate` in `docs/HARNESS_ENGINEERING_STANDARD.md`. This applies in every routed project and ordinary chat execution; use live discovery and safe probes, not prior assistant claims. Follow the existing route when supported.
+
 ## Routes
 
 - existing project selection, project registry, project list, project catalogue, choosing or locating an existing project, or entry into a specific existing project when a narrower direct route is not already available -> `projects/ROUTER.md`
