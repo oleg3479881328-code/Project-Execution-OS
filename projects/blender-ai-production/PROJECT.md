@@ -1,8 +1,8 @@
 # Blender AI Production — PROJECT.md
 
-## Current continuation (2026-11-28)
+## Current continuation (2026-11-30)
 
-For the owner-approved ordinary ChatGPT Plus → GitHub → Windows runner → Blender CLI/bpy experiment, first read [current state](PROJECT_STATE.md) and the [AI Hands canonical continuation](../ai-hands/PROJECT_STATE.md). This bounded candidate route needs no ongoing Codex/Work/paid AI API, but has not passed end-to-end validation. The existing Blender MCP research and production scope below remain relevant for later work; do not repeat them to install the runner.
+For the owner-approved ordinary ChatGPT Plus → GitHub → Windows runner → Blender CLI/bpy workflow, first read the [canonical project textbook](TEXTBOOK.md), then [current state](PROJECT_STATE.md) and the [AI Hands canonical continuation](../ai-hands/PROJECT_STATE.md) as needed. The bounded visible GUI build and native scripted animation routes are locally proven; full production acceptance remains task-specific. No ongoing Codex/Work/paid AI API was needed for the proven jobs. The existing Blender MCP research and production scope below remain relevant for later work; do not repeat them to install the runner.
 
 ## Project
 
@@ -23,6 +23,9 @@ The first concrete acceptance case is the frozen-champagne shot: a foreground su
 
 Canonical project entrypoint:
 - `projects/blender-ai-production/PROJECT.md`
+
+Canonical reusable methods / project textbook:
+- `projects/blender-ai-production/TEXTBOOK.md`
 
 Local agent / execution contract:
 - `projects/blender-ai-production/AGENTS.md`
@@ -173,14 +176,15 @@ Do not restart the neighboring experiment.
 
 ## Read Next
 
-1. `AGENTS.md`
-2. `PROJECT_STATE.md`
-3. `logs/latest.md`
-4. Drive donor audit: https://docs.google.com/document/d/1_Ftr5qRFPhbPcjS1baNQ1kEZaYxVuohnmDQZFmklL3I/edit
-5. `../../blocks/video-production/FRAME_ADDRESSABLE_PRODUCTION.md`
-6. `../../blocks/video-production/GENERATIVE_FRAME_PRODUCTION.md`
-7. Existing MCP research: https://docs.google.com/document/d/1NDScqwJL9V5j2Pyh_WijYh-aDay3aSMaWUfj-qyeEj8/edit
-8. Frame-by-frame research: https://docs.google.com/document/d/1ws9EXpciQxrF1_A-p8UVB6BchxKgs8cli-qBtId41Us/edit
-9. Subject-isolation research: https://docs.google.com/document/d/1Slck3DEFjxywm7iZ0vmSz9V0JoPcwOhopduC0wT-2s4/edit
-10. `../ai-hands/PROJECT.md`
-11. `../../docs/EXISTING_SOLUTION_FIRST_STANDARD.md`
+1. [Canonical project textbook](TEXTBOOK.md) — accepted methods, executable workflow references and QA
+2. `AGENTS.md`
+3. `PROJECT_STATE.md`
+4. `logs/latest.md`
+5. Drive donor audit: https://docs.google.com/document/d/1_Ftr5qRFPhbPcjS1baNQ1kEZaYxVuohnmDQZFmklL3I/edit
+6. `../../blocks/video-production/FRAME_ADDRESSABLE_PRODUCTION.md`
+7. `../../blocks/video-production/GENERATIVE_FRAME_PRODUCTION.md`
+8. Existing MCP research: https://docs.google.com/document/d/1NDScqwJL9V5j2Pyh_WijYh-aDay3aSMaWUfj-qyeEj8/edit
+9. Frame-by-frame research: https://docs.google.com/document/d/1ws9EXpciQxrF1_A-p8UVB6BchxKgs8cli-qBtId41Us/edit
+10. Subject-isolation research: https://docs.google.com/document/d/1Slck3DEFjxywm7iZ0vmSz9V0JoPcwOhopduC0wT-2s4/edit
+11. `../ai-hands/PROJECT.md`
+12. `../../docs/EXISTING_SOLUTION_FIRST_STANDARD.md`
