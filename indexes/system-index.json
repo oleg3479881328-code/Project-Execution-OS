@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "1c56cdc8c83988b24f2d792bb3fd017c456b3cd4",
-  "generated_at": "2026-11-30T14:19:15-05:00",
+  "repository_commit": "7d313592be0098fdc99e60c88314e3c86bfe4736",
+  "generated_at": "2026-11-30T14:46:34-05:00",
   "artifact_count": 638,
   "artifacts": [
     {
@@ -11086,9 +11086,10 @@
       "domain": "blender-ai-production",
       "status": null,
       "date": null,
-      "sha256": "73f9a5abf9c96e207072041e705f02e3e388dd685e74c654f341b8227a32d950",
+      "sha256": "de829ae192545d358e69604d4700244f5d1db882f7104f0206a7da56bd552df1",
       "headings": [
         "Blender AI Production — PROJECT_STATE.md",
+        "2026-11-30 — Magazine V1 runtime PASS; V2 refinement launched",
         "2026-11-30 — Magazine Page Flip prototype launched",
         "2026-11-30 — Visible Blender Skills tests completed; archive integrity verified; Drive upload blocked",
         "2026-11-30 — Extended Golden Gate visible Blender Skills run — in progress",
@@ -11140,9 +11141,10 @@
       "domain": "blender-ai-production",
       "status": null,
       "date": null,
-      "sha256": "a4d30b267ba0fbf4a055058abc6d624547e8efd581861b7f7694af091325e027",
+      "sha256": "78f69c939d584cbc4aad9fe1a62a920def4908cfaa23abf3779eda0b1ec9fcdd",
       "headings": [
         "Blender AI Production — latest log",
+        "2026-11-30 — Magazine V1 runtime PASS; V2 refinement launched",
         "2026-11-30 — Visible Blender Skills tests completed; archive integrity verified; Drive upload blocked",
         "2026-11-30 — Extended Golden Gate visible Blender Skills run — in progress",
         "2026-11-28 — Foreground GUI visibility confirmed by owner screenshot",
