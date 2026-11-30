@@ -10,6 +10,8 @@ Status: LOCAL-PROVEN for the fixed jobs and GUI mode below; not blanket producti
 
 Architecture: ordinary ChatGPT coordinator → authenticated GitHub connector → private [AI-Hands-Runner](https://github.com/oleg3479881328-code/AI-Hands-Runner) → existing repository-scoped Windows self-hosted runner → installed Blender 5.2.1 LTS native Python (bpy) → structured evidence, renders and GitHub Actions results. Reuse [AI Hands verified execution method](../../knowledge-library/verified-technical-solutions/chatgpt-plus-local-execution-via-github-runner.md) and [AI Hands state](../ai-hands/PROJECT_STATE.md). No recurring Codex, Work or separate paid AI API was needed for these bounded runs. Do not install another runner, create another transport, switch chats or substitute MCP simply because an assistant claimed the tools were unavailable.
 
+Owner-approved operating mode: owner states the goal and observes the visible Blender work; controller independently performs supported technical steps, edits saved scene copies, launches jobs, verifies evidence and iterates. Do not ask the owner to paste scripts, run commands, or switch chats if the existing authorized channel works. Normal OS focus restrictions, credentials, destructive/privileged actions and other approval boundaries remain.
+
 Before each job:
 
 1. Discover actual connector actions (including deferred tools); read private repository metadata and confirm permission relevant to the requested operation. Check recent runs for conflicting active jobs. Direct runner-list endpoint was unsupported; this does not establish an offline runner. Current readiness is proven by actual job acceptance/execution, not historical success.
@@ -40,7 +42,7 @@ Status: LOCAL-PROVEN for ONE hard-surface skill, not the whole library.
 
 ## 4. Magazine / photo album page-turn template
 
-Status: LOCAL-PROVEN V1 runtime/structural/anchor decode; owner provisional observation; independent visual/temporal acceptance not complete. V2 is a candidate, not yet accepted at capture.
+Status: LOCAL-PROVEN V1 runtime/structural/anchor decode; owner provisional observation; independent visual/temporal acceptance not complete. V2 is LOCAL-PROVEN for hash-gated scene refinement, visible GUI runtime and six-second numbered-frame MP4 delivery. Visual review found placeholder artwork and limited paper curvature; commercial acceptance remains open.
 
 Owner reference [Etsy listing](https://www.etsy.com/listing/4570707710/animated-magzine-video-mockup3d-page); preview video not inspected, no exact visual match claimed. No purchase, copying paid file or unreviewed addon. Existing ready approaches investigated: native double-sided material/bend animation, Flip My Page, Riggedbooks. Current proven native implementation is preferable for repeatable controlled build without additional dependencies.
 
@@ -53,7 +55,8 @@ Reproduce or adapt the established native construction:
 - V1 timeline: 576 frames at 24 fps, 1920 × 1920 full scene, 3 turns; turns begin at frames 49, 217, 385, each 72 frames. These are reusable defaults, not universal fixed requirements.
 - Evaluate the animated mesh across the timeline; check page minimum height and horizontal bounds; render start, mid-turn, landed and end anchors. These checks do not prove complete page-page collision absence or natural paper behavior; visual/temporal checks remain required.
 - For later changes, verify original scene SHA-256 and copy to an isolated output folder; open copy and save a new version rather than rebuilding or overwriting accepted baseline.
-- V2 source [magazine-pageflip-v2.yml](https://github.com/oleg3479881328-code/AI-Hands-Runner/blob/magazine-pageflip-v2/.github/workflows/magazine-pageflip-v2.yml), blob 11be0d89381c4f70a6f48f412aedc17a75b88da4: stronger curl, procedural paper grain, lighting, artwork-slot map and replacement guide, nine anchor stills, 6s preview. Pending verification; do not promote until actual run and outputs reviewed. Check current state before choosing V2 over V1.
+- V2 source [magazine-pageflip-v2.yml](https://github.com/oleg3479881328-code/AI-Hands-Runner/blob/magazine-pageflip-v2/.github/workflows/magazine-pageflip-v2.yml), blob 11be0d89381c4f70a6f48f412aedc17a75b88da4: stronger curl, procedural paper grain, lighting, artwork-slot map and replacement guide, nine anchor stills, 6s preview. Runtime and 144-frame MP4 technical checks passed; nine anchors visually reviewed, with limitations recorded in state. Use V2 as the last technically verified refinement baseline, not an accepted commercial master.
+- V3 candidate [source workflow](https://github.com/oleg3479881328-code/AI-Hands-Runner/blob/magazine-pageflip-v3/.github/workflows/magazine-pageflip-v3.yml) adds physical thickness, reverse material, mid-turn curvature and original editorial artwork, plus full-timeline 960-square review video. [Current run](https://github.com/oleg3479881328-code/AI-Hands-Runner/actions/runs/46501820109) was in progress on last check; do not promote until actual evidence passes. Production acceptance requires clean readable artwork, correct orientation, framing, page thickness and stacking, no visible interpenetration or abrupt motion at transitions, full sequence review, and an independently verified editable 1920-square scene with replaceable artwork. A full-resolution master MP4 is a separate render after review; do not label a 960-square preview the master.
 
 ## 5. Render and acceptance workflow
 
