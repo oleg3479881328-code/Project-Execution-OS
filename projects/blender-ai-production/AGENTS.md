@@ -7,12 +7,13 @@ Before project work:
 1. Read the global Project Execution OS `START_HERE.md`.
 2. Follow `docs/ROUTER.md` to this project.
 3. Read `projects/blender-ai-production/PROJECT.md`.
-4. Read `PROJECT_STATE.md` when current execution state, continuation, prior tests or handoff context matter.
-5. Read `logs/latest.md` when the latest result/blocker matters.
-6. Read `FAILURE_REGISTER.md` before Blender scripting, animation, render automation or video-output work.
-7. Load only the task-relevant deeper sources.
+4. Read `TEXTBOOK.md` for the canonical reusable method before execution; reuse its linked exact workflows and do not rediscover solved routes.
+5. Read `PROJECT_STATE.md` when current execution state, continuation, prior tests or handoff context matter.
+6. Read `logs/latest.md` when the latest result/blocker matters.
+7. Read `FAILURE_REGISTER.md` before Blender scripting, animation, render automation or video-output work.
+8. Load only the task-relevant deeper sources.
 
-Do not reconstruct the project from chat memory when durable state exists.
+Do not reconstruct the project from chat memory when durable state exists. Promote verified reusable improvements into the same canonical textbook; keep run-specific history in state/log. Before claiming any execution route unavailable, apply the existing global Tool Access Verification Gate with actual live tool discovery and a safe probe.
 
 ## Authority And Roles
 
