@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "a050d9f7e743861aad9bc51007ddd493585654ab",
-  "generated_at": "2026-11-30T20:16:05-05:00",
+  "repository_commit": "de4821b8a1ad15e21d4a745c0d7dca959d1bcc81",
+  "generated_at": "2026-11-30T20:54:38-05:00",
   "artifact_count": 639,
   "artifacts": [
     {
@@ -6561,11 +6561,12 @@
       "domain": "system",
       "status": null,
       "date": null,
-      "sha256": "1781fd005d41423391baaee3fd2d4be9fdd5be1cabb972a68cde0a7b5f432a94",
+      "sha256": "ab152074a2060b7ca6061aaae473748c619dd8c0b7ccc1174c90524e3ca2bb67",
       "headings": [
         "Existing Solution First Standard",
         "Purpose",
         "Core Invariant",
+        "Mandatory DO NOT REPEAT DISCOVERY Gate — owner decision 2026-11-30",
         "Scope",
         "Search Order",
         "Domain-Mapping Gate",
@@ -7505,11 +7506,12 @@
       "domain": "system",
       "status": null,
       "date": null,
-      "sha256": "99c0cd19d12600d98b953aa58e0d7e159e6475207d6c5863f0dba0064c959c86",
+      "sha256": "1b266198e64ccf906cc35c80f6d0948493a10f9072a72ef004cf221a79f14b7d",
       "headings": [
         "Project Execution OS Router",
         "Purpose",
         "Recursive Routing Rule",
+        "Cross-cutting reuse and checkpoint gate (mandatory for all work)",
         "Cross-cutting storage route (mandatory when files are involved)",
         "Cross-cutting tool access verification (mandatory before unavailability claims)",
         "Routes",
