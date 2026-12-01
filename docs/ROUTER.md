@@ -22,6 +22,10 @@ Do not read every route target by default.
 
 Do not append an unrelated next-project question after answering the active request.
 
+## Cross-cutting reuse and checkpoint gate (mandatory for all work)
+
+Before discovery, execution, or any request for an owner action, apply the `Mandatory DO NOT REPEAT DISCOVERY Gate` in [`docs/EXISTING_SOLUTION_FIRST_STANDARD.md`](EXISTING_SOLUTION_FIRST_STANDARD.md). This governs every routed domain, project, chat and executor. Reuse verified evidence and resume at the first unfinished step; do not repeat completed work without a specific valid reason. Required live safety, authorization and acceptance verification remains mandatory.
+
 ## Cross-cutting storage route (mandatory when files are involved)
 
 For any task that creates, edits, processes, imports, exports, saves or delivers a valuable file artifact, including video and audio, open `docs/FILE_ORGANIZATION_STANDARD.md` in addition to the selected project/domain route before execution and apply its delivery acceptance rule before completion. This applies on every new chat and agent re-entry, even when the primary route is already known. Use the standard as the single canonical storage policy; do not duplicate it here.
