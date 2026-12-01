@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "48033488474545911c4d76c0443f1c66619dfe23",
-  "generated_at": "2026-12-01T15:45:03-05:00",
+  "repository_commit": "4ec98dcad848bb295beaad160190a47064688e79",
+  "generated_at": "2026-12-01T15:55:36-05:00",
   "artifact_count": 639,
   "artifacts": [
     {
@@ -10792,7 +10792,7 @@
       "domain": "ROUTER.md",
       "status": null,
       "date": null,
-      "sha256": "0c017c8da5bcd96a0de751ad85d03b1a959a58478104a61f9ddfa9d2fa4fab80",
+      "sha256": "27910cde128185efb03113c903290bb42c3e092b9a26a27d2a03c76eab912d4b",
       "headings": [
         "Projects Router",
         "Purpose",
@@ -10904,8 +10904,11 @@
       "domain": "ai-hands",
       "status": null,
       "date": null,
-      "sha256": "ce401145f4e95bf69108fdf16f20fcf7782e5d9d9f5c427be11ea6c913c67310",
+      "sha256": "8d31c08baab05f410b7d05231027e8d69a5641eb996c07819dfbfb6723b2b8df",
       "headings": [
+        "TO_EXECUTOR",
+        "Assignment cancelled — 2026-12-01",
+        "Previous mailbox snapshot (historical; not active)",
         "TO_EXECUTOR",
         "Active Assignment — 2026-12-01",
         "Previous mailbox snapshot (preserved)",
