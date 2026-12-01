@@ -94,6 +94,16 @@ Before proposing Codex, Work, paid API or a new local agent for authorized Windo
 
 - 2026-11-29 — [OpenGame canonical reviewed reference](https://github.com/oleg3479881328-code/Reference-Idea-Library/blob/main/reviewed/2026-11-29-opengame-codex-game-studio.md): EXTERNAL / CANDIDATE / NOT INSTALLED. Local Codex + stdio MCP, HTML5/Three.js templates, playtest and optional MP4 trailer. Potential 3D previz/animation donor; no film or Blender replacement claim. Drive index write blocked (403) on this capture; this pointer preserves discovery.
 
+## Craft Anything — candidate local integration (2026-11-30)
+
+- Status: EXTERNAL / CANDIDATE / NOT TESTED; installation, current release, license, CLI/MCP and agent compatibility not independently verified.
+- Sources: https://craft-anything.com/ ; https://github.com/storytold/craft-anything ; https://github.com/storytold/craft-anything/releases (source pointers from discussion; revalidate before use).
+- Discussed capabilities: Study → Build → Check, website/application/game reconstruction, visual comparison and iterative correction; possible Ghidra and game-engine integrations. These are reported claims, not accepted capabilities.
+- Owner correction: do not default to Codex as local execution intermediary. First reuse existing [AI-HANDS-LOCAL-EXEC-001](../../knowledge-library/verified-technical-solutions/chatgpt-plus-local-execution-via-github-runner.md). Candidate route: ChatGPT → private GitHub Actions → existing AI-Hands Windows Runner → approved bounded Craft Anything CLI/API operation → logs/artifacts → QA. Runner is transport/executor, not a model; Craft Anything may independently require Claude Code, Codex or another supported AI backend. No second model needed for proven native-tool jobs does not establish the same for Craft Anything.
+- Potential reuse: F12, LocalDesign, website reconstruction, Chrome extensions, software/game research. Compare with existing fingerprint workflow on an authorized fixture (Vesper only if permitted), geometry, fonts, responsiveness, functionality, cost and reproducibility. Do not replace accepted workflows before QA.
+- Next gate: inspect official documentation and current AI Hands state/capability catalog; verify agent requirements and safe CLI/MCP interface; obtain scope approval for any new runner capability/install; isolated smoke test with synthetic fixture and evidence. No arbitrary shell, unrestricted desktop access or new bridge assumed. No installation or execution authorized by this capture.
+- Canonical runner evidence and boundaries remain in AI Hands; this is a discovery pointer, not a new execution standard.
+
 ## Read Next
 
 1. `PROJECT_STATE.md`
