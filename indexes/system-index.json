@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "e8e67fa682a7673ef5272542dfcf626ed4c0e439",
-  "generated_at": "2026-11-30T16:21:34-05:00",
+  "repository_commit": "11b2bb20a54a5f15b0b87d7ea79a01746995d40e",
+  "generated_at": "2026-11-30T20:15:29-05:00",
   "artifact_count": 639,
   "artifacts": [
     {
@@ -12099,7 +12099,7 @@
       "domain": "soft",
       "status": null,
       "date": null,
-      "sha256": "eace156959515937b9298bce9b10f157b9be35946b6afbc4cfc594afcd974727",
+      "sha256": "9fe435bcece46f154c7cdde6ee1dae490211827413c289eb35e505e452822278",
       "headings": [
         "SOFT — PROJECT.md",
         "Project",
@@ -12115,6 +12115,7 @@
         "Key Decisions And Constraints",
         "Shared local execution route — 2026-11-28",
         "OpenGame reference — research only",
+        "Craft Anything — candidate local integration (2026-11-30)",
         "Read Next"
       ]
     },
