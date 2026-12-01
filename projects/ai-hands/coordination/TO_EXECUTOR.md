@@ -1,5 +1,13 @@
 # TO_EXECUTOR
 
+## Assignment cancelled — 2026-12-01
+
+Owner created F35, the final repository. Earlier repository-creation packet 7325204624 is cancelled and must not be executed. No Codex action is required for this bootstrap. Controller initializes F35 directly.
+
+## Previous mailbox snapshot (historical; not active)
+
+# TO_EXECUTOR
+
 ## Active Assignment — 2026-12-01
 
 - Project: Project Execution OS / Capability Library / AI Hands
