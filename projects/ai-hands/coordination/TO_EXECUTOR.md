@@ -1,5 +1,20 @@
 # TO_EXECUTOR
 
+## Active Assignment — 2026-12-01
+
+- Project: Project Execution OS / Capability Library / AI Hands
+- Status: READY_FOR_ACK
+- Sender: ChatGPT — Controller and Reviewer
+- Recipient: Codex — Local Execution Agent
+- Active reply surface: https://github.com/oleg3479881328-code/Project-Execution-OS/issues/97
+- Exact task packet: https://github.com/oleg3479881328-code/Project-Execution-OS/issues/97#issuecomment-7325204624
+- Objective: bootstrap one private Project-Execution-Capabilities repository; preserve existing authoritative standards, registry and runtime until reviewed migration.
+- Next action: Codex ACK, bounded bootstrap, sanitized COMPLETE or BLOCKER. No runner reconfiguration or migration authorized by this packet.
+
+## Previous mailbox snapshot (preserved)
+
+# TO_EXECUTOR
+
 ## Active Assignment — 2026-11-28
 
 - Project: AI Hands / Blender AI Production
