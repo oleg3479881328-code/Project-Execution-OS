@@ -104,6 +104,16 @@ Before proposing Codex, Work, paid API or a new local agent for authorized Windo
 - Next gate: inspect official documentation and current AI Hands state/capability catalog; verify agent requirements and safe CLI/MCP interface; obtain scope approval for any new runner capability/install; isolated smoke test with synthetic fixture and evidence. No arbitrary shell, unrestricted desktop access or new bridge assumed. No installation or execution authorized by this capture.
 - Canonical runner evidence and boundaries remain in AI Hands; this is a discovery pointer, not a new execution standard.
 
+## Ghidra / GhidraMCP — reverse engineering candidate (2026-11-30)
+
+- Status: EXTERNAL / CANDIDATE / NOT TESTED / NOT INSTALLED (installation not verified). Preliminary discussion, not an accepted capability.
+- Official sources: https://ghidra-sre.org/ ; https://github.com/NationalSecurityAgency/ghidra ; third-party integration: https://github.com/LaurieWired/GhidraMCP .
+- Ghidra: NSA-origin open-source software reverse engineering suite, Apache-2.0, free, local Windows support; disassembly, C-like decompilation (not original source), EXE/DLL analysis, function graphs, scripting/extensions and Headless Analyzer. Revalidate current release and prerequisites before installation.
+- Potential use: authorized binary analysis, legacy software logic, undocumented formats, algorithm and architecture research, security analysis. Complements F12 browser/network analysis rather than replacing it.
+- Existing Solution First: evaluate GhidraMCP before creating any custom bridge. Candidate architecture: authorized binary → Ghidra → GhidraMCP → compatible AI client (Codex/Claude Code); compatibility and permissions unverified. Also evaluate native headless analysis through existing AI Hands bounded execution route before adding another agent or bridge.
+- Acceptance gate: inspect official documentation and integration license, confirm local prerequisites and existing runner capabilities, obtain approval for installation/new capability, test on a synthetic or authorized binary, verify decompilation/function results and reproducible logs. No installation, execution, or promotion to verified status authorized by capture.
+- Cross-project discovery: this technical reference is reusable for SOFT, F12 and Craft Anything research; link here rather than duplicate unverified claims.
+
 ## Read Next
 
 1. `PROJECT_STATE.md`
