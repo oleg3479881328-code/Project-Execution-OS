@@ -33,6 +33,25 @@ Assume that an adequate existing solution may already exist and check before cre
 
 This is a mandatory working obligation, not a vague preference.
 
+## Mandatory DO NOT REPEAT DISCOVERY Gate — owner decision 2026-11-30
+
+This is a universal operating rule for all projects, domains, chats, agents, executors, automations, tools, integrations and ongoing work under Project Execution OS. It is not limited to the project or technology in which the regression was observed.
+
+Before investigating, testing, configuring, installing, uploading, requesting an owner action, or restarting a workflow:
+
+1. Resolve the current canonical standard, relevant project/system knowledge, verified evidence, latest state and checkpoint. Check whether the requested operation, discovery, input, setup or validation has already been completed.
+2. Reuse applicable verified findings, artifacts, IDs, accepted methods and completed checkpoints. Continue from the first genuinely unfinished step; do not replay completed steps merely because the chat, agent, model or session changed.
+3. Distinguish completed discovery from execution acceptance. A partial or failed step remains partial or failed; resume at its documented blocker or next safe action, not at the beginning. Never silently repeat a failed or potentially accepted mutation.
+4. Do not ask the owner to resend known materials, reopen already documented panels, repeat setup, or reproduce evidence merely to restore agent context. Recover it from canonical sources yourself. If a necessary owner action is genuinely unavoidable, state the precise missing prerequisite and request only that action.
+5. Repeat a check only when a material change, stale or insufficient evidence, changed resource/scope, changed version/permission, explicit owner request, regression signal, or required acceptance check makes it necessary. Identify the specific reason and use the smallest safe verification. Live tool/permission checks required by the Harness Engineering Standard and fresh target-specific safety/QA checks are not redundant discovery.
+6. Preserve newly verified results, blockers, exact evidence and next safe action in the existing canonical record so a subsequent executor can continue without rediscovering them.
+
+Required order: CURRENT CANONICAL STANDARD → EXISTING EVIDENCE AND CHECKPOINT → REUSE EXISTING SOLUTION/WORKFLOW → FIRST UNFINISHED STEP → QA/ACCEPTANCE → DURABLE CHECKPOINT.
+
+Acceptance: a returning or new executor can locate applicable prior evidence and continue at the correct unfinished step without imposing avoidable repeat actions on the owner. Recording a rule is not proof of mechanical runtime enforcement; repeated violations are regressions to be corrected at the common governing layer.
+
+Regression example: F12 native font-manager discovery and a list of 33 uploaded font records were already archived, but an agent asked the owner to reopen the manager again instead of continuing native font binding verification. The archived inventory establishes discovery, not successful binding on a different site. Only the genuinely necessary site-specific check and unfinished binding/QA remain.
+
 ## Scope
 
 Apply this rule to:
