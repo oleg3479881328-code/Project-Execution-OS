@@ -193,6 +193,8 @@ The owner must never need to request a routine chat migration, handoff summary, 
 
 Do not create a separate migration document, duplicate live state, or new automation for ordinary chat continuation. Use existing canonical sources and the normal first-message startup route. Automatic continuation means the executor restores context when invoked with the necessary access; it does not require an agent to run in an unopened chat.
 
+**Owner reaffirmation — 2026-12-01 (universal):** ordinary new-chat continuation is a system obligation, not a service the owner must request. A project must not depend on a migration message, a pasted transcript, an owner-maintained handoff file, or recollection of previous work. At the completion gate, follow the actual stable entrypoint to the one current state and verify that its pointers, status and next action agree; if an entrypoint, branch or older handoff still presents a superseded next step as current, repair or explicitly mark it historical before claiming transfer readiness. Apply this to every project, agent and supported working interface, including F35, not just the project where the regression was observed. Distinguish documentary route verification from an independent fresh-session execution test; do not claim the latter unless performed.
+
 ## Transfer Test
 
 An active repository-first project passes the transfer test if a new executor can read:
