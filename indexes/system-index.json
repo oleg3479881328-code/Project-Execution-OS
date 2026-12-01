@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "11b2bb20a54a5f15b0b87d7ea79a01746995d40e",
-  "generated_at": "2026-11-30T20:15:29-05:00",
+  "repository_commit": "a050d9f7e743861aad9bc51007ddd493585654ab",
+  "generated_at": "2026-11-30T20:16:05-05:00",
   "artifact_count": 639,
   "artifacts": [
     {
@@ -12099,7 +12099,7 @@
       "domain": "soft",
       "status": null,
       "date": null,
-      "sha256": "9fe435bcece46f154c7cdde6ee1dae490211827413c289eb35e505e452822278",
+      "sha256": "9faeee5f484c5e955909c32098a3bbb1be0969b86a8f5e54efcf0fb7ff6e556b",
       "headings": [
         "SOFT — PROJECT.md",
         "Project",
@@ -12116,6 +12116,7 @@
         "Shared local execution route — 2026-11-28",
         "OpenGame reference — research only",
         "Craft Anything — candidate local integration (2026-11-30)",
+        "Ghidra / GhidraMCP — reverse engineering candidate (2026-11-30)",
         "Read Next"
       ]
     },
