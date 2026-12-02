@@ -6,6 +6,8 @@ Original geometry evidence: 2026-11-15. Intake and routing updated 2026-12-02. T
 
 **Acceptance level:** LOCAL-PROVEN for exact native image/text frame geometry at Desktop 1280/1920. Pilot/candidate for universal full-page automated import and full responsive visual QA. Distinguish these levels strictly.
 
+**Executable reuse rule — owner reaffirmation 2026-12-02.** Preserve each verified technical solution as a parameterized executable operation, with a stable contract, source provenance, tests and explicit acceptance scope. New executors use the current F35 workflow manifest and applicable accepted F12 operations with new measurements; do not reconstruct a per-donor script from prose or replay historical fixture IDs. The [F35 v0.4 development workflow](https://github.com/oleg3479881328-code/F35/tree/development/universal-native-transfer-v1/workflows/wix-native-transfer) integrates the existing F12 global-first native typography method; 9 affected offline regression tests passed. Actual target font binding, saved native typography render QA and full universal acceptance remain pending. No production cutover.
+
 ## Current entry rule — URL to Wix Studio Two (2026-12-02)
 
 This entry rule takes precedence over the older ZIP-first intake and geometry-only pilot descriptions below. Preserve the proven geometry formulas and original evidence; do not reset their acceptance.
