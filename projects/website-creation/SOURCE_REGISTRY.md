@@ -49,6 +49,7 @@ Related global PEOS standards:
 
 Existing internal capability family:
 - Website Intelligence / Site Baseline Scanner — existing-site inspection/qualification; canonical packaging still subject to normalization.
+- For URL-to-Wix native reconstruction, follow [the current Wix technical entry rule](adapters/wix/NATIVE_GEOMETRY_TRANSFER_STANDARD.md#current-entry-rule--url-to-wix-studio-two-2026-12-02) before choosing capture or authoring. It routes to existing F12 technical evidence and F35 components without client-target dependency; a user-generated ZIP is not mandatory.
 - `web.capture_structure` — separate lightweight runtime structure capture block at `../../capabilities/web-capture-structure/`; current-page DOM/layout/computed-style JSON only, intentionally not the Universal Site Fingerprint package.
 
 ---

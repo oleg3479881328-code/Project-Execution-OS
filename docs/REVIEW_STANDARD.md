@@ -15,6 +15,7 @@ Review should check:
 - unvalidated claims;
 - whether an existing solution was checked before custom work;
 - whether reuse was rejected with a real reason;
+- whether changed reusable methods remain discoverable from normal task-based routes and superseded instructions are explicitly scoped, following the discoverability and supersession gate in `docs/EXISTING_SOLUTION_FIRST_STANDARD.md`;
 - whether custom architecture was created unnecessarily;
 - whether donor search continued after a sufficiently good solution was already found;
 - whether user-facing behavior was actually exercised when behavioral verification was possible and relevant;

@@ -4,6 +4,8 @@
 
 This registry is the source of truth for reusable executable capabilities recognized by `Project Execution OS`.
 
+For executable reuse also consult [F35 current engineering state](https://github.com/oleg3479881328-code/F35/blob/main/PROJECT_STATE.md) and its [migration inventory](https://github.com/oleg3479881328-code/F35/blob/main/docs/migration/INVENTORY.md) by operation. F35 holds reviewed source copies and staged capabilities; this registry remains authoritative for lifecycle status and existing canonical implementation locations until explicit accepted cutover. Do not interpret a copied candidate as a production tool. Domain routes (for example [native Wix transfer](../projects/website-creation/adapters/wix/NATIVE_GEOMETRY_TRANSFER_STANDARD.md)) select the applicable current technical owner and scope.
+
 A row records architectural intent and implementation status. It must not imply that code exists when status is only `idea`.
 
 ## Status Definitions

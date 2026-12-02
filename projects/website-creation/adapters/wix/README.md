@@ -7,6 +7,8 @@ Date: 2026-11-15. Part of existing Website Creator / Universal Website Translato
 
 ## Existing canonical route
 
+**Current intake and route precedence (2026-12-02):** follow the [current entry rule](NATIVE_GEOMETRY_TRANSFER_STANDARD.md#current-entry-rule--url-to-wix-studio-two-2026-12-02) before using the older ZIP adapter examples below. The executor obtains supported capture from a donor URL itself; the examples remain input-specific candidates, not a requirement that the owner supply a ZIP. Current F12 and F35 technical source/acceptance links are maintained in that rule. No universal automation or production cutover is claimed.
+
 Global `START_HERE.md` → `docs/ROUTER.md` → `projects/website-creation/ROUTER.md` → `UNIVERSAL_WEBSITE_TRANSLATOR_ARCHITECTURE.md` → this adapter.
 
 Source: **LocalDesign v2.4 Site Fingerprint ZIP**, including `site-fingerprint.json`, two observed widths (desktop-1280 / mobile-390), exact computed DOM rectangles, text and source media URL evidence. Do not recreate these browser-capture primitives.
