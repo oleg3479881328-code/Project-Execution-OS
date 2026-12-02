@@ -19,6 +19,9 @@ Evidence: Nov 30 bounded official Origami work saved native content on 19 access
 
 ## Reuse gate — full-width layout and native motion (2026-12-02)
 
+For existing single-active-slide carousels, reuse F12 registry operation `studioTwo.officialOrigamiNativeSlideshowTransfer` (bounded live native Slideshow, captured slides + transition + actual next/previous navigation, independently re-exported). The source-parameterized adapter has passed offline replay; never replay target fixture IDs. For measured motion, use `studioTwo.measuredMotionPresetPlan` as a **read-only candidate** classifier before native mapping: it flags unsupported transforms, missing trigger/mapping and conflicting anchors rather than silently substituting. Multi-card responsive carousel navigation and exact full motion acceptance are not established. Keep these distinct from the static structure capture and do not promote the read-only candidate to an automatic native writer.
+
+
 Before preparing a Wix copy, consult the [F12 native operations registry](https://github.com/oleg3479881328-code/F12/blob/main/docs/WIX_STUDIO_TWO_NATIVE_OPERATIONS.json) entries `studioTwo.officialOrigamiFullBleedGeometry`, `studioTwo.officialOrigamiNativeMotionTransfer` and `studioTwo.officialOrigamiNativeControlPaintTransformRepair`. These are bounded locally verified native methods with saved-model readback, not a universal transfer release. Do not rediscover their supported properties or repeat historical fixture writes.
 
 - Distinguish full-viewport background/media bands from capped center-aligned content using measured widths at each breakpoint. Use native `width: 100vw` for leaves proven to span the viewport, keeping measured height and centered content intact. Verify x, width, height, horizontal overflow, crop and all relevant viewports independently.
