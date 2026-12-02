@@ -95,7 +95,7 @@ Existing adapter now includes two **new bounded modules**, not a second scanner/
 ### General workflow to run in any chat/agent
 
 ```bash
-# From Website Creator Wix adapter; owner provides exact ZIP and target page.
+# Legacy ZIP adapter example: executor resolves exact compatible ZIP and authorized target page.
 python3 full_page_recipe.py --fingerprint SOURCE.zip --out recipe.json
 
 # In an authorized official Wix dev environment, with fresh site export.
