@@ -52,6 +52,18 @@ Acceptance: a returning or new executor can locate applicable prior evidence and
 
 Regression example: F12 native font-manager discovery and a list of 33 uploaded font records were already archived, but an agent asked the owner to reopen the manager again instead of continuing native font binding verification. The archived inventory establishes discovery, not successful binding on a different site. Only the genuinely necessary site-specific check and unfinished binding/QA remain.
 
+## Mandatory discoverability and supersession gate — owner decision 2026-12-02
+
+Applies to all projects, agents, chats and interfaces, as an extension of the DO NOT REPEAT DISCOVERY gate above.
+
+- Before technical execution or requesting an owner action, resolve the task by operation and capability, not just the current project name. Follow the narrow domain route and consult the relevant entries in the [central capability registry](../capability-library/REGISTRY.md) and [F35 live executable-library state](https://github.com/oleg3479881328-code/F35/blob/main/PROJECT_STATE.md) for reusable executable work. Check the referenced current technical owner, accepted version, exact scope, evidence and live tool access. Do not scan all projects, and do not require the owner to name a known project or tool.
+- A standard describing an older route is not proof that it is still the preferred route. Resolve explicit supersession and scoped decisions using the current authoritative source; do not treat newer dates alone as acceptance. A known candidate must not displace a validated route merely because it was copied into F35.
+- The agent must acquire any supported input itself when authorized, including an already proven capture or measurement operation. Ask the owner only after checking the established route and establishing the exact missing prerequisite. A new target still requires fresh target-specific evidence and authority.
+- When a verified method, capability, implementation location or decision changes, update its existing canonical record, relevant registry/index pointers, and directly affected active entrypoints or standards in the same work cycle. Mark superseded instructions historical or fallback with scope and replacement link; retain valid older evidence. Do not make a new migration document or copy a whole procedure across projects. If promotion/generalization is unfinished, expose the technical source and limits, not a false production claim.
+- Acceptance before reporting completion: traverse from global START_HERE using a representative task phrased without internal project/tool names; verify that it reaches the current method, scope, exact source and next action without an obsolete owner prerequisite. Inspect directly affected routes for contradictory instructions and document any unresolved pointer/access gaps. Record the route verification in the existing state/log or review evidence. Static/documentary route checks are not proof that a new agent actually follows the route or that a runtime enforces it.
+
+Regression: a URL-to-Wix task reached the 2026-11-15 manual Fingerprint intake although autonomous measured capture and official Origami had subsequent bounded evidence in F12. The central adapter now distinguishes active intake from legacy ZIP workflow; F35 supplies tested components only within their accepted scope. No universal unattended Wix transfer has been accepted.
+
 ## Scope
 
 Apply this rule to:

@@ -2,9 +2,20 @@
 
 ## HARD TECHNICAL STANDARD — NEW CHAT KNOWLEDGE START HERE
 
-Date: 2026-11-15. This is **reusable technical knowledge**, not a migration of one ZIP, donor page or Wix instance. The owner supplies a new fingerprint and target page separately. Source of proof: [native Wix geometry readback evidence](../../decisions/WIX_STUDIO2_SOURCE_VIEWPORT_COORDINATES.md).
+Original geometry evidence: 2026-11-15. Intake and routing updated 2026-12-02. This is **reusable technical knowledge**, not a migration of one ZIP, donor page or Wix instance. The owner may supply a donor URL instead of a captured fingerprint; the target may be an explicitly requested new site or an authorized existing page. Source of proof: [native Wix geometry readback evidence](../../decisions/WIX_STUDIO2_SOURCE_VIEWPORT_COORDINATES.md).
 
 **Acceptance level:** LOCAL-PROVEN for exact native image/text frame geometry at Desktop 1280/1920. Pilot/candidate for universal full-page automated import and full responsive visual QA. Distinguish these levels strictly.
+
+## Current entry rule — URL to Wix Studio Two (2026-12-02)
+
+This entry rule takes precedence over the older ZIP-first intake and geometry-only pilot descriptions below. Preserve the proven geometry formulas and original evidence; do not reset their acceptance.
+
+1. From a donor URL, identify the requested authorized target (new separate site if explicitly requested; otherwise existing site/page). Reuse any applicable complete measurement artifact. If none exists, use the existing LocalDesign/DRAMATURG capture or the established F12 Chromium measured-intake route, subject to current tool access and source completeness. The executor obtains supported measurements itself. Do not require the owner to create a ZIP or repeat scanner setup. Do not label direct Chromium measurements a LocalDesign v2.4 ZIP unless they actually satisfy that format. Select capture output compatible with the existing downstream adapter; missing coverage remains a blocker, not guessed geometry.
+2. Resolve the current technical method from the independent [F12 technical entrypoint](https://github.com/oleg3479881328-code/F12/blob/main/PROJECT.md), its [live state](https://github.com/oleg3479881328-code/F12/blob/main/PROJECT_STATE.md) and [native operations registry](https://github.com/oleg3479881328-code/F12/blob/main/docs/WIX_STUDIO_TWO_NATIVE_OPERATIONS.json). F12 is the technical evidence/source owner, not a client site or authority to touch its historical targets. Use official Wix Plugin/Origami as the preferred bounded authoring route, preserve existing native components, backup/revision and protected-content diff. Use only scope-authorized targets, and check current supported provisioning capability; if native page/site provisioning is unavailable, identify the specific blocker. Never reuse historical target IDs or rerun completed fixture writes.
+3. Consult [F35 live state](https://github.com/oleg3479881328-code/F35/blob/main/PROJECT_STATE.md) for already transferred reusable components: [Web Capture Structure](https://github.com/oleg3479881328-code/F35/tree/main/capabilities/web-capture-structure) is lightweight DOM structure, NOT a complete Universal Site Fingerprint; [Wix Responsive Plan](https://github.com/oleg3479881328-code/F35/tree/main/capabilities/wix-responsive-plan) is read-only historical-replay-tested analysis, NOT a native authoring engine. F35 source consolidation passed CI, not protected production invocation. No F35 cutover or universal one-command transfer is established. Do not create a new scanner, adapter or per-page writer to fill an assumed gap.
+4. Use fresh native export, measured responsive geometry, original legally usable assets, global styles first and only scoped authorized native text exceptions; preserve unrelated content. Check actual rendered text ranges/line wrapping, clipping/overlap, asset crop, stacking, all relevant widths and functional behavior. Fresh native re-export and independent render QA are required. No silent substitution, code embed, flattened image or automatic publication. A new donor/target requires its own acceptance.
+
+Evidence: Nov 30 bounded official Origami work saved native content on 19 accessible donor pages, with measured geometry/typography checks and later scoped corrections; final visual/functional/universal acceptance remained partial. This does not establish automated site/page provisioning or complete exact transfer for an unrelated donor. The historical LocalDesign ZIP adapter below remains available for a matching input and accepted scope; it is not a mandatory owner intake route.
 
 ### 1. Canonical startup
 
@@ -12,7 +23,7 @@ Global [START_HERE](../../../../START_HERE.md) → [PEOS ROUTER](../../../../doc
 
 This is continuation of the existing Universal Website Translator / Wix native-adapter technology, not a new project. Do not create a new capture engine, CSS language, Chrome extension, browser controller, page-specific converter or HTML renderer. Standard route:
 
-    Existing LocalDesign Site Fingerprint
+    Existing compatible measured intake (see current entry rule)
     → normalize measured section/element geometry into Universal Page Recipe
     → existing Wix Studio Two native component adapter
     → official Wix Origami export/import
@@ -32,7 +43,7 @@ For EACH observed responsive capture retain:
 - A lazy-loaded desktop image URL may be linked from another observed responsive capture only when the exact same stable source selector proves asset identity. No fallback image or inferred URL.
 - Preserve original asset URL; do not use approximate, stock or replacement images. If inaccessible: explicit BLOCKED. No unnecessary extra media ZIP.
 
-LOCALDESIGN gives computed post-transform rectangles. A screenshot alone is insufficient. Use DOM measured geometry from the source ZIP and real DOM measured Wix output.
+LOCALDESIGN gives computed post-transform rectangles. A screenshot alone is insufficient. Use measured geometry from the compatible source artifact and real DOM measured Wix output.
 
 ### 3. Core geometry transformation: SOURCE SECTION → WIX NATIVE SECTION
 
@@ -170,12 +181,12 @@ Verified native WRichText container geometry may be exact while inner text diffe
 - Paragraph native frame = 386x185, inner Wix p measured 386x105.28; donor p = 386x185.
 - Different font families, heading line-height 70.2 vs donor 60, paragraph line-height 17.55 vs donor 30, paragraph letter spacing normal vs donor 0.75 explain much of the difference.
 
-Owner decision: **Do typography later.** For current geometry gate compare native editor frame X/Y/W/H. Report inner text render mismatch as a separate deferred visual/typography item, not as a failure of correctly measured frame coordinates. Still flag actual clipping/collisions honestly.
+Historical Nov 15 geometry-only pilot decision: **Do typography later.** This is not a blanket exemption for new full-copy tasks; the current entry rule applies. For current geometry gate compare native editor frame X/Y/W/H. Report inner text render mismatch as a separate deferred visual/typography item, not as a failure of correctly measured frame coordinates. Still flag actual clipping/collisions honestly.
 
 ### 10. Accepted execution sequence: no new technology
 
 1. Enter PEOS canonical route; read this technical manual and current accepted Wix geometry evidence.
-2. Owner gives source Fingerprint ZIP + target Wix page. Verify source URL inside ZIP; never confuse different pages of the same donor.
+2. Resolve donor URL/captured artifact and authorized target using the current entry rule; acquire missing supported capture yourself. For ZIP input verify its source URL; never confuse different donor pages.
 3. Read existing LocalDesign extraction and Universal Recipe/adapter contracts. Normalize section-local Y, center-relative desktop X, fixed/observed dimensions, separate mobile and real original asset identifiers.
 4. Fresh Wix Studio Two site export via official Origami CLI; inspect current native components and breakpoint/grid structure.
 5. Modify only the authorized Wix page in the fresh export. Do not alter Home, other test pages, globals or shared settings without explicit scope.
@@ -184,7 +195,7 @@ Owner decision: **Do typography later.** For current geometry gate compare nativ
 8. Import with official Wix Origami import-site. Confirm server accepted it, list of updated/unchanged/deleted pages and revision. If rejected, diagnose the specific official import errors.
 9. **Re-export from editor after import**. Verify current native Section/Image/WRichText counts, actual IDs, exact CSS frame properties, assets and target-only change scope.
 10. Open valid Wix draft preview / current site rendering through supported official route; measure actual DOM rectangles at the same widths as source; check center offsets, section-local Y, W/H, section heights, page Y and stacking. Do not invent preview URL or publish solely to bypass an unavailable draft preview.
-11. Run visual screenshots against source at Desktop and separately Mobile. Typography excluded until owner activates it.
+11. Run visual screenshots against source at Desktop and separately Mobile. Typography excluded only for an explicitly authorized geometry-only scope; otherwise check rendered text metrics and line ranges.
 12. Mark independently: SOURCE_VERIFIED / NATIVE_COMPONENTS / IMPORTED / READBACK / LOCAL_GEOMETRY / PAGE_GEOMETRY / MOBILE / VISUAL. Only say DONE for gates actually passed. Do not publish unless owner explicitly requests.
 
 ### 11. Mechanical browser QA algorithm
@@ -236,7 +247,7 @@ Root cause of the first failed Wix Aria result: widths 28.13% and 21.88%, bottom
 - Do not claim editor import success equals browser QA or public-site publication.
 - Do not move children to conceal cumulative section heights.
 - Do not claim mobile parity from desktop geometry.
-- Do not spend current geometry phase tuning fonts without owner authorization.
+- Do not expand an explicitly geometry-only phase into font work; new full-copy tasks follow the current typography acceptance rule.
 
 ### 14. Existing durable files: knowledge vs implementation status
 
@@ -250,12 +261,12 @@ Root cause of the first failed Wix Aria result: widths 28.13% and 21.88%, bottom
 
 ### 15. New chat direct execution instruction
 
-Read global PEOS START_HERE and this technical guide before touching Wix. Geometry algorithm is **already proven**. Take the new Fingerprint and target page supplied by the owner, apply fixed frame/section center-offset mapping and independent responsive captures, import native Wix components using the existing Origami adapter, run fresh readback and real browser QA. No Aria, HTML substitute, new capture system, invented media or one-off build scripts. Separate confirmed local-geometry capability from still-unproven full-page automated acceptance. No publish without explicit authorization.
+Read global PEOS START_HERE and this technical guide before touching Wix. Geometry algorithm is **already proven**. Resolve the donor and authorized target using the current entry rule, obtain compatible measured intake using existing tools, apply fixed frame/section center-offset mapping only where source supports it and independent responsive captures, import native Wix components using the existing Origami adapter, run fresh readback and real browser QA. No Aria, HTML substitute, new capture system, invented media or one-off build scripts. Separate confirmed local-geometry capability from still-unproven full-page automated acceptance. No publish without explicit authorization.
 
 
 ## 16. Full-page transfer — verified Vesper About evidence (2026-11-15)
 
-This section **extends**, not replaces, §§1–15. It closes the earlier knowledge gap about native full-page *manual execution* and gives every new chat an exact, single route. This is the same canonical textbook; do not create another competing cookbook.
+Historical LocalDesign ZIP implementation evidence: this section **extends**, not replaces, §§1–15; the current entry rule above governs new-task intake and route selection. It closes the earlier knowledge gap about native full-page *manual execution* and gives every new chat an exact, single route. This is the same canonical textbook; do not create another competing cookbook.
 
 ### Observed end-to-end evidence, with distinct acceptance scopes
 
@@ -276,14 +287,14 @@ Source: LocalDesign v2.4 for `https://vesper.tonicsiteshop.com/about`; desktop-1
 
 ### Universal operator input and exact target scope
 
-Required from owner: (1) source URL or an already captured LocalDesign ZIP; (2) target Wix Studio Two **site ID/editor URL**; (3) exact authorized **target existing page** (route or page ID); (4) explicit authorization for target-page draft mutation. Do not guess the target from the site homepage or create a page unless separately requested. Reuse the existing fingerprint; no repeat capture unless missing measured evidence is demonstrably required.
+Required intent: donor URL or captured artifact, and explicit authorization for a new separate Wix site or an existing target draft/page mutation. Resolve actual site/page IDs through the supported official route; the owner need not provide IDs already recoverable by the executor. Never guess target identity or create pages outside authorized scope. The historical ZIP compiler below requires its own verified ZIP input and existing target page. Reuse applicable evidence; no repeat capture unless missing measured evidence is demonstrably required.
 
 Verify fingerprint `schema=localdesign.site-fingerprint.v2.4`, `source`, `pages[].views` capture status, non-truncated node arrays, exact viewports/DPR, screenshots, asset URLs, source page lengths and section order. Fail closed on different URLs, missing viewports, unobservable assets or unverified interactive layers. Screenshot only does not prove editable element geometry.
 
 ### One algorithm, executed without per-page scripts
 
 1. **PEOS route** → this standard → existing `localdesign_wix.py`/adapter → existing reusable `run_wix_pipeline.sh`/QA candidates; first check capability status. No second scanner, browser controller, adapter or one-off page builder.
-2. **Capture once** with existing LocalDesign v2.4 at source donor viewport(s); ZIP contains `site-fingerprint.json`, screenshots, technical report, QA manifest. If source does not expose full visual evidence for a required layer, report specific scanner delta (below), not an invented value.
+2. **For the legacy ZIP adapter, capture once** with existing LocalDesign v2.4 at source donor viewport(s); ZIP contains `site-fingerprint.json`, screenshots, technical report, QA manifest. If source does not expose full visual evidence for a required layer, report specific scanner delta (below), not an invented value.
 3. **Normalize the whole page** into **one** source-agnostic Universal Page Recipe: canonical ordered sections, original section rect/height per viewport, element selector/type/text/URL/visibility/style/stack, source-to-target manifest stable identities; mobile-only elements and cross-breakpoint asset links by source selector. Include nested/subsequent footer content without assigning the wrong section. Store section paint from measured descendant/layer (source section outer `backgroundColor` can be transparent even if a child fills the section). Explicitly preserve unsupported video/vector/masks/interactions; no silent skips.
 4. **Geometry rule** per viewport: source section local X/Y and W/H; centered offsetX for source-proven desktop fixed frames; **independent** mobile measured local X/Y/W/H. All native elements belong to their exact source section. Correct total page grid rows and original cumulative section heights **per breakpoint**, not just local child positions.
 5. **Fresh Origami export** from exact owner-authorized Wix site; identify real target page ID/route, native page/header/footer/theme, breakpoint name, component contracts and media state. Assert git/file scope only target page before every import. Preserve all other pages, globals and shared headers.
@@ -316,7 +327,7 @@ Use a backwards-compatible v2.4 optional enrichment if compatible; otherwise ver
 - **Fixture C** duplicate text, mobile-only image, external GIF, lazy-load URL, transparent parent with colored descendant, overlap and external Wix banner. Must fail closed on ambiguous mapping/unsupported dynamics.
 - **Fixture D** second unrelated donor page + different Wix target/site: needed before promoting the **universal automated full-page implementation** from candidate to locally accepted.
 
-**New-chat ready command:** “Read PEOS START_HERE → Website Creator ROUTER → this canonical native transfer standard; locate the current LocalDesign Fingerprint ZIP and exact target Wix page; execute the already-proven full-page Origami native route, validate source/target/media/readback/browser QA, report separate gates. Do not create a parallel scanner/adapter, edit other pages, invent media or publish.” 
+**New-chat ready command:** “Read PEOS START_HERE → Website Creator ROUTER → this canonical native transfer standard; resolve donor URL and authorized target; obtain compatible measured intake with existing tools; execute the applicable bounded official Origami route, validate source/target/media/readback/browser QA, report separate gates. Do not create a parallel scanner/adapter, edit other pages, invent media or publish.” 
 
 
 ### Viewport-contract rule (observed Desktop 1920 / Mobile 390)
