@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "5b7da26e478430acf56bf3a87ec4179bce1b00a2",
-  "generated_at": "2026-12-02T10:58:19-05:00",
+  "repository_commit": "52eaf4e64bb56a1e3d6480971dec0995ef2c66a4",
+  "generated_at": "2026-12-02T14:51:55-05:00",
   "artifact_count": 639,
   "artifacts": [
     {
@@ -5394,7 +5394,7 @@
       "domain": "system",
       "status": null,
       "date": null,
-      "sha256": "5c6535312bcb0f6350e82c5c701798a2af064f3bcb006973eff729000a872db3",
+      "sha256": "5fe713c215ec3300d9ca9f2574011bf35f634b42317229debe29976faae573cf",
       "headings": [
         "Capability Block Registry",
         "Purpose",
@@ -13160,11 +13160,12 @@
       "domain": "website-creation",
       "status": null,
       "date": null,
-      "sha256": "e17c449e1c52525090af326a89b7490d0e36382b2ff94072e7b678887c1e0778",
+      "sha256": "93b733586c14057e99a058c766ee4796be59959bd68d5ad43790daf8d3a1fe3c",
       "headings": [
         "LOCALDESIGN → WIX STUDIO TWO — NATIVE GEOMETRY TRANSFER",
         "HARD TECHNICAL STANDARD — NEW CHAT KNOWLEDGE START HERE",
         "Current entry rule — URL to Wix Studio Two (2026-12-02)",
+        "Reuse gate — full-width layout and native motion (2026-12-02)",
         "1. Canonical startup",
         "2. Input data contract — read, do not guess",
         "3. Core geometry transformation: SOURCE SECTION → WIX NATIVE SECTION",
