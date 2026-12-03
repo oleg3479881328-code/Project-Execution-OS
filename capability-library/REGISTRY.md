@@ -8,6 +8,8 @@ For executable reuse also consult [F35 current engineering state](https://github
 
 A row records architectural intent and implementation status. It must not imply that code exists when status is only `idea`.
 
+**Real-donor reuse (2026-12-03):** for native media galleries, video backgrounds, and responsive Showit entrances, follow the existing [Wix domain route](../projects/website-creation/adapters/wix/NATIVE_GEOMETRY_TRANSFER_STANDARD.md), [F12 operations](https://github.com/oleg3479881328-code/F12/blob/main/docs/WIX_STUDIO_TWO_NATIVE_OPERATIONS.json), and [checksummed archive](https://github.com/oleg3479881328-code/F12/blob/0166249c8c98e85a75c3528b96b12622ab3706d3/evidence/2026-12-03-vesper-target23-archive-index.json). F35's existing development workflow has reusable responsive transition metadata, pure Builder.Video data and measured native tiled gallery candidate operations ([18/18 affected tests](https://github.com/oleg3479881328-code/F35/blob/development/universal-native-transfer-v1/workflows/wix-native-transfer/evidence/2026-12-03-vesper-real-donor-reuse-report.json)). Historical real-donor bounded saves do not confer production authority or establish universal native transfer. Do not create a parallel scanner/writer, replay old target IDs, or promote these candidates before complete regression and real generic saved-model/render acceptance.
+
 ## Status Definitions
 
 - `idea` — need and contract direction recorded; implementation not yet created.
