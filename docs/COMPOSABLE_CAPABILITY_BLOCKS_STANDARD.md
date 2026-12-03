@@ -70,6 +70,20 @@ A capability deserves a block when it has at least one of these properties:
 - replacing its underlying provider should not require rewriting the application;
 - it produces reusable artifacts consumed by later stages.
 
+## Executable accumulation — owner decision 2026-12-03
+
+For F35 and reusable technical work under Project Execution OS, the primary durable result of a verified repeatable solution is an **invocable, versioned operation**, not a description of how to repeat the investigation.
+
+- Resolve the existing accepted script/provider and its contract first. If it covers the task, call it with validated new inputs; do not regenerate or rewrite it for each project.
+- When a real gap is solved and verified, improve the existing owning implementation in place on a development branch, or add only the missing bounded operation. Reuse official tools and mature engines. Parameterize target/source identities and scope; do not turn historical fixture IDs, transient shell commands or project-specific constants into universal defaults.
+- Capture the actual working code, invocation contract, exact dependency/version constraints, verified result and the conditions under which it applies. A known failure is a regression case (or a documented unsupported prerequisite), not a reason to retry the same method without changed evidence.
+- Before accepting an updated version, run tests for the new behavior and the previously accepted behavior it can affect, including downstream consumers when the impact is uncertain. For a confirmed defect, demonstrate that the regression test rejects the defective baseline and passes the correction. A new test must not weaken existing acceptance criteria. Verify the final saved artifact and real user-facing outcome where relevant, not just the candidate or its logs.
+- Keep the last accepted version and its rollback path usable. A candidate that fails regression, has unverified live behavior or cannot be safely invoked remains a candidate; it does not replace the accepted version or gain broader authority. Publish the exact accepted version and update the existing registry/entry route only after its required acceptance.
+- Reuse completed discovery and unaffected evidence; repeat only checks invalidated by the change or required by fresh target acceptance. Repair the smallest owning operation, preserve the first unfinished checkpoint, and stop on a documented blocker, unchanged failure or resource boundary rather than cycling blindly.
+- ChatGPT or another authorized AI is the coordinator and can carry out the development/verification work using existing tools. No additional orchestration platform or routine human relay is required. This does not authorize new permissions, unrestricted code execution, publication, unreviewed production promotion, or background execution beyond a supported runtime.
+
+The completion and discoverability gates in [Knowledge System](KNOWLEDGE_SYSTEM.md) and [Existing Solution First](EXISTING_SOLUTION_FIRST_STANDARD.md) apply. F35 is the intended executable library; existing accepted project providers remain canonical until a tested, reviewed migration. Non-executable knowledge, one-off decisions and external limitations still belong in their existing durable knowledge artifacts. Do not create scripts merely to satisfy a ritual.
+
 ## Two Different Meanings Of Block
 
 `Project Execution OS` must distinguish two block types.
