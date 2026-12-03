@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "246112a92e10c59c4736bda6da1a1a2ffca81fbc",
-  "generated_at": "2026-12-03T14:45:56-05:00",
+  "repository_commit": "50b8b872b5e90f6785c45c3e347110eb53fef1c8",
+  "generated_at": "2026-12-03T16:33:57-05:00",
   "artifact_count": 639,
   "artifacts": [
     {
@@ -5394,7 +5394,7 @@
       "domain": "system",
       "status": null,
       "date": null,
-      "sha256": "5fe713c215ec3300d9ca9f2574011bf35f634b42317229debe29976faae573cf",
+      "sha256": "83167f6ba21f732d5f0ce271e30335d5d45e2886fd58fa55a9c92b104721ef4d",
       "headings": [
         "Capability Block Registry",
         "Purpose",
@@ -6270,13 +6270,14 @@
       "domain": "system",
       "status": "success | partial | failed | cancelled",
       "date": null,
-      "sha256": "a5711ef2b0a062c3cafa8224f5080a4952447345b2c0f9242b5cb60d558817ea",
+      "sha256": "88077b3431fc52612ee2cdf4d3b5f3a8a4534a5814ada91c20a0c42d6a07afc2",
       "headings": [
         "Composable Capability Blocks Standard",
         "Purpose",
         "Source Trail",
         "Status",
         "Core Decision",
+        "Executable accumulation — owner decision 2026-12-03",
         "Two Different Meanings Of Block",
         "Domain Block",
         "Capability Block",
@@ -6927,7 +6928,7 @@
       "domain": "system",
       "status": null,
       "date": null,
-      "sha256": "37e180367fc89bd376d28a00bc9f9bc37317c0fa077da02204aa0d460b70c739",
+      "sha256": "f9655dbc3e09ea126195a9cd320e7fa2b0f563f663fc661e9e17b9ca7000d209",
       "headings": [
         "Knowledge System v4",
         "1. Purpose",
@@ -6943,6 +6944,7 @@
         "8. Knowledge Lifecycle",
         "9. Final Promotion / Completion Gate",
         "Hard Completion Rule",
+        "Executable reuse gate — owner decision 2026-12-03",
         "10. Existing Artifact First",
         "11. Promotion Selection Rule",
         "12. Standard Promotion Threshold",
@@ -7487,7 +7489,7 @@
       "domain": "system",
       "status": null,
       "date": null,
-      "sha256": "1841ad9b918781e8cd7c42da0a7a2b5084867d8f2c49ca1cb59830b198196484",
+      "sha256": "d00d3bcd9a2cdac0a066a7290cb60815f1741492b24b3773b945a8d9556e8e57",
       "headings": [
         "Review Standard v4",
         "Purpose",
@@ -7495,6 +7497,7 @@
         "Acceptance Rule",
         "Review Evidence",
         "Verification Invalidation Rule",
+        "Source-defined completeness and regression gate — owner decision 2026-12-03",
         "Bounded Change Review",
         "Micro-Task Mode",
         "Post-Review Promotion Gate",
