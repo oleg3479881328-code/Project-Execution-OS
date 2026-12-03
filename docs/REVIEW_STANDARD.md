@@ -61,6 +61,10 @@ During review, compare evidence timing with the final affecting change. Do not a
 
 For user-facing changes, machine checks alone are not sufficient when the actual behavior can reasonably be exercised. Use the behavioral verification guidance in `docs/HARNESS_ENGINEERING_STANDARD.md`.
 
+## Source-defined completeness and regression gate — owner decision 2026-12-03
+
+For meaningful implementation and reusable capability updates, derive required coverage from the original task, source artifacts and accepted scope **before** choosing the mapped/implemented subset. Report every required item as verified, missing, mismatched, blocked, or explicitly excluded by accepted scope. Unknown evidence is not a pass; a test of all implemented items does not prove all expected items were implemented. Separate bounded checks from full acceptance. For example, 89 saved native effects and 149 successful checks on those effects did not prove all source photo animations had been transferred. Preserve the omission as a regression case. Reuse existing independent QA and apply the [Executable accumulation rule](COMPOSABLE_CAPABILITY_BLOCKS_STANDARD.md#executable-accumulation--owner-decision-2026-12-03) before replacing a verified implementation. Never reduce the source-defined denominator, alter tolerances or remove previous tests simply to obtain PASS.
+
 ## Bounded Change Review
 
 For non-trivial implementation work, review the actual changed surface against the task boundary.
