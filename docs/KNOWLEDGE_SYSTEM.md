@@ -184,6 +184,10 @@ If durable storage is unavailable, say that preservation remains incomplete inst
 
 The owner should not need to remember to say `save this`, `make a standard`, or `do not forget this`.
 
+### Executable reuse gate — owner decision 2026-12-03
+
+When a verified technical solution is repeatable and can be executed, preservation is not complete merely because its method is written in a log, skill or standard. Follow the [Executable accumulation rule](COMPOSABLE_CAPABILITY_BLOCKS_STANDARD.md#executable-accumulation--owner-decision-2026-12-03): retain or improve the owning versioned executable operation, its invocation contract and regression evidence. A candidate is not automatically an accepted capability. If parameterization, testing or supported invocation is not yet possible, preserve exact working evidence and state the remaining gap explicitly. Do not require the owner to request this separately.
+
 ## 10. Existing Artifact First
 
 Before creating a new standard, knowledge file, runbook, checklist, ADR, skill, or project memory artifact:
