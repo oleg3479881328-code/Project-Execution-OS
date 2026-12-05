@@ -282,3 +282,14 @@ Before accepting a donor repo or automation:
 ## Final Rule
 
 Do not build a custom video tool until yt-dlp, ffmpeg, connected transcription providers, local transcription tooling, template rendering, frame-addressable rendering patterns, and automation platforms have been considered.
+
+
+### Prompt Motion — reference catalogue (2026-12-05)
+
+Status: reference only / documentation verified, not an executable provider. [Prompt Motion](https://prompt-motion.com/) and [About](https://prompt-motion.com/about) report 244 examples as of November 2026. Access to prompts is free; creators retain ownership of videos and prompts. Review per-item rights; no blanket license or catalogue mirroring.
+
+- [Shape morphing](https://prompt-motion.com/twoclipping-5cba86): deterministic time function, spring interpolation, beat-aligned states, browser frame capture and subframe motion blur; useful reference for exact-loop QA.
+- [HTML demo skill](https://prompt-motion.com/mengto-a7f4679): upstream [MengTo/Skills](https://github.com/MengTo/Skills), React single-clock seekable demo; source/license review before execution.
+- [Showreel](https://prompt-motion.com/templates/showreel), [photo/UI morph](https://prompt-motion.com/twoclipping-221cab), [3D scroll](https://prompt-motion.com/twoclipping-d89be5): reference patterns, not accepted implementations.
+
+Reuse [F35 effect catalog](https://github.com/oleg3479881328-code/F35/blob/experiment/motion-design-donors-20261201/docs/motion-donors/effect-catalog.json) and [Issue #2 checkpoint](https://github.com/oleg3479881328-code/F35/issues/2#issuecomment-7447134856): 142 technically rendered implementations grouped into 94 exact slugs, not unique proven effects. Compare behavior, not names; add missing parameterized effects only after donor search, actual render, deterministic frame/temporal QA, rights and Drive persistence. Keep existing frame-addressable standard and renderer candidates. No parallel catalog/renderer, paid credits or promotion on prompt quality alone.
