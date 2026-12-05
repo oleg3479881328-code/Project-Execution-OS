@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "50b8b872b5e90f6785c45c3e347110eb53fef1c8",
-  "generated_at": "2026-12-03T16:33:57-05:00",
+  "repository_commit": "15a64316ca25bc645325734c0fe2e31f6a8a8ac9",
+  "generated_at": "2026-12-05T17:53:47-05:00",
   "artifact_count": 639,
   "artifacts": [
     {
@@ -4681,7 +4681,7 @@
       "domain": "video-production",
       "status": "LOCAL-PROVEN for one owner-run authorized Shorts download on 2026-11-27. Colab executes yt-dlp/FFmpeg and uploads the verified MP4 directly to Drive using the authenticated Drive API; file size, checksum and destination parent are checked. No local bulk transfer or new server required. ChatGPT Drive metadata readback was successful. Automatic ChatGPT-to-Colab invocation, broader platform coverage and production reliability are not validated. Reuse the project textbook and frozen notebook; do not promote `media.download` to a packaged validated capability on this evidence alone.",
       "date": null,
-      "sha256": "a1ef891e9c2d50e820a9f44a11ece37f1891fcee881586e31d88112423432992",
+      "sha256": "e96dd44fc85280d9ef62d7497b4a831003fd78dcf35bfb4b55a9b261297c21e4",
       "headings": [
         "Video Production Ready Solutions",
         "Purpose",
@@ -4710,7 +4710,8 @@
         "AI Video / Visual Generation",
         "Workflow / Automation",
         "Donor Evaluation Checklist",
-        "Final Rule"
+        "Final Rule",
+        "Prompt Motion — reference catalogue (2026-12-05)"
       ]
     },
     {
