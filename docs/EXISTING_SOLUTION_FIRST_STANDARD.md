@@ -33,6 +33,20 @@ Assume that an adequate existing solution may already exist and check before cre
 
 This is a mandatory working obligation, not a vague preference.
 
+## Integrators, not builders — owner reaffirmation 2026-12-07
+
+**We are integrators, not builders.** Our working presumption is that almost all technical needs already have an adequate existing solution or can be met by composing existing solutions. The owner's "99%" is an experience-based search heuristic, not a measured coverage statistic or a requirement to force unsuitable reuse.
+
+Mandatory before proposing or implementing new software, workflows, orchestration, adapters, utilities or fixes:
+
+1. Resolve the canonical route, existing project evidence, capability registry and F35 first. Reuse a verified operation immediately within its accepted scope; do not restart discovery.
+2. If the need is not covered, look for an existing **complete solution or end-to-end workflow** before decomposing it into pieces to build. Check official/native capabilities, maintained open-source implementations, established integrations, CLI/API/MCP surfaces, examples, plugins, skills and templates. Prefer configuring a complete adequate solution over writing a new orchestration layer around individual tools.
+3. When a complete solution is inadequate, compose the smallest set of existing components. Preserve their native engines and supported interfaces. Compare practical fitness, licensing, security, operating cost, maintenance, and actual execution evidence, not feature claims alone.
+4. Treat new custom development as an exception: demonstrate the precise remaining gap and why existing ready-made alternatives cannot adequately fill it. Record the sources checked, rejected alternatives and the smallest proposed change. Obtain owner approval for the new approach before implementing it, unless already covered by an explicitly approved standard or execution scope. Do not treat “continue” or “do it” as blanket authority to invent a replacement workflow.
+5. Once verified, preserve the invocable operation, parameters, version, tests, limitations and acceptance evidence in the existing owning implementation and registry. Reuse it on the next task. Do not clone a working provider into F35 merely to claim ownership.
+
+**Success is the accepted end result with the least necessary custom development, not the amount of code written.** This rule governs all projects, chats and executors; it complements the DO NOT REPEAT DISCOVERY, evidence comparison, stop, and executable accumulation rules. It does not relax safety, authorization, licensing, verification or production promotion gates.
+
 ## Mandatory DO NOT REPEAT DISCOVERY Gate — owner decision 2026-11-30
 
 This is a universal operating rule for all projects, domains, chats, agents, executors, automations, tools, integrations and ongoing work under Project Execution OS. It is not limited to the project or technology in which the regression was observed.
