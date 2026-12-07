@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "55bad5fbeca096143084f971a3f63cde76a57acb",
-  "generated_at": "2026-12-07T15:42:34-05:00",
+  "repository_commit": "4c6cffd0ece93d9f305dc4f3d0696c9f3d6c00bb",
+  "generated_at": "2026-12-07T17:22:40-05:00",
   "artifact_count": 639,
   "artifacts": [
     {
@@ -132,9 +132,10 @@
       "domain": "system",
       "status": "transfer_ready",
       "date": "- `docs/KNOWLEDGE_SYSTEM.md` -> v3;",
-      "sha256": "1f3200a4a56fa5424825c0e3305fbc0a93eae7219a793bb8cea3bdffc996f228",
+      "sha256": "eb398471dab484c8e7e7bf34b40e61a46756cd06f61a6d089e3bf7f865f20617",
       "headings": [
         "PROJECT_STATE.md",
+        "Cross-cutting integrator-first reaffirmation — 2026-12-07",
         "Cross-cutting reliability update — 2026-11-30",
         "Current State",
         "Latest Architecture Milestone — 2026-09-09 — Top-Down Audit",
@@ -9092,7 +9093,7 @@
       "domain": "knowledge:verified-technical-solutions",
       "status": null,
       "date": null,
-      "sha256": "f6a9b9ee74152c7d0112e7d51d9ddffe13501aa400134790de6b3671c78894be",
+      "sha256": "fff40c75871ac7d893dce5eff75eb5fee7b96f4278fec3b8ab875fd566d02ea4",
       "headings": [
         "AI Hands — ChatGPT Plus local execution via GitHub Actions Runner",
         "Core finding (RU / EN)",
@@ -9100,7 +9101,8 @@
         "Source evidence — three actual runs",
         "Implementation and continuity pointers",
         "Reuse and safety boundary",
-        "Do not repeat"
+        "Do not repeat",
+        "Verified runner restart — 2026-12-07"
       ]
     },
     {
