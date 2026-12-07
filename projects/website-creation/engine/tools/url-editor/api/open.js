@@ -21,6 +21,6 @@ export default async function handler(req,res){
    html=Buffer.concat(chunks).toString('utf8');
   }
   if(typeof html!=='string'||html.length>3000000||!/<html[\s>]/i.test(html)||!/<\/html>/i.test(html)) throw Error('Incomplete HTML document.');
-  return res.status(200).json({url,html,mode,sourceRevision,digest:createHash('sha256').update(html).digest('hex')});
+  return res.status(200).json({url,html,mode,sourceRevision,availablePages:Object.keys(snapshots).filter(p=>new URL(p).origin===new URL(url).origin).sort(),digest:createHash('sha256').update(html).digest('hex')});
  }catch(e){return res.status(400).json({error:e.message||'Open failed'});}
 }
