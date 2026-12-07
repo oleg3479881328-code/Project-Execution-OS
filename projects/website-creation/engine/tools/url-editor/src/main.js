@@ -21,7 +21,7 @@ async function openPage() {
     if(!response.ok) throw Error(payload.error || 'Unable to load page');
     preview?.destroy();preview=null;editor?.destroy(); editor=null; controls(); $('canvas').replaceChildren();
     current=payload; dirty=false;
-    editor=mountHtmlEditor({container:$('canvas'),html:payload.html,baseUrl:payload.url,allowScripts:false,fit:'none',title:'Website visual canvas',onChange(){dirty=true;controls();status('Unsaved changes · '+describe());},onError(e){status(e.message||String(e));}});
+    editor=mountHtmlEditor({container:$('canvas'),html:payload.html,baseUrl:payload.url,allowScripts:false,fit:'none',showScaleToggle:false,title:'Website visual canvas',onChange(){dirty=true;controls();status('Unsaved changes · '+describe());},onError(e){status(e.message||String(e));}});
     await editor.ready;
     preview=installStaticPreview(editor);
     $('original').href=payload.url; $('original').hidden=false; controls(); status(describe());
