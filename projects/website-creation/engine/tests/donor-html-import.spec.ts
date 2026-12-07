@@ -76,7 +76,7 @@ test('existing Puck: source-region text edit preserves head scripts and styles i
     media: el.querySelectorAll('img,[data-img]').length,
   }))
   // The Puck field UI, rather than direct DOM injection, drives the edit.
-  const field = page.getByLabel('Imported headline', { exact: true })
+  const field = page.getByRole('textbox', { name: 'Imported headline', exact: true })
   await expect(field).toBeVisible()
   await field.fill(replacement)
   await field.press('Tab')
