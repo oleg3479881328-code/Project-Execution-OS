@@ -24,7 +24,7 @@ function showSelection(selection){
 function showPages(payload){
  const list=$('pages');list.replaceChildren();
  for(const url of payload.availablePages||[]){const o=document.createElement('option');o.value=url;o.textContent=new URL(url).pathname;list.append(o);}
- list.value=payload.url;$('pages-panel').hidden=!list.options.length;
+ list.value=payload.url;$('toggle-pages').disabled=!list.options.length;$('pages-panel').hidden=true;
 }
 function downloadFile(name,content,type){
  const url=URL.createObjectURL(new Blob([content],{type}));const link=document.createElement('a');link.href=url;link.download=name;link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
@@ -39,7 +39,7 @@ async function openPage() {
     const payload=await response.json();
     if(!response.ok) throw Error(payload.error || 'Unable to load page');
     preview?.destroy();preview=null;editor?.destroy(); editor=null; controls(); $('canvas').replaceChildren();
-    current=payload; dirty=false;showPages(payload);$('inspector').hidden=false;showSelection(null);
+    current=payload; dirty=false;showPages(payload);$('inspector').hidden=true;$('toggle-inspector').disabled=false;showSelection(null);
     editor=mountHtmlEditor({container:$('canvas'),html:payload.html,baseUrl:payload.url,allowScripts:false,fit:'none',showScaleToggle:false,title:'Website visual canvas',onSelectionChange:showSelection,onChange(){dirty=true;controls();status('Unsaved changes · '+describe());},onError(e){status(e.message||String(e));}});
     await editor.ready;
     preview=installStaticPreview(editor);
@@ -48,6 +48,8 @@ async function openPage() {
 }
 $('open-form').addEventListener('submit',e=>{e.preventDefault();void openPage();});
 $('sample').onclick=()=>{$('url').value='https://vesper-donor-preview-261207.vercel.app/';void openPage();};
+$('toggle-pages').onclick=()=>{$('pages-panel').hidden=!$('pages-panel').hidden;};
+$('toggle-inspector').onclick=()=>{$('inspector').hidden=!$('inspector').hidden;};
 $('page-open').onclick=()=>{if($('pages').value){$('url').value=$('pages').value;void openPage();}};
 $('changes').onclick=async()=>{try{
  const html=await editor.flush();const editedDigest=await sha256(html);

@@ -7,3 +7,5 @@
 #canvas{flex:0 1 auto;min-width:0}
 
 #workspace{gap:10px}#workspace aside{flex:0 0 210px;min-width:0;background:white;border:1px solid #d6dad6;border-radius:5px;padding:14px;overflow:auto}#workspace aside[hidden]{display:none}#workspace aside h2{font-size:14px;margin:0 0 12px}#workspace aside select{width:100%;padding:8px;margin:6px 0;border:1px solid #ccd2cd;border-radius:5px}#workspace aside .hint{font-size:12px;color:#65716b}#selection-details{margin:0;font-size:12px}#selection-details dt{color:#65716b;margin-top:8px}#selection-details dd{margin:0;overflow-wrap:anywhere}#canvas{min-width:0}#workspace aside button{width:100%}@media(max-width:1000px){#workspace aside{flex-basis:155px;padding:8px}}@media(max-width:760px){#workspace aside{display:none}}
+
+#workspace{position:relative}#workspace aside{position:absolute;top:12px;bottom:12px;width:230px;z-index:10;box-shadow:0 5px 20px #0002}#pages-panel{left:12px}#inspector{right:12px}@media(max-width:760px){#workspace aside:not([hidden]){display:block;width:min(230px,80%);top:4px;bottom:4px}}
