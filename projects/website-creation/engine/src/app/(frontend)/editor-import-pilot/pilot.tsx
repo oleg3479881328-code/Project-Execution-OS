@@ -4,7 +4,7 @@ import { useMemo, useState } from 'react'
 import type { Config, Data } from '@puckeditor/core'
 import VisualEditorShell from '@/visual-editor/VisualEditorShell'
 
-type Input = { source: string; selector: string; original: string }
+type Input = { source: string; selector: string; original: string; site: string; digest: string; saved: Data | null }
 type Fields = { headline: string }
 const csp = '<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; style-src \'unsafe-inline\' https:; img-src https: data:; font-src https: data:; media-src https:; script-src \'none\'; connect-src \'none\'; form-action \'none\'; base-uri \'none\'; frame-src \'none\'">'
 
@@ -28,7 +28,7 @@ function staticPreview(source: string) {
   return source.replace(/<head\b[^>]*>/i, match => match + csp)
 }
 
-function Editor({ input }: { input: Input }) {
+function Editor({ input, onBack }: { input: Input; onBack: () => void }) {
   const [result, setResult] = useState('')
   const config = useMemo<Config<{ ImportedRegion: Fields }>>(() => ({
     components: {
@@ -44,38 +44,51 @@ function Editor({ input }: { input: Input }) {
       },
     },
   }), [input])
-  const data = useMemo<Data>(() => ({
+  const data = useMemo<Data>(() => input.saved ?? ({
     root: { props: {} },
     content: [{ type: 'ImportedRegion', props: { id: 'imported-region-1', headline: input.original } }],
   }), [input])
   return <>
-    <p>CI-only static source-region pilot. No script execution, live save, or publication.</p>
-    <VisualEditorShell config={config} initialData={data} title="Imported source — CI only"
+    <p>CI-only static source-region pilot. Isolated mock GitHub drafts, no live publication.</p>
+    <button type="button" onClick={onBack}>Switch site</button>
+    <VisualEditorShell config={config} initialData={data} title={input.site + " — CI only"}
       iframe={{ enabled: false }} ui={{ itemSelector: { index: 0, zone: 'root:default-zone' } }}
-      initialStatus="CI fixture only: save captures state in memory, not durable storage."
+      initialStatus="CI fixture only: mock GitHub, isolated draft branch."
       onSaveDraft={async next => {
+        const response = await fetch('/api/editor-import-pilot/draft', {method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify({site: input.site, digest: input.digest, data: next})})
+        const result = await response.json()
+        if (!response.ok || !result.ok) return {ok: false, message: result.error || 'Draft save failed'}
         setResult(JSON.stringify(next))
-        return { ok: true, message: 'Test data captured (not persisted).' }
+        return {ok: true, message: 'Draft saved to isolated mock GitHub.', version: result.version}
       }} />
     <pre data-testid="emitted-puck-data">{result}</pre>
   </>
 }
 
 export default function EditorImportPilot() {
+  const [site, setSite] = useState('vesper-home')
   const [source, setSource] = useState('')
   const [selector, setSelector] = useState('')
   const [input, setInput] = useState<Input | null>(null)
   const [error, setError] = useState('')
-  if (input) return <Editor input={input} />
+  if (input) return <Editor key={input.site + input.digest} input={input} onBack={() => { setInput(null); setSource(''); setSelector(''); setError('') }} />
   return <main>
+    <label>Site<select aria-label="Site" value={site} onChange={e => setSite(e.target.value)}><option value="vesper-home">Vesper Home</option><option value="olga-about">Olga About</option></select></label>
     <label>Source HTML<textarea aria-label="Source HTML" value={source} onChange={e => setSource(e.target.value)} /></label>
     <label>Text leaf selector<input aria-label="Text leaf selector" value={selector} onChange={e => setSelector(e.target.value)} /></label>
-    <button onClick={() => {
+    <button onClick={async () => {
       try {
         if (!/<head\b[^>]*>/i.test(source)) throw new Error('Full HTML document required')
         const doc = new DOMParser().parseFromString(source, 'text/html')
         const original = selected(doc, selector).textContent ?? ''
-        setInput({ source, selector, original })
+        const bytes = new TextEncoder().encode(source + '\\n' + selector)
+        const hash = await crypto.subtle.digest('SHA-256', bytes)
+        const digest = Array.from(new Uint8Array(hash), b => b.toString(16).padStart(2, '0')).join('')
+        const params = new URLSearchParams({site, digest})
+        const response = await fetch('/api/editor-import-pilot/draft?' + params, {cache:'no-store'})
+        const draft = await response.json()
+        if (!response.ok || !draft.ok) throw new Error(draft.error || 'Draft load failed')
+        setInput({ source, selector, original, site, digest, saved: draft.data })
       } catch (e) { setError(String(e)) }
     }}>Load source into Puck</button>
     <p role="alert">{error}</p>

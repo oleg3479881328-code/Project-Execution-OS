@@ -89,13 +89,58 @@ test('existing Puck: source-region text edit preserves head scripts and styles i
   }))
   expect(after).toEqual(before)
   await page.locator('.visual-editor-status').getByRole('button', { name: 'Save draft', exact: true }).click({ timeout: 10000 })
-  await expect(page.getByRole('status').filter({ hasText: 'Test data captured (not persisted).' })).toBeVisible()
+  await expect(page.getByRole('status').filter({ hasText: 'Draft saved to isolated mock GitHub.' })).toBeVisible()
   const emitted = JSON.parse(await page.getByTestId('emitted-puck-data').innerText())
   expect(emitted.content[0].props.headline).toBe(replacement)
   const report = { package: '@puckeditor/core (existing engine pin)', textEdit: true, puckDataEmitted: true,
     scriptNodesPreserved: before.scripts.length, styleNodesPreserved: before.styles.length,
     sectionsPreserved: before.sections, mediaNodesPreserved: before.media,
-    limitations: 'Sandboxed static preview; no live persistence, image edits, or motion/render parity claim.' }
+    limitations: 'Sandboxed static preview; isolated mock GitHub draft save, no live persistence or motion/render parity claim.' }
   await info.attach('puck-region-report', { body: JSON.stringify(report, null, 2), contentType: 'application/json' })
   console.log('PUCK_REGION_REPORT', JSON.stringify(report))
+})
+
+
+test('same editor switches real Vercel static site and reloads isolated Git-backed drafts', async ({page, request}, info) => {
+  test.setTimeout(120_000)
+  const first = await request.get(donor, {timeout: 40000})
+  const second = await request.get('https://olgapoloverceltestv1.vercel.app/about', {timeout: 40000})
+  expect(first.ok()).toBeTruthy()
+  expect(second.ok()).toBeTruthy()
+  const vesper = await first.text(), olga = await second.text()
+  const firstSelector = '.sie-home-hero_5-text b'
+  const secondSelector = 'h1'
+  async function load(site: string, source: string, selector: string) {
+    await page.getByLabel('Site', {exact:true}).selectOption(site)
+    await page.getByLabel('Source HTML', {exact:true}).fill(source)
+    await page.getByLabel('Text leaf selector').fill(selector)
+    await page.getByRole('button', {name:'Load source into Puck'}).click()
+    await expect(page.frameLocator('iframe[title="Imported source"]').locator(selector)).toHaveCount(1)
+  }
+  async function edit(value: string, selector: string) {
+    const field = page.getByRole('textbox', {name:'Imported headline', exact:true})
+    await field.fill(value)
+    await field.press('Tab')
+    await expect(page.frameLocator('iframe[title="Imported source"]').locator(selector)).toHaveText(value)
+    await page.locator('.visual-editor-status').getByRole('button',{name:'Save draft',exact:true}).click()
+    await expect(page.getByRole('status').filter({hasText:'Draft saved to isolated mock GitHub.'})).toBeVisible()
+  }
+  // Use the same source but a distinct selector spelling so parallel tests do
+  // not share a draft key in the existing mock Git server.
+  const isolatedFirstSelector = firstSelector + ':first-child'
+  await page.goto('/editor-import-pilot')
+  await load('vesper-home', vesper, isolatedFirstSelector)
+  await edit('Vesper isolated draft', isolatedFirstSelector)
+  await page.getByRole('button',{name:'Switch site'}).click()
+  await load('olga-about', olga, secondSelector)
+  await edit('Olga isolated draft', secondSelector)
+  await page.reload()
+  await load('vesper-home', vesper, isolatedFirstSelector)
+  await expect(page.frameLocator('iframe[title="Imported source"]').locator(isolatedFirstSelector)).toHaveText('Vesper isolated draft')
+  await page.getByRole('button',{name:'Switch site'}).click()
+  await load('olga-about', olga, secondSelector)
+  await expect(page.frameLocator('iframe[title="Imported source"]').locator(secondSelector)).toHaveText('Olga isolated draft')
+  const report = {sites:2, sameShell:true, switchSite:true, persistedReload:true, isolatedDrafts:true, storage:'existing Git Data API against CI mock', livePublish:false}
+  await info.attach('editor-multisite-report',{body:JSON.stringify(report,null,2),contentType:'application/json'})
+  console.log('EDITOR_MULTISITE_REPORT',JSON.stringify(report))
 })
