@@ -41,7 +41,7 @@ test('one URL entry point uses the real Deckflow canvas and isolates drafts',asy
 test('Showit placeholder correction stays in preview and does not change exported source',async({page})=>{
  await page.setViewportSize({width:1440,height:900});
  const data={desktop:{w:1200},mobile:{w:320},break:768,blockData:[{slug:'hero',d:{h:600,w:1200,nature:'wH'},m:{h:418,w:320}}]};
- const html='<!doctype html><html class="d desktop"><head><link href="https://lib.showit.co/engine/test/showit.css" rel="stylesheet"><script id="init_data" type="application/json">'+JSON.stringify(data)+'</script><style>.sb{position:relative}.sc{position:relative;margin:auto}.ss{position:absolute;inset:0}</style></head><body><div id="hero" data-bid="hero" class="sb" style="height:100000px"><div class="ss ss-fg"><div class="sc" style="width:1200px;height:600px;margin-top:49700px"><h1>Visible title</h1></div></div></div><section style="height:2200px">Second section</section></body></html>';
+ const html='<!doctype html><html class="d desktop"><head><link href="https://lib.showit.co/engine/test/showit.css" rel="stylesheet"><script id="init_data" type="application/json">'+JSON.stringify(data)+'</script><style>.sb{position:relative}.sc{position:relative;margin:auto}.ss{position:absolute;inset:0}</style></head><body><div id="hero" data-bid="hero" class="sb" style="height:100000px"><div class="ss ss-fg"><div class="sc" style="width:1200px;height:600px;margin-top:49700px"><h1>Visible title</h1></div></div></div><section style="height:2200px;position:relative">Second section<div class="str-id" data-tran="img" style="visibility: hidden"><div data-sid="img" style="position:absolute;left:10px;top:20px;width:200px;height:100px"><div data-img="img" class="se-img" style="width:100%;height:100%;background-image:url(data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw==)"></div><noscript><img id="duplicate-fallback" alt="Duplicate" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw=="></noscript></div></div><noscript><p id="standalone-fallback">Standalone fallback</p></noscript></section></body></html>';
  await page.route('https://lib.showit.co/**',r=>r.fulfill({body:'',contentType:'text/css'}));
  await page.route('**/api/open?*',r=>r.fulfill({json:{url:'https://vesper-donor-preview-261207.vercel.app/',html,mode:'snapshot',digest:'c'.repeat(64)}}));
  await page.goto('/');await page.getByLabel('Website URL').fill('https://vesper-donor-preview-261207.vercel.app/');await page.getByRole('button',{name:'Open',exact:true}).click();
@@ -49,6 +49,10 @@ test('Showit placeholder correction stays in preview and does not change exporte
  await expect(canvas.locator('#wc-preview-only-layout')).toHaveCount(1);
  expect(await canvas.locator('#hero').evaluate(el=>el.getBoundingClientRect().height)).toBeLessThan(2000);
  await expect(canvas.locator('h1')).toBeInViewport();
+ await expect(canvas.locator('#duplicate-fallback')).toBeHidden();
+ await expect(canvas.locator('#standalone-fallback')).toBeVisible();
+ await expect(canvas.locator('[data-img="img"]')).toBeVisible();
+ expect(await canvas.locator('[data-tran="img"]').evaluate(el=>getComputedStyle(el).position)).toBe('absolute');
  const frame=page.locator('iframe[title="Website visual canvas"]');
  await expect.poll(async()=>frame.evaluate(el=>el.clientHeight)).toBeLessThan(900);
  await expect.poll(async()=>canvas.locator('#hero').evaluate(el=>Math.abs(el.getBoundingClientRect().height-el.ownerDocument.defaultView!.innerHeight))).toBeLessThan(2);
@@ -61,5 +65,5 @@ test('Showit placeholder correction stays in preview and does not change exporte
  await expect.poll(async()=>frame.evaluate(el=>el.clientWidth)).toBeLessThanOrEqual(390);
  await expect(canvas.locator('html')).toHaveClass(/\bm\b/);
  expect(await canvas.locator('#hero').evaluate(el=>el.getBoundingClientRect().height)).toBe(418);
- console.log('STATIC_PREVIEW_REPORT',JSON.stringify({placeholderCorrected:true,visibleHeading:true,sourceByteIdentical:true,mobileGeometry:true,stableViewport:true,scriptsDisabled:true,fixture:true}))
+ console.log('STATIC_PREVIEW_REPORT',JSON.stringify({placeholderCorrected:true,visibleHeading:true,sourceByteIdentical:true,mobileGeometry:true,stableViewport:true,pairedFallbackHidden:true,standaloneFallbackPreserved:true,scriptsDisabled:true,fixture:true}))
 })

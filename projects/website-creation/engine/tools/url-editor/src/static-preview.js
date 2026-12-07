@@ -23,7 +23,14 @@ export function installStaticPreview(editor) {
     rules.push(id+' > .ss > .sb-m > img.sbg-i{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;object-fit:cover!important;object-position:center '+y+'!important;}');
    }
   }
-  rules.push('.str-id[data-tran][style*="visibility: hidden"]{visibility:visible!important;}');
+  // Captured Showit animation wrappers need the same positioning context
+  // before and after transitions. Freeze only the view, not the source.
+  rules.push('.str-id[data-tran]{position:absolute!important;inset:0!important;width:100%!important;height:100%!important;animation:none!important;visibility:visible!important;pointer-events:none!important;}');
+  rules.push('.str-id[data-tran] > [data-sid]{pointer-events:auto!important;}');
+  // A hydrated graphic is already painted as a background. When scripts are
+  // disabled its adjacent noscript image is also parsed, producing a duplicate.
+  // Keep standalone noscript fallbacks and do not remove anything from source.
+  rules.push('[data-img].se-img + noscript{display:none!important;}');
   let style=doc.getElementById('wc-preview-only-layout');
   if(!style){style=doc.createElement('style');style.id='wc-preview-only-layout';doc.head.append(style);}
   style.textContent=rules.join('\n');return true;
