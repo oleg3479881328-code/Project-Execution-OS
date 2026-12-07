@@ -6,7 +6,7 @@
 - State: active
 - Mode: collect + evaluate + reuse + build
 - Current phase: first cross-source software inventory completed; continuous intake + canonicalization
-- Last state update: 2026-09-21
+- Last state update: 2026-12-07
 
 ## Canonical Entry And Storage
 
@@ -230,3 +230,8 @@ Production route is now:
 `fingerprint → compiler v0.2.5 → layout-safe recipe → CURRENT PAGE LOCKED v0.2.0 → strict readback → visual QA`.
 
 Do not repair text overlap page-by-page in the runner.
+
+## 2026-12-07 — Eight content/radar donor technical review
+
+- [F35 pinned evidence and checkpoint](https://github.com/oleg3479881328-code/F35/issues/5#issuecomment-7494615827): last30days, Clipy, Captae, Marketing Skills, Oil Slide, Oil Cover, ibelick/skills, Stickman Video Director. Eight pinned upstream trees; five bounded local helper checks PASS; full installation and end-to-end acceptance pending. No production promotion.
+- SOFT Master Inventory read returned HTTP 429 quota; reconcile existing entries and add only missing pointers after quota recovery, no duplicate dossiers. Next use existing isolated F35 test route, prioritizing Captae, and retain existing verified capabilities.
