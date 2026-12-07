@@ -144,3 +144,37 @@ test('same editor switches real Vercel static site and reloads isolated Git-back
   await info.attach('editor-multisite-report',{body:JSON.stringify(report,null,2),contentType:'application/json'})
   console.log('EDITOR_MULTISITE_REPORT',JSON.stringify(report))
 })
+
+
+test('existing externally controlled Puck adapter: changes and external state share one renderer and save callback', async ({page, request}, info) => {
+  test.setTimeout(120_000)
+  const response = await request.get('https://olgapoloverceltestv1.vercel.app/about', {timeout:40000})
+  expect(response.ok()).toBeTruthy()
+  const source = await response.text()
+  // Distinct selector identity avoids sharing draft state with earlier tests.
+  const selector = 'h1[class]'
+  await page.goto('/editor-import-pilot?controlled=1')
+  await page.getByLabel('Site', {exact:true}).selectOption('olga-about')
+  await page.getByLabel('Source HTML', {exact:true}).fill(source)
+  await page.getByLabel('Text leaf selector').fill(selector)
+  await page.getByRole('button', {name:'Load source into Puck'}).click()
+  const target = page.frameLocator('iframe[title="Imported source"]').locator(selector)
+  await expect(target).toHaveCount(1)
+  const original = (await target.textContent())?.trim() || ''
+  expect(original).not.toBe('')
+  const field = page.getByRole('textbox', {name:'Imported headline', exact:true})
+  await field.fill('Controlled adapter draft')
+  await field.press('Tab')
+  await expect(target).toHaveText('Controlled adapter draft')
+  await expect(page.getByTestId('controlled-headline')).toHaveText('Controlled adapter draft')
+  await page.locator('.visual-editor-status').getByRole('button', {name:'Save draft', exact:true}).click()
+  await expect(page.getByRole('status').filter({hasText:'Draft saved to isolated mock GitHub.'})).toBeVisible()
+  const emitted = JSON.parse(await page.getByTestId('emitted-puck-data').innerText())
+  expect(emitted.content[0].props.headline).toBe('Controlled adapter draft')
+  await page.getByRole('button', {name:'Reset external state'}).click()
+  await expect(page.getByTestId('controlled-headline')).toHaveText(original)
+  await expect(target).toHaveText(original)
+  const report = {controlledOnChange:true, externalResetRendered:true, saveCallback:true, persistence:'existing mock Git API', livePublish:false}
+  await info.attach('controlled-editor-report', {body:JSON.stringify(report),contentType:'application/json'})
+  console.log('CONTROLLED_EDITOR_REPORT', JSON.stringify(report))
+})

@@ -4,7 +4,7 @@ import { useMemo, useState } from 'react'
 import type { Config, Data } from '@puckeditor/core'
 import VisualEditorShell from '@/visual-editor/VisualEditorShell'
 
-type Input = { source: string; selector: string; original: string; site: string; digest: string; saved: Data | null }
+type Input = { source: string; selector: string; original: string; site: string; digest: string; saved: Data | null; controlled: boolean }
 type Fields = { headline: string }
 const csp = '<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; style-src \'unsafe-inline\' https:; img-src https: data:; font-src https: data:; media-src https:; script-src \'none\'; connect-src \'none\'; form-action \'none\'; base-uri \'none\'; frame-src \'none\'">'
 
@@ -48,10 +48,19 @@ function Editor({ input, onBack }: { input: Input; onBack: () => void }) {
     root: { props: {} },
     content: [{ type: 'ImportedRegion', props: { id: 'imported-region-1', headline: input.original } }],
   }), [input])
+  const [controlledData, setControlledData] = useState<Data>(data)
   return <>
+    {input.controlled && <><output data-testid="controlled-headline">{controlledData.content[0]?.props.headline}</output>
+      <button type="button" onClick={() => setControlledData({
+        ...controlledData,
+        content: controlledData.content.map(block => ({...block, props: {...block.props, headline: input.original}}))
+      })}>Reset external state</button></>}
     <p>CI-only static source-region pilot. Isolated mock GitHub drafts, no live publication.</p>
     <button type="button" onClick={onBack}>Switch site</button>
-    <VisualEditorShell config={config} initialData={data} title={input.site + " — CI only"}
+    <VisualEditorShell config={config} initialData={data}
+      data={input.controlled ? controlledData : undefined}
+      onChange={input.controlled ? setControlledData : undefined}
+      title={input.site + " — CI only"}
       iframe={{ enabled: false }} ui={{ itemSelector: { index: 0, zone: 'root:default-zone' } }}
       initialStatus="CI fixture only: mock GitHub, isolated draft branch."
       onSaveDraft={async next => {
@@ -88,7 +97,7 @@ export default function EditorImportPilot() {
         const response = await fetch('/api/editor-import-pilot/draft?' + params, {cache:'no-store'})
         const draft = await response.json()
         if (!response.ok || !draft.ok) throw new Error(draft.error || 'Draft load failed')
-        setInput({ source, selector, original, site, digest, saved: draft.data })
+        setInput({ source, selector, original, site, digest, saved: draft.data, controlled: new URLSearchParams(window.location.search).get('controlled') === '1' })
       } catch (e) { setError(String(e)) }
     }}>Load source into Puck</button>
     <p role="alert">{error}</p>
