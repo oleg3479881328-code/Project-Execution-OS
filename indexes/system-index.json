@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "5a37e58339daa2f101a4a9e17328874cd6bbe37e",
-  "generated_at": "2026-12-07T10:21:01-05:00",
+  "repository_commit": "93febba26a9ab919705f7d588569c1e2b95962d4",
+  "generated_at": "2026-12-07T10:38:37-05:00",
   "artifact_count": 639,
   "artifacts": [
     {
@@ -12894,7 +12894,7 @@
       "domain": "website-creation",
       "status": null,
       "date": null,
-      "sha256": "c89dd1274faf8a69b1fbaa9f464ade9930fedf664b084ec0e4e5e6568adc5d42",
+      "sha256": "16d7f5beaaf9b210b8a1464bb5ddd375c28c0031f5d68e04adbbb6656778b5be",
       "headings": [
         "Website Creator — TOOL_DONOR_REGISTRY.md",
         "Purpose",
@@ -12918,6 +12918,7 @@
         "Proposed use within the existing Website Creator / PEOS Design Block",
         "Acceptance before adoption",
         "Design learning and visual taste — RESEARCH CANDIDATES (2026-12-07)",
+        "Design learning pilot — PARTIAL, 2026-12-07",
         "Framer — STRONG DONOR / CANDIDATE",
         "UX-UI Agent Skills — STRONG DONOR / CANDIDATE",
         "Impeccable — CANDIDATE FRONTEND QA",
