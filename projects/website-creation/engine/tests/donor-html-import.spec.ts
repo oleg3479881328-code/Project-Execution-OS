@@ -174,6 +174,9 @@ test('existing externally controlled Puck adapter: changes and external state sh
   await page.getByRole('button', {name:'Reset external state'}).click()
   await expect(page.getByTestId('controlled-headline')).toHaveText(original)
   await expect(target).toHaveText(original)
+  await expect(field).toHaveValue(original)
+  await page.locator('.visual-editor-status').getByRole('button', {name:'Save draft', exact:true}).click()
+  await expect.poll(async () => JSON.parse(await page.getByTestId('emitted-puck-data').innerText()).content[0].props.headline.trim()).toBe(original)
   const report = {controlledOnChange:true, externalResetRendered:true, saveCallback:true, persistence:'existing mock Git API', livePublish:false}
   await info.attach('controlled-editor-report', {body:JSON.stringify(report),contentType:'application/json'})
   console.log('CONTROLLED_EDITOR_REPORT', JSON.stringify(report))

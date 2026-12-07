@@ -1,8 +1,8 @@
 'use client'
 
-import { Puck, type Data } from '@puckeditor/core'
+import { Puck, useGetPuck, type Data } from '@puckeditor/core'
 import type { ComponentProps } from 'react'
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 
 import type { VisualEditorSaveResult } from './adapter-types'
 
@@ -39,6 +39,21 @@ function resultMessage(result: VisualEditorSaveResult, fallback: string) {
   if (result.message) return result.message
   if (result.version) return `${fallback} · ${result.version}`
   return fallback
+}
+
+// Puck's data prop is initial-only. Use its documented internal API for
+// changes from an existing project adapter, without remounting the canvas.
+function ExternalDataSync({ data }: { data: Data }) {
+  const getPuck = useGetPuck()
+  const previous = useRef(data)
+  useEffect(() => {
+    if (previous.current === data) return
+    previous.current = data
+    const { appState, dispatch } = getPuck()
+    if (appState.data === data || JSON.stringify(appState.data) === JSON.stringify(data)) return
+    dispatch({ type: 'setData', data })
+  }, [data, getPuck])
+  return null
 }
 
 export default function VisualEditorShell({
@@ -119,7 +134,14 @@ export default function VisualEditorShell({
         iframe={iframe}
         overrides={overrides}
         height={height}
-      />
+      >
+        {controlledData !== undefined ? (
+          <>
+            <ExternalDataSync data={controlledData} />
+            <Puck.Layout />
+          </>
+        ) : undefined}
+      </Puck>
   )
 
   if (hideStatusBar) return canvas

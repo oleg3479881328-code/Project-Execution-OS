@@ -70,3 +70,5 @@ This module does not add a CMS, change the Vercel deployment route, infer arbitr
 ## Existing controlled Puck adapters
 
 Projects with established editor state, local draft handling, custom Puck header actions, or image-layout event handlers may supply `data`, `onChange`, `overrides`, and `height` without migrating their state or renderer. `hideStatusBar` keeps the project's existing status/release chrome; its native Puck publish button still calls the supplied `onPublish`. Use the same existing authenticated persistence route and release gates. This is an opt-in compatibility binding, not a separate editor. Do not treat a hidden status bar as a substitute for publication confirmation.
+
+Controlled adapters use Puck's documented initial-only `data` prop, `useGetPuck()` and `dispatch({ type: 'setData', data })` in standard Puck composition. External updates must be immutable. Ordinary Puck edits already reflected in the adapter are not dispatched again. See https://puckeditor.com/docs/editor/api-reference/components/puck and https://puckeditor.com/docs/editor/api-reference/actions. Do not remount the editor as a state synchronization workaround.
