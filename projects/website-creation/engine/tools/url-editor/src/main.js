@@ -1,14 +1,16 @@
 import { mountHtmlEditor } from '@deckflow/html-editor/ui';
 import './style.css';
+import { installStaticPreview } from './static-preview.js';
 const $ = id => document.getElementById(id);
 const status = message => { $('status').textContent = message; };
+let preview = null;
 let editor = null, current = null, dirty = false, loading = false;
 function controls() {
   for (const id of ['save','restore','download']) $(id).disabled = !editor;
   $('undo').disabled = !editor?.canUndo; $('redo').disabled = !editor?.canRedo;
 }
 function storageKey(){return 'wc-url-draft-v1:'+current.url+':'+current.digest;}
-function describe(){return (current.mode==='snapshot'?'Pinned authenticated snapshot (not live)':'Fetched live HTML')+' · '+current.url+' · '+current.digest.slice(0,12)+' · no automatic publishing';}
+function describe(){return (current.mode==='snapshot'?'Pinned authenticated snapshot (not live)':'Fetched live HTML')+' · '+current.url+' · '+current.digest.slice(0,12)+' · static editing view; no motion or automatic publishing';}
 async function openPage() {
   if(loading) return;
   if(dirty && !window.confirm('Discard unsaved changes?')) return;
@@ -17,10 +19,11 @@ async function openPage() {
     const response=await fetch('/api/open?url='+encodeURIComponent($('url').value),{cache:'no-store'});
     const payload=await response.json();
     if(!response.ok) throw Error(payload.error || 'Unable to load page');
-    editor?.destroy(); editor=null; controls(); $('canvas').replaceChildren();
+    preview?.destroy();preview=null;editor?.destroy(); editor=null; controls(); $('canvas').replaceChildren();
     current=payload; dirty=false;
     editor=mountHtmlEditor({container:$('canvas'),html:payload.html,baseUrl:payload.url,allowScripts:false,fit:'none',title:'Website visual canvas',onChange(){dirty=true;controls();status('Unsaved changes · '+describe());},onError(e){status(e.message||String(e));}});
     await editor.ready;
+    preview=installStaticPreview(editor);
     $('original').href=payload.url; $('original').hidden=false; controls(); status(describe());
   } catch(e){status(e.message||String(e));} finally {loading=false;$('open').disabled=false;}
 }
@@ -31,5 +34,5 @@ $('redo').onclick=async()=>{await editor?.redo();controls();};
 $('save').onclick=async()=>{try{const html=await editor.flush();localStorage.setItem(storageKey(),JSON.stringify({html,url:current.url,digest:current.digest}));dirty=false;status('Saved in this browser only · '+describe());}catch(e){status('Local save failed: '+e.message);}};
 $('restore').onclick=async()=>{try{const raw=localStorage.getItem(storageKey());if(!raw){status('No draft for this exact page revision.');return;}if(dirty&&!window.confirm('Replace unsaved changes with saved local draft?'))return;const d=JSON.parse(raw);await editor.setHtml(d.html,{baseUrl:current.url});dirty=false;controls();status('Local draft restored · '+describe());}catch(e){status(e.message);}};
 $('download').onclick=async()=>{try{const html=await editor.flush();const link=document.createElement('a');const url=URL.createObjectURL(new Blob([html],{type:'text/html;charset=utf-8'}));link.href=url;link.download=new URL(current.url).hostname+'-'+(new URL(current.url).pathname.replace(/[^a-zA-Z0-9_-]+/g,'-')||'index')+'.html';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}catch(e){status(e.message);}};
-document.querySelectorAll('[data-width]').forEach(b=>b.onclick=()=>{$('canvas').style.width=b.dataset.width;editor?.refreshFit();});
+document.querySelectorAll('[data-width]').forEach(b=>b.onclick=()=>{$('canvas').style.width=b.dataset.width;preview?.refresh();editor?.refreshFit();});
 window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue='';}});
