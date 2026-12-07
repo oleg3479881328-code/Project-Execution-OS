@@ -19,6 +19,8 @@ test('one URL entry point uses the real Deckflow canvas and isolates drafts',asy
  await page.getByRole('button',{name:'Properties',exact:true}).click()
  await expect(page.locator('#selection-details')).toContainText('Font size')
  await page.getByRole('button',{name:'Properties',exact:true}).click()
+ await heading.click({position:{x:12,y:15}})
+ await expect(heading).toHaveAttribute('contenteditable',/true|plaintext-only/)
  await heading.fill('Changed first')
  await heading.press('Tab')
  await expect(heading).toHaveText('Changed first')
