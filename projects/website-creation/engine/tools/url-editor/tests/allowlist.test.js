@@ -1,0 +1,3 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import {approvedUrl} from '../api/open.js';
+test('approved own page',()=>assert.equal(approvedUrl('https://vesper-donor-preview-261207.vercel.app/'),'https://vesper-donor-preview-261207.vercel.app/'));
+test('reject unrelated domains, credentials, API paths, query tokens',()=>{for(const url of ['http://olga-polo.vercel.app/','https://olga-polo.vercel.app.evil.example/','https://user:pass@olga-polo.vercel.app/','https://olga-polo.vercel.app/api/secret','https://olga-polo.vercel.app/?token=secret','https://127.0.0.1/'])assert.throws(()=>approvedUrl(url));});
