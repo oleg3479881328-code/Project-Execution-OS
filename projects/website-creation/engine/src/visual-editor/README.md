@@ -66,3 +66,7 @@ The public page must render the same canonical Puck data with the same registere
 ## Non-goals
 
 This module does not add a CMS, change the Vercel deployment route, infer arbitrary React source code, or introduce project-domain entities. It only makes the already adopted Puck editor reusable across Vercel/Next.js projects that expose editable components and page state.
+
+## Existing controlled Puck adapters
+
+Projects with established editor state, local draft handling, custom Puck header actions, or image-layout event handlers may supply `data`, `onChange`, `overrides`, and `height` without migrating their state or renderer. `hideStatusBar` keeps the project's existing status/release chrome; its native Puck publish button still calls the supplied `onPublish`. Use the same existing authenticated persistence route and release gates. This is an opt-in compatibility binding, not a separate editor. Do not treat a hidden status bar as a substitute for publication confirmation.

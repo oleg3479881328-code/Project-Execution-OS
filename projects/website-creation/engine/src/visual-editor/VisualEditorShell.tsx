@@ -11,6 +11,12 @@ type PuckProps = ComponentProps<typeof Puck>
 export type VisualEditorShellProps = {
   config: PuckProps['config']
   initialData: Data
+  // Existing projects may retain their canonical controlled state and native Puck hooks.
+  data?: Data
+  onChange?: PuckProps['onChange']
+  overrides?: PuckProps['overrides']
+  height?: PuckProps['height']
+  hideStatusBar?: boolean
   title: string
   publicPath?: string
   durable?: boolean
@@ -38,6 +44,11 @@ function resultMessage(result: VisualEditorSaveResult, fallback: string) {
 export default function VisualEditorShell({
   config,
   initialData,
+  data: controlledData,
+  onChange,
+  overrides,
+  height,
+  hideStatusBar = false,
   title,
   publicPath = '/',
   durable = true,
@@ -49,7 +60,12 @@ export default function VisualEditorShell({
   onSaveDraft,
   onPublish,
 }: VisualEditorShellProps) {
-  const [data, setData] = useState<Data>(initialData)
+  const [localData, setLocalData] = useState<Data>(initialData)
+  const data = controlledData ?? localData
+  function changeData(nextData: Data) {
+    if (controlledData === undefined) setLocalData(nextData)
+    onChange?.(nextData)
+  }
   const [status, setStatus] = useState(
     initialStatus ?? (durable ? 'Editor ready.' : 'Durable editor persistence is not configured.'),
   )
@@ -71,7 +87,7 @@ export default function VisualEditorShell({
   }
 
   async function publish(nextData: Data) {
-    setData(nextData)
+    if (controlledData === undefined) setLocalData(nextData)
     if (!onPublish) {
       await saveDraft(nextData)
       return
@@ -89,6 +105,25 @@ export default function VisualEditorShell({
     }
   }
 
+  const canvas = (
+      <Puck
+        config={config}
+        data={data}
+        onChange={changeData}
+        onPublish={publish}
+        plugins={plugins}
+        headerTitle={title}
+        headerPath={publicPath}
+        viewports={viewports}
+        ui={ui}
+        iframe={iframe}
+        overrides={overrides}
+        height={height}
+      />
+  )
+
+  if (hideStatusBar) return canvas
+
   return (
     <div className="visual-editor-shell">
       <div className="visual-editor-status" role="status" aria-live="polite">
@@ -102,18 +137,7 @@ export default function VisualEditorShell({
           </button>
         ) : null}
       </div>
-      <Puck
-        config={config}
-        data={data}
-        onChange={setData}
-        onPublish={publish}
-        plugins={plugins}
-        headerTitle={title}
-        headerPath={publicPath}
-        viewports={viewports}
-        ui={ui}
-        iframe={iframe}
-      />
+      {canvas}
     </div>
   )
 }
