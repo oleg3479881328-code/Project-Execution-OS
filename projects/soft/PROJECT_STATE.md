@@ -235,3 +235,7 @@ Do not repair text overlap page-by-page in the runner.
 
 - [F35 pinned evidence and checkpoint](https://github.com/oleg3479881328-code/F35/issues/5#issuecomment-7494615827): last30days, Clipy, Captae, Marketing Skills, Oil Slide, Oil Cover, ibelick/skills, Stickman Video Director. Eight pinned upstream trees; five bounded local helper checks PASS; full installation and end-to-end acceptance pending. No production promotion.
 - SOFT Master Inventory read returned HTTP 429 quota; reconcile existing entries and add only missing pointers after quota recovery, no duplicate dossiers. Next use existing isolated F35 test route, prioritizing Captae, and retain existing verified capabilities.
+
+## 2026-12-07 — Eight-donor practical follow-up
+
+- [Captae actual MCP/trim acceptance and Clipy/Reddit failure diagnostics](https://github.com/oleg3479881328-code/F35/issues/5#issuecomment-7494881494); [Last30days HN actual research and ibelick state-contamination regression](https://github.com/oleg3479881328-code/F35/issues/5#issuecomment-7494953357). Bounded runtime PASS for Captae trim and keyless HN, ibelick PARTIAL/FAIL, Stickman execution incomplete as of checkpoint. All three recovered evidence archives persisted to corresponding System Artifacts folders with size/name readback. Existing F35 draft PR #20 only; no production promotion or new platform. SOFT Google Docs inventory still 429; reconcile missing entries after quota recovery. Resume exact checkpoints and existing run, not prior discovery.
