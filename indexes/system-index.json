@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "3af136d4f12b8928424810f1e64a2bad45a1898c",
-  "generated_at": "2026-12-07T15:09:20-05:00",
+  "repository_commit": "efaa46b79e21451aa0a0afab09f712deb210b5db",
+  "generated_at": "2026-12-07T15:20:58-05:00",
   "artifact_count": 639,
   "artifacts": [
     {
@@ -12141,7 +12141,7 @@
       "domain": "soft",
       "status": null,
       "date": null,
-      "sha256": "0ef28d63e0c03f53417cbc1ce92a4ab570bbd2a094944b046f97b1b650d52bc7",
+      "sha256": "db0cbbb7d12f5178f9aaa2a98258c4dddab72055ebb2d7df14614591fdea0a17",
       "headings": [
         "SOFT — PROJECT_STATE.md",
         "Status",
@@ -12158,7 +12158,8 @@
         "2026-10-04 — Showit Universal API canonicalization",
         "2026-10-04 — CURRENT PAGE LOCKED v0.2.0 promoted",
         "2026-10-04 — Showit compiler v0.2.5 layout-safety promoted",
-        "2026-12-07 — Eight content/radar donor technical review"
+        "2026-12-07 — Eight content/radar donor technical review",
+        "2026-12-07 — Eight-donor practical follow-up"
       ]
     },
     {
