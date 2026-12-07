@@ -121,6 +121,26 @@ Categories: animation 1–4; illustration/icons 5–7; landing components 8–11
 
 Proposed first test: shadcn/ui + a selected 21st.dev component + a selected DESIGN.md reference + Motion only if needed; optional effects after baseline acceptance. No blanket installation or adoption approved. Existing Refero and 21st.dev strong-donor/candidate status remains unchanged.
 
+### Design learning and visual taste — RESEARCH CANDIDATES (2026-12-07)
+
+Scope: platform-independent design craft, reference retrieval, reusable design language and critique; not a new platform, not Wix transfer execution. Existing Design Block remains candidate_v4; Knowledge System v4 already governs cross-project accumulation. Preserve these findings as research candidates, not adopted capabilities.
+
+| Source | Reuse candidate / evidence |
+|---|---|
+| [UI/UX Pro Max](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Searchable style, industry, typography, UX datasets and CLI; upstream reports 80 searchable styles (51 active), 194 product profiles, 74 font pairings, 141 UX guidelines. Test against editorial as well as product briefs; database recommendations are not proof of taste. |
+| [Anthropic frontend-design](https://github.com/anthropics/skills/blob/main/skills/frontend-design/SKILL.md) | Art direction and anti-generic guidance; compare with existing Taste rather than stacking conflicting prescriptive skills. |
+| [Emil Kowalski skills](https://github.com/emilkowalski/skills) | Motion craft, animation review and vocabulary; use within existing motion standard. |
+| [Design Intelligence](https://github.com/andrewheldy/design-intelligence) | Existing curated skills registry, evaluation records, selective single design-opinion skill, motion routing and pinned consumer contract. Process donor only; do not introduce a second PEOS. |
+| [One Page Love MCP](https://onepagelove.com/mcp) | Documented search of curated websites and section screenshots, style/color/category/typeface filters, ChatGPT/Codex setup; free beta, no key, rate limits, query logging. No source-code or asset-reuse permission. Live access not tested. |
+| [Lapa Ninja](https://www.lapa.ninja/about/) / [Siteinspire](https://www.siteinspire.com/) / [Awwwards](https://www.awwwards.com/) / [Typewolf](https://www.typewolf.com/) | Curated visual examples, editorial craft and type research. Existing donor analysis and Fingerprint can provide measured evidence, not automatic proof of quality. |
+| [Google DESIGN.md spec and CLI](https://github.com/google-labs-code/design.md) | Structured persistent design identity, lint/export; evaluate as existing interchange format before creating another schema. [First-party collection](https://github.com/VoltAgent/official-design-md) complements existing awesome-design-md/getdesign.md entries. |
+| [Refactoring UI](https://refactoringui.com/), [Practical UI](https://www.practical-ui.com/), [Web Typography](https://book.webtypography.net/) | Professional teaching sources for hierarchy, layout, type and accessibility; use lawful access and original generalized notes, not wholesale copying. |
+| [Apple designer-feedback research](https://pr-mlr-shield-prod.apple.com/research/designer-feedback) (Jan 2026) | Study with 21 designers and ~1500 annotations: actionable comments/sketches/direct manipulation informed fine-tuning and outperformed simple ranking in reported evaluation. Transfer feedback principle to external knowledge, not a claim of changing ChatGPT weights. |
+| [UIClip](https://uimodeling.github.io/uiclip/) | Academic screenshot/text quality scoring and retrieval, 2.3M+ examples mostly synthetic, human-rated subset. Candidate auxiliary critic; calibrate on our held-out examples, not aesthetic authority. |
+| [Frontier Design Benchmark](https://contralabs.com/research/which-ai-model-should-build-your-website) (2026-12-03) | 22 models, 33 real briefs, 50 professional designers; human-vs-AI pairs reveal AI judge bias toward AI output (designers chose human 75%, AI judges 32% on average). Use blinded comparison and owner/qualified designer feedback, not self-grading alone. |
+
+Proposed next bounded evaluation (not executed): reuse current Design Block, Design Picker, donor analysis, existing Taste/Impeccable and Fingerprint. Compare baseline vs one selected design skill with identical briefs, then reference-grounded variant, using separate reference and held-out test cases across editorial/portfolio, service landing and product UI. Record concrete before/after feedback (what, why, correction, context), objective accessibility/responsive checks, source links, design choices and negative examples. Preserve reviewed reusable lessons via Knowledge System; executable improvements via F35 only after verified regression and scoped acceptance. Test original work rather than pixel-copying donors. Keep user aesthetic preferences contextual and distinguish art direction from technical QA. No new schema, orchestrator, model fine-tuning, paid service, install, or production promotion approved or performed. Verify licenses, actual access, compatibility and costs before adoption.
+
 ### Framer — STRONG DONOR / CANDIDATE
 Role: premium visual website builder, rapid demo surface, layout/motion/interaction donor and possible execution platform. Evaluate lock-in, export/ownership, CMS, hosting and cost per project.
 
