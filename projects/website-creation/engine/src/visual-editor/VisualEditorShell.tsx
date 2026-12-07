@@ -17,6 +17,8 @@ export type VisualEditorShellProps = {
   initialStatus?: string
   plugins?: PuckProps['plugins']
   viewports?: PuckProps['viewports']
+  ui?: PuckProps['ui']
+  iframe?: PuckProps['iframe']
   onSaveDraft: (data: Data) => Promise<VisualEditorSaveResult>
   onPublish?: (data: Data) => Promise<VisualEditorSaveResult>
 }
@@ -42,6 +44,8 @@ export default function VisualEditorShell({
   initialStatus,
   plugins,
   viewports = DEFAULT_VIEWPORTS,
+  ui,
+  iframe,
   onSaveDraft,
   onPublish,
 }: VisualEditorShellProps) {
@@ -107,6 +111,8 @@ export default function VisualEditorShell({
         headerTitle={title}
         headerPath={publicPath}
         viewports={viewports}
+        ui={ui}
+        iframe={iframe}
       />
     </div>
   )

@@ -88,7 +88,8 @@ test('existing Puck: source-region text edit preserves head scripts and styles i
     media: el.querySelectorAll('img,[data-img]').length,
   }))
   expect(after).toEqual(before)
-  await page.getByRole('button', { name: /publish/i }).click()
+  await page.locator('.visual-editor-status').getByRole('button', { name: 'Save draft', exact: true }).click({ timeout: 10000 })
+  await expect(page.getByRole('status').filter({ hasText: 'Test data captured (not persisted).' })).toBeVisible()
   const emitted = JSON.parse(await page.getByTestId('emitted-puck-data').innerText())
   expect(emitted.content[0].props.headline).toBe(replacement)
   const report = { package: '@puckeditor/core (existing engine pin)', textEdit: true, puckDataEmitted: true,

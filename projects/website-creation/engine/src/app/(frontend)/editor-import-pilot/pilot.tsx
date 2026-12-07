@@ -1,7 +1,8 @@
 'use client'
 
 import { useMemo, useState } from 'react'
-import { Puck, type Config, type Data } from '@puckeditor/core'
+import type { Config, Data } from '@puckeditor/core'
+import VisualEditorShell from '@/visual-editor/VisualEditorShell'
 
 type Input = { source: string; selector: string; original: string }
 type Fields = { headline: string }
@@ -49,9 +50,13 @@ function Editor({ input }: { input: Input }) {
   }), [input])
   return <>
     <p>CI-only static source-region pilot. No script execution, live save, or publication.</p>
-    <Puck config={config} data={data} iframe={{ enabled: false }}
-      ui={{ itemSelector: { index: 0, zone: 'root:default-zone' } }}
-      onPublish={next => setResult(JSON.stringify(next))} />
+    <VisualEditorShell config={config} initialData={data} title="Imported source — CI only"
+      iframe={{ enabled: false }} ui={{ itemSelector: { index: 0, zone: 'root:default-zone' } }}
+      initialStatus="CI fixture only: save captures state in memory, not durable storage."
+      onSaveDraft={async next => {
+        setResult(JSON.stringify(next))
+        return { ok: true, message: 'Test data captured (not persisted).' }
+      }} />
     <pre data-testid="emitted-puck-data">{result}</pre>
   </>
 }
