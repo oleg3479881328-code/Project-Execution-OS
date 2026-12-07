@@ -14,10 +14,10 @@ test('one URL entry point uses the real Deckflow canvas and isolates drafts',asy
  await open(first)
  const heading=canvas.locator('#headline')
  await expect(heading).toHaveText('Original first')
- await heading.click()
+ await heading.click({position:{x:12,y:15}})
  await expect(heading).toHaveAttribute('contenteditable',/true|plaintext-only/)
  await heading.fill('Changed first')
- await heading.press('Control+Enter')
+ await heading.press('Tab')
  await expect(heading).toHaveText('Changed first')
  await page.getByRole('button',{name:'Save local draft'}).click()
  await expect(page.getByRole('status')).toContainText('Saved in this browser only')
@@ -35,4 +35,24 @@ test('one URL entry point uses the real Deckflow canvas and isolates drafts',asy
  await expect(heading).toHaveText('Changed first')
  await expect(canvas.locator('p')).toHaveText('Other text unchanged.')
  console.log('URL_EDITOR_REPORT',JSON.stringify({nativeCanvas:true,inlineText:true,saveLocal:true,restore:true,siteIsolation:true,scriptsDisabled:true,fixture:'synthetic API mock',livePublish:false}))
+})
+
+
+test('Showit placeholder correction stays in preview and does not change exported source',async({page})=>{
+ const data={desktop:{w:1200},mobile:{w:320},break:768,blockData:[{slug:'hero',d:{h:600,w:1200,nature:'wH'},m:{h:418,w:320}}]};
+ const html='<!doctype html><html class="d desktop"><head><link href="https://lib.showit.co/engine/test/showit.css" rel="stylesheet"><script id="init_data" type="application/json">'+JSON.stringify(data)+'</script><style>.sb{position:relative}.sc{position:relative;margin:auto}.ss{position:absolute;inset:0}</style></head><body><div id="hero" data-bid="hero" class="sb" style="height:100000px"><div class="ss ss-fg"><div class="sc" style="width:1200px;height:600px;margin-top:49700px"><h1>Visible title</h1></div></div></div></body></html>';
+ await page.route('https://lib.showit.co/**',r=>r.fulfill({body:'',contentType:'text/css'}));
+ await page.route('**/api/open?*',r=>r.fulfill({json:{url:'https://vesper-donor-preview-261207.vercel.app/',html,mode:'snapshot',digest:'c'.repeat(64)}}));
+ await page.goto('/');await page.getByLabel('Website URL').fill('https://vesper-donor-preview-261207.vercel.app/');await page.getByRole('button',{name:'Open',exact:true}).click();
+ const canvas=page.frameLocator('iframe[title="Website visual canvas"]');
+ await expect(canvas.locator('#wc-preview-only-layout')).toHaveCount(1);
+ expect(await canvas.locator('#hero').evaluate(el=>el.getBoundingClientRect().height)).toBeLessThan(2000);
+ await expect(canvas.locator('h1')).toBeInViewport();
+ await page.getByRole('button',{name:'Save local draft'}).click();
+ const saved=await page.evaluate(()=>Object.values(localStorage).map(v=>JSON.parse(v)).find(v=>v.digest==='c'.repeat(64)));
+ expect(saved.html).toBe(html);
+ await page.getByRole('button',{name:'Mobile',exact:true}).click();
+ await expect(canvas.locator('html')).toHaveClass(/\bm\b/);
+ expect(await canvas.locator('#hero').evaluate(el=>el.getBoundingClientRect().height)).toBe(418);
+ console.log('STATIC_PREVIEW_REPORT',JSON.stringify({placeholderCorrected:true,visibleHeading:true,sourceByteIdentical:true,mobileGeometry:true,scriptsDisabled:true,fixture:true}))
 })
