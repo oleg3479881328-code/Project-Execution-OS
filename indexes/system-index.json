@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "8c02e72d6c642d6061e324422aa0185167384b2f",
-  "generated_at": "2026-12-07T17:47:48-05:00",
+  "repository_commit": "916701d1d505ebb60eb294d98dbf1a8a6b11f6a6",
+  "generated_at": "2026-12-07T18:26:23-05:00",
   "artifact_count": 639,
   "artifacts": [
     {
@@ -10868,7 +10868,7 @@
       "domain": "ai-hands",
       "status": "two bounded native application smoke tests PASS (Blender and FFmpeg); ComfyUI health BLOCKED; no arbitrary project-file execution, production readiness, or unrestricted remote shell. Next safe action: confirm owner starts existing ComfyUI instance (not install a new one); verify its actual loopback endpoint; then separately run reviewed fixed native API health check and a known approved workflow before promoting ComfyUI. Do not repeat Blender/FFmpeg research. Temporary runner must be stopped with Ctrl+C after test review; stop not verified. For broader use, first establish independent workflow mutation/access controls and isolated execution account/VM; do not enable general-purpose remote execution, arbitrary code or unattended persistence. Preserve evidence in canonical storage and record every validation.",
       "date": null,
-      "sha256": "0d6bbd8f1b7864586b665febe225f3b55a95c435d8a3f7c7ab7b9f5a8ee8d0ca",
+      "sha256": "a05c0635fc054217580c4df4778c8448e8ec72bddcab0b4bab1bf8fc12567f2e",
       "headings": [
         "AI Hands — Project State",
         "2026-11-28 — Foreground GUI visibility confirmed by owner screenshot",
@@ -10892,7 +10892,8 @@
         "Historical pre-completion actions (superseded by PASS above)",
         "Preservation rule",
         "2026-12-07 — Windows runner restart and corrected ComfyUI inventory PASS",
-        "2026-12-07 — ComfyUI local server API READY"
+        "2026-12-07 — ComfyUI local server API READY",
+        "2026-12-07 — native ComfyUI generation and exact private binary transfer validated"
       ]
     },
     {
