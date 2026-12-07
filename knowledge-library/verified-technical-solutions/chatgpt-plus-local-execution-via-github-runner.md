@@ -61,3 +61,7 @@ Not established: full desktop/mouse/keyboard control; arbitrary file management;
 ## Do not repeat
 
 Do not restart the Cline/Ollama local-model approach for this no-secondary-model task merely because an old project section says MVP 1. Do not assume Codex is needed for every local operation. Do not treat Work or custom MCP as mandatory when a reviewed native workflow is adequate. Preserve prior experiments; use the narrow proven mechanism and the current canonical state.
+
+## Verified runner restart — 2026-12-07
+
+Owner screenshots confirm the existing registered Windows runner installation at `%LOCALAPPDATA%\AI-Hands-Runner` (on the current machine, `C:\Users\oleg3\AppData\Local\AI-Hands-Runner`). Existing `run.cmd`, `.runner`, `bin` and `_work` are present. Do not search the entire disk or re-register/reinstall for routine restart. Run the existing `%LOCALAPPDATA%\AI-Hands-Runner\run.cmd` in a visible non-elevated foreground console, then verify `Connected to GitHub` and `Listening for Jobs` (owner screenshot at 2026-12-07 22:21:37 UTC, runner v2.338.2). Keep console open only during authorized jobs; Ctrl+C to stop after review. Do not access or disclose credential files. Fresh status is required in later sessions; this is a verified path and startup procedure, not a permanent online guarantee. ComfyUI inference remains separately gated. See [F35 #16](https://github.com/oleg3479881328-code/F35/issues/16) for live inventory and generation checkpoints.
