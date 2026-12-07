@@ -24,7 +24,7 @@ Do not append an unrelated next-project question after answering the active requ
 
 ## Cross-cutting reuse and checkpoint gate (mandatory for all work)
 
-Before discovery, execution, or any request for an owner action, apply the `Mandatory DO NOT REPEAT DISCOVERY Gate` in [`docs/EXISTING_SOLUTION_FIRST_STANDARD.md`](EXISTING_SOLUTION_FIRST_STANDARD.md). This governs every routed domain, project, chat and executor. Reuse verified evidence and resume at the first unfinished step; do not repeat completed work without a specific valid reason. Required live safety, authorization and acceptance verification remains mandatory.
+Before discovery, execution, or any request for an owner action, apply both the [Integrators, not builders gate](EXISTING_SOLUTION_FIRST_STANDARD.md#integrators-not-builders--owner-reaffirmation-2026-12-07) and the `Mandatory DO NOT REPEAT DISCOVERY Gate` in [`docs/EXISTING_SOLUTION_FIRST_STANDARD.md`](EXISTING_SOLUTION_FIRST_STANDARD.md). This governs every routed domain, project, chat and executor. Reuse verified evidence and resume at the first unfinished step; do not repeat completed work without a specific valid reason. Required live safety, authorization and acceptance verification remains mandatory.
 
 ## Cross-cutting storage route (mandatory when files are involved)
 
