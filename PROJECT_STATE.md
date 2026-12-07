@@ -9,6 +9,10 @@ active_branch: main
 
 # PROJECT_STATE.md
 
+## Cross-cutting integrator-first reaffirmation — 2026-12-07
+
+Owner decision: WE ARE INTEGRATORS, NOT BUILDERS. [Canonical Existing Solution First gate](docs/EXISTING_SOLUTION_FIRST_STANDARD.md#integrators-not-builders--owner-reaffirmation-2026-12-07), commit c1236d9cc739b07a103d7b62762eab4019cbcb4a, linked from the [global router](docs/ROUTER.md#cross-cutting-reuse-and-checkpoint-gate-mandatory-for-all-work), commit 55bad5fbeca096143084f971a3f63cde76a57acb. Exact blob readback and static START_HERE → ROUTER → existing standard route checked. Existing review and reuse rules remain intact. Complete ready-made solutions precede custom composition; development is exceptional and requires documented gap/approval. 99% is a working presumption, not a measured statistic. [Active video production application](https://github.com/oleg3479881328-code/F35/issues/21#issuecomment-7495528969) recorded. No new runtime enforcement, installation, or production acceptance claimed. Next: apply gate in ongoing work; preserve verified executable solutions without rebuilding existing engines.
+
 ## Cross-cutting reliability update — 2026-11-30
 
 Owner-approved mandatory tool access verification is now part of [Harness Engineering Standard v4](docs/HARNESS_ENGINEERING_STANDARD.md#mandatory-tool-access-verification-gate--owner-approved-2026-11-30), activated through the [global router](docs/ROUTER.md#cross-cutting-tool-access-verification-mandatory-before-unavailability-claims). Both documents were committed and exact content readback passed. This repairs false unavailable-channel claims; it does not change connector permissions, runtime architecture, or authorize new execution. Future agents must distinguish unsupported endpoints from whole-channel failure and verify live availability before escalating to the owner. Behavioral regression enforcement across independent sessions remains untested.
