@@ -95,6 +95,8 @@ test('real public page native text, history and revision export',async({page,req
  expect(headingIndex).toBeGreaterThanOrEqual(0);
  const heading=canvas.locator('h2').nth(headingIndex);
  await expect(heading).toHaveText(/^\s*MEET OLGA\s*$/);
+ // Font swaps can move the glyph between measuring and clicking.
+ await heading.evaluate(async el=>{await el.ownerDocument.fonts.ready});
  await heading.scrollIntoViewIfNeeded();
  // Click the actual glyph range, not the empty portion of a wide headline.
  const box=await heading.evaluate(el=>{const walker=el.ownerDocument.createTreeWalker(el,NodeFilter.SHOW_TEXT);let n;while(n=walker.nextNode()){const start=n.textContent!.search(/\S/);if(start<0)continue;const r=el.ownerDocument.createRange();r.setStart(n,start);r.setEnd(n,start+1);const b=r.getBoundingClientRect(),e=el.getBoundingClientRect();return {x:b.left-e.left+b.width/2,y:b.top-e.top+b.height/2};}throw Error('No visible glyph');});
@@ -150,4 +152,31 @@ test('current Vesper static source: revision-bound native edit with exact single
  await page.getByRole('button',{name:'Undo',exact:true}).click();await expect(heading).toHaveText('Photo');
  await page.getByRole('button',{name:'Redo',exact:true}).click();await expect(heading).toHaveText('Films');
  console.log('STATIC_SOURCE_EXPORT_REPORT',JSON.stringify({url,sourceRevision,sourceUid,baseDigest:digest,editedDigest:packet.editedDigest,editedUid:hash(packet.html,'sha1'),bytes:Buffer.byteLength(packet.html),before,after,exactSingleDelta:true,undoRedo:true,transport:'mock API with SHA1-verified real static HTML',livePublish:false}));
+})
+
+
+test('second static site: same editor native edit and revision-bound export',async({page,request})=>{
+ test.setTimeout(90000);
+ const url='https://olgapoloverceltestv1.vercel.app/about',sourceRevision='dpl_2TcmRm7mQ1eGjAnWEUJVdaS5hYPA';
+ const response=await request.get(url,{timeout:40000});expect(response.ok()).toBeTruthy();const html=await response.text();
+ const {createHash}=await import('node:crypto');const hash=(s:string,algorithm='sha256')=>createHash(algorithm).update(s).digest('hex');
+ expect(hash(html,'sha1')).toBe('d59fbc1b246641dd96863e30fe41de2fb4454e11');
+ const digest=hash(html),before='<h3 class="font-headline-sm text-headline-sm text-ink-black">Fine Art Laureate</h3>',after=before.replace('Fine Art Laureate','Fine Art Study');
+ expect(html.split(before).length).toBe(2);
+ const availablePages=['/','/about','/contact','/portfolio','/pricing'].map(p=>new URL(p,url).href);
+ await page.route('**/api/open?*',r=>r.fulfill({json:{url,html,mode:'snapshot',sourceRevision,digest,availablePages}}));
+ await page.setViewportSize({width:1440,height:900});await page.goto('/');await page.getByLabel('Website URL').fill(url);await page.getByRole('button',{name:'Open',exact:true}).click();
+ await page.getByRole('button',{name:'Pages',exact:true}).click();await expect(page.locator('#pages option')).toHaveCount(5);await page.getByRole('button',{name:'Pages',exact:true}).click();
+ const canvas=page.frameLocator('iframe[title="Website visual canvas"]');
+ const original=canvas.locator('h3').filter({hasText:/^Fine Art Laureate$/});await expect(original).toHaveCount(1);
+ const index=await original.evaluate(el=>Array.from(el.ownerDocument.querySelectorAll('h3')).findIndex(candidate=>candidate===el));expect(index).toBeGreaterThanOrEqual(0);
+ const heading=canvas.locator('h3').nth(index);await heading.evaluate(async el=>{await el.ownerDocument.fonts.ready});await heading.scrollIntoViewIfNeeded();
+ const box=await heading.evaluate(el=>{const walker=el.ownerDocument.createTreeWalker(el,NodeFilter.SHOW_TEXT);let n;while(n=walker.nextNode()){const start=n.textContent!.search(/\S/);if(start<0)continue;const r=el.ownerDocument.createRange();r.setStart(n,start);r.setEnd(n,start+1);const b=r.getBoundingClientRect(),e=el.getBoundingClientRect();return {x:b.left-e.left+b.width/2,y:b.top-e.top+b.height/2};}throw Error('No visible glyph');});
+ await heading.click({position:box});await expect(heading).toHaveAttribute('contenteditable',/true|plaintext-only/);await heading.fill('Fine Art Study');await heading.press('Tab');
+ const download=page.waitForEvent('download');await page.getByRole('button',{name:'Export changes',exact:true}).click();
+ const fs=await import('node:fs/promises');const packet=JSON.parse(await fs.readFile((await (await download).path())!,'utf8'));
+ expect(packet.url).toBe(url);expect(packet.sourceRevision).toBe(sourceRevision);expect(packet.baseDigest).toBe(digest);expect(packet.editedDigest).toBe(hash(packet.html));expect(packet.html).toBe(html.replace(before,after));
+ await page.getByRole('button',{name:'Undo',exact:true}).click();await expect(heading).toHaveText('Fine Art Laureate');
+ await page.getByRole('button',{name:'Redo',exact:true}).click();await expect(heading).toHaveText('Fine Art Study');
+ console.log('SECOND_STATIC_SITE_REPORT',JSON.stringify({url,sourceRevision,baseDigest:digest,editedDigest:packet.editedDigest,editedUid:hash(packet.html,'sha1'),bytes:Buffer.byteLength(packet.html),before,after,exactSingleDelta:true,undoRedo:true,transport:'mock API with SHA1-verified actual source',livePublish:false}));
 })
