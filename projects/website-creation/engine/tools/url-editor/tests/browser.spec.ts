@@ -76,7 +76,7 @@ test('Showit placeholder correction stays in preview and does not change exporte
 })
 
 
-test('real public page native typography, text and revision export',async({page,request})=>{
+test('real public page native text, history and revision export',async({page,request})=>{
  test.setTimeout(90000);
  const url='https://olga-polo-fine-art-portrait.vercel.app/';
  const response=await request.get(url,{timeout:40000});expect(response.ok()).toBeTruthy();
@@ -88,8 +88,13 @@ test('real public page native typography, text and revision export',async({page,
  await page.setViewportSize({width:1440,height:900});
  await page.goto('/');await page.getByLabel('Website URL').fill(url);await page.getByRole('button',{name:'Open',exact:true}).click();
  const canvas=page.frameLocator('iframe[title="Website visual canvas"]');
- const heading=canvas.locator('h2').filter({hasText:/^\s*MEET OLGA\s*$/});
- await expect(heading).toHaveCount(1);
+ const originalHeading=canvas.locator('h2').filter({hasText:/^\s*MEET OLGA\s*$/});
+ await expect(originalHeading).toHaveCount(1);
+ // Locate by document structure so the locator survives edits and history replay.
+ const headingIndex=await originalHeading.evaluate(el=>Array.from(el.ownerDocument.querySelectorAll('h2')).indexOf(el));
+ expect(headingIndex).toBeGreaterThanOrEqual(0);
+ const heading=canvas.locator('h2').nth(headingIndex);
+ await expect(heading).toHaveText(/^\s*MEET OLGA\s*$/);
  await heading.scrollIntoViewIfNeeded();
  // Click the actual glyph range, not the empty portion of a wide headline.
  const box=await heading.evaluate(el=>{const walker=el.ownerDocument.createTreeWalker(el,NodeFilter.SHOW_TEXT);let n;while(n=walker.nextNode()){const start=n.textContent!.search(/\S/);if(start<0)continue;const r=el.ownerDocument.createRange();r.setStart(n,start);r.setEnd(n,start+1);const b=r.getBoundingClientRect(),e=el.getBoundingClientRect();return {x:b.left-e.left+b.width/2,y:b.top-e.top+b.height/2};}throw Error('No visible glyph');});
