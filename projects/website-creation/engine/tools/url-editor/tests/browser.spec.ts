@@ -111,3 +111,43 @@ test('real public page native text, history and revision export',async({page,req
  await page.getByRole('button',{name:'Redo',exact:true}).click();await expect(heading).toHaveText('MEET OLGA — EDITOR QA');
  console.log('REAL_URL_EDITOR_REPORT',JSON.stringify({url,sourceDigest:digest,actualPage:true,inlineText:true,exportHashes:true,scriptsAndStylesPreserved:true,undoRedo:true,livePublish:false}));
 })
+
+
+test('current Vesper static source: revision-bound native edit with exact single-file delta',async({page,request})=>{
+ test.setTimeout(90000);
+ // Pinned to the owner-authorized static production source; fail closed if alias advances.
+ const url='https://vesper-donor-preview-261207.vercel.app/';
+ const sourceRevision='dpl_91nbTaD3aU66cudJfbpXBaaYtrvW';
+ const sourceUid='26d5a2db24c88adaa972e42ce90f85046ed758b0';
+ const response=await request.get(url,{timeout:40000});expect(response.ok()).toBeTruthy();
+ const html=await response.text();
+ const {createHash}=await import('node:crypto');
+ const hash=(s:string,algorithm='sha256')=>createHash(algorithm).update(s).digest('hex');
+ expect(hash(html,'sha1')).toBe(sourceUid);
+ const digest=hash(html);
+ const before='<p class="se-t sie-home-hero_4-text st-m-title st-d-title se-rc">Photo</p>';
+ const after=before.replace('>Photo<','>Films<');
+ expect(html.split(before).length).toBe(2);
+ const expected=html.replace(before,after);
+ await page.route('**/api/open?*',r=>r.fulfill({json:{url,html,mode:'snapshot',sourceRevision,digest,availablePages:[url]}}));
+ await page.setViewportSize({width:1440,height:900});
+ await page.goto('/');await page.getByLabel('Website URL').fill(url);await page.getByRole('button',{name:'Open',exact:true}).click();
+ const canvas=page.frameLocator('iframe[title="Website visual canvas"]');
+ const heading=canvas.locator('[data-sid="home-hero_4"] > p');
+ await expect(heading).toHaveCount(1);await expect(heading).toHaveText('Photo');
+ await heading.scrollIntoViewIfNeeded();
+ const box=await heading.evaluate(el=>{const walker=el.ownerDocument.createTreeWalker(el,NodeFilter.SHOW_TEXT);let n;while(n=walker.nextNode()){const start=n.textContent!.search(/\S/);if(start<0)continue;const r=el.ownerDocument.createRange();r.setStart(n,start);r.setEnd(n,start+1);const b=r.getBoundingClientRect(),e=el.getBoundingClientRect();return {x:b.left-e.left+b.width/2,y:b.top-e.top+b.height/2};}throw Error('No visible glyph');});
+ await heading.click({position:box});await expect(heading).toHaveAttribute('contenteditable',/true|plaintext-only/);
+ await heading.fill('Films');await heading.press('Tab');await expect(heading).toHaveText('Films');
+ const download=page.waitForEvent('download');await page.getByRole('button',{name:'Export changes',exact:true}).click();
+ const fs=await import('node:fs/promises');const packet=JSON.parse(await fs.readFile((await (await download).path())!,'utf8'));
+ expect(packet.format).toBe('website-creator-html-change-v1');expect(packet.mode).toBe('snapshot');expect(packet.url).toBe(url);
+ expect(packet.sourceRevision).toBe(sourceRevision);expect(packet.baseDigest).toBe(digest);
+ expect(packet.editedDigest).toBe(hash(packet.html));
+ // Hash comparison proves the native export changes only the specified source text,
+ // including preservation of favicon/social metadata, CSS, scripts and the remaining HTML.
+ expect(packet.editedDigest).toBe(hash(expected));
+ await page.getByRole('button',{name:'Undo',exact:true}).click();await expect(heading).toHaveText('Photo');
+ await page.getByRole('button',{name:'Redo',exact:true}).click();await expect(heading).toHaveText('Films');
+ console.log('STATIC_SOURCE_EXPORT_REPORT',JSON.stringify({url,sourceRevision,sourceUid,baseDigest:digest,editedDigest:packet.editedDigest,editedUid:hash(packet.html,'sha1'),bytes:Buffer.byteLength(packet.html),before,after,exactSingleDelta:true,undoRedo:true,transport:'mock API with SHA1-verified real static HTML',livePublish:false}));
+})
