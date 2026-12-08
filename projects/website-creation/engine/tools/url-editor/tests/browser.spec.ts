@@ -74,3 +74,35 @@ test('Showit placeholder correction stays in preview and does not change exporte
  expect(await canvas.locator('#hero').evaluate(el=>el.getBoundingClientRect().height)).toBe(418);
  console.log('STATIC_PREVIEW_REPORT',JSON.stringify({placeholderCorrected:true,visibleHeading:true,sourceByteIdentical:true,mobileGeometry:true,stableViewport:true,pairedFallbackHidden:true,standaloneFallbackPreserved:true,scriptsDisabled:true,fixture:true}))
 })
+
+
+test('real public page native typography, text and revision export',async({page,request})=>{
+ test.setTimeout(90000);
+ const url='https://olga-polo-fine-art-portrait.vercel.app/';
+ const response=await request.get(url,{timeout:40000});expect(response.ok()).toBeTruthy();
+ const html=await response.text();
+ const {createHash}=await import('node:crypto');
+ const digest=createHash('sha256').update(html).digest('hex');
+ expect(html).toContain('MEET OLGA');
+ await page.route('**/api/open?*',r=>r.fulfill({json:{url,html,mode:'live',sourceRevision:null,digest,availablePages:[]}}));
+ await page.setViewportSize({width:1440,height:900});
+ await page.goto('/');await page.getByLabel('Website URL').fill(url);await page.getByRole('button',{name:'Open',exact:true}).click();
+ const canvas=page.frameLocator('iframe[title="Website visual canvas"]');
+ const heading=canvas.locator('h2').filter({hasText:/^\s*MEET OLGA\s*$/});
+ await expect(heading).toHaveCount(1);
+ await heading.scrollIntoViewIfNeeded();
+ // Click the actual glyph range, not the empty portion of a wide headline.
+ const box=await heading.evaluate(el=>{const walker=el.ownerDocument.createTreeWalker(el,NodeFilter.SHOW_TEXT);let n;while(n=walker.nextNode()){const start=n.textContent!.search(/\S/);if(start<0)continue;const r=el.ownerDocument.createRange();r.setStart(n,start);r.setEnd(n,start+1);const b=r.getBoundingClientRect(),e=el.getBoundingClientRect();return {x:b.left-e.left+b.width/2,y:b.top-e.top+b.height/2};}throw Error('No visible glyph');});
+ await heading.click({position:box});await expect(heading).toHaveAttribute('contenteditable',/true|plaintext-only/);
+ await heading.fill('MEET OLGA — EDITOR QA');await heading.press('Tab');
+ await expect(heading).toHaveText('MEET OLGA — EDITOR QA');
+ const download=page.waitForEvent('download');await page.getByRole('button',{name:'Export changes',exact:true}).click();
+ const fs=await import('node:fs/promises');const packet=JSON.parse(await fs.readFile((await (await download).path())!,'utf8'));
+ expect(packet.baseDigest).toBe(digest);expect(packet.editedDigest).toBe(createHash('sha256').update(packet.html).digest('hex'));
+ expect(packet.html).toContain('MEET OLGA — EDITOR QA');expect(packet.sourceRevision).toBeNull();
+ expect(packet.html.match(/<script\b[^>]*>[\s\S]*?<\/script>/gi)).toEqual(html.match(/<script\b[^>]*>[\s\S]*?<\/script>/gi));
+ expect(packet.html.match(/<style\b[^>]*>[\s\S]*?<\/style>/gi)).toEqual(html.match(/<style\b[^>]*>[\s\S]*?<\/style>/gi));
+ await page.getByRole('button',{name:'Undo',exact:true}).click();await expect(heading).toHaveText('MEET OLGA');
+ await page.getByRole('button',{name:'Redo',exact:true}).click();await expect(heading).toHaveText('MEET OLGA — EDITOR QA');
+ console.log('REAL_URL_EDITOR_REPORT',JSON.stringify({url,sourceDigest:digest,actualPage:true,inlineText:true,exportHashes:true,scriptsAndStylesPreserved:true,undoRedo:true,livePublish:false}));
+})
