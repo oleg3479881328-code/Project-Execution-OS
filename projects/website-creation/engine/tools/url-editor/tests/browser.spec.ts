@@ -91,7 +91,7 @@ test('real public page native text, history and revision export',async({page,req
  const originalHeading=canvas.locator('h2').filter({hasText:/^\s*MEET OLGA\s*$/});
  await expect(originalHeading).toHaveCount(1);
  // Locate by document structure so the locator survives edits and history replay.
- const headingIndex=await originalHeading.evaluate(el=>Array.from(el.ownerDocument.querySelectorAll('h2')).indexOf(el));
+ const headingIndex=await originalHeading.evaluate(el=>Array.from(el.ownerDocument.querySelectorAll('h2')).findIndex(candidate=>candidate===el));
  expect(headingIndex).toBeGreaterThanOrEqual(0);
  const heading=canvas.locator('h2').nth(headingIndex);
  await expect(heading).toHaveText(/^\s*MEET OLGA\s*$/);
