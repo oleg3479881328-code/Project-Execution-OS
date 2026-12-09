@@ -180,3 +180,27 @@ test('second static site: same editor native edit and revision-bound export',asy
  await page.getByRole('button',{name:'Redo',exact:true}).click();await expect(heading).toHaveText('Fine Art Study');
  console.log('SECOND_STATIC_SITE_REPORT',JSON.stringify({url,sourceRevision,baseDigest:digest,editedDigest:packet.editedDigest,editedUid:hash(packet.html,'sha1'),bytes:Buffer.byteLength(packet.html),before,after,exactSingleDelta:true,undoRedo:true,transport:'mock API with SHA1-verified actual source',livePublish:false}));
 })
+
+
+test('source verification reports stale snapshots without changing drafts or permitting publish',async({page})=>{
+ const bound='https://vesper-donor-preview-261207.vercel.app/',unbound='https://olga-polo.vercel.app/',html='<!doctype html><html><head></head><body><h1>Original</h1></body></html>';
+ let checked=false;
+ await page.route('**/api/open?*',async route=>{
+  const params=new URL(route.request().url()).searchParams,url=params.get('url');
+  if(params.get('check')==='source'){
+   expect(url).toBe(bound);expect(params.get('revision')).toBe('dpl_bound');expect(params.get('digest')).toBe('a'.repeat(64));checked=true;
+   return route.fulfill({json:{status:'stale',eligible:false,message:'Live page differs from the editing baseline.'}});
+  }
+  return route.fulfill({json:{url,html,mode:url===bound?'snapshot':'live',sourceRevision:url===bound?'dpl_bound':null,digest:'a'.repeat(64),availablePages:[]}});
+ });
+ await page.goto('/');
+ const open=async(url:string)=>{await page.getByLabel('Website URL').fill(url);await page.getByRole('button',{name:'Open',exact:true}).click();};
+ const verify=page.getByRole('button',{name:'Verify source',exact:true});
+ await open(bound);await expect(verify).toBeEnabled();
+ await verify.click();await expect(page.getByRole('status')).toContainText('Live page differs');expect(checked).toBe(true);
+ await expect(page.frameLocator('iframe[title="Website visual canvas"]').locator('h1')).toHaveText('Original');
+ await expect(page.getByRole('button',{name:'Export changes',exact:true})).toBeEnabled();
+ await open(unbound);await expect(page.getByRole('status')).toContainText('Fetched live HTML');
+ await expect(verify).toBeDisabled();
+ console.log('SOURCE_GUARD_UI_REPORT',JSON.stringify({revisionBound:true,staleVisible:true,canvasPreserved:true,unboundDisabled:true,livePublish:false}));
+})
