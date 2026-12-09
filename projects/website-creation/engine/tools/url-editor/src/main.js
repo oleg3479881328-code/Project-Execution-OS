@@ -7,6 +7,7 @@ let preview = null;
 let editor = null, current = null, dirty = false, loading = false;
 function controls() {
   for (const id of ['save','restore','download','changes']) $(id).disabled = !editor;
+  $('verify-source').disabled = !editor || loading || !current?.sourceRevision;
   $('undo').disabled = !editor?.canUndo; $('redo').disabled = !editor?.canRedo;
 }
 function storageKey(){return 'wc-url-draft-v1:'+current.url+':'+current.digest;}
@@ -44,7 +45,7 @@ async function openPage() {
     await editor.ready;
     preview=installStaticPreview(editor);
     $('original').href=payload.url; $('original').hidden=false; controls(); status(describe());
-  } catch(e){status(e.message||String(e));} finally {loading=false;$('open').disabled=false;}
+  } catch(e){status(e.message||String(e));} finally {loading=false;$('open').disabled=false;controls();}
 }
 $('open-form').addEventListener('submit',e=>{e.preventDefault();void openPage();});
 $('sample').onclick=()=>{$('url').value='https://vesper-donor-preview-261207.vercel.app/';void openPage();};
@@ -57,6 +58,13 @@ $('changes').onclick=async()=>{try{
  downloadFile(new URL(current.url).hostname+'-changes.json',JSON.stringify(packet,null,2),'application/json');
  status('Exported revision-bound change package · not published');
  }catch(e){status(e.message);}};
+$('verify-source').onclick=async()=>{const bound=current; if(!bound?.sourceRevision)return; $('verify-source').disabled=true;status('Checking current source…');try{
+ const params=new URLSearchParams({url:bound.url,check:'source',revision:bound.sourceRevision,digest:bound.digest});
+ const response=await fetch('/api/open?'+params,{cache:'no-store'});const result=await response.json();
+ if(current!==bound)return;
+ if(!response.ok)throw Error(result.error||'Source check failed');
+ status(result.message);
+ }catch(e){if(current===bound)status(e.message||String(e));}finally{controls();}};
 $('undo').onclick=async()=>{await editor?.undo();controls();};
 $('redo').onclick=async()=>{await editor?.redo();controls();};
 $('save').onclick=async()=>{try{const html=await editor.flush();localStorage.setItem(storageKey(),JSON.stringify({html,url:current.url,digest:current.digest}));dirty=false;status('Saved in this browser only · '+describe());}catch(e){status('Local save failed: '+e.message);}};
