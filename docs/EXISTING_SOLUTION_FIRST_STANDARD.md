@@ -66,6 +66,27 @@ Acceptance: a returning or new executor can locate applicable prior evidence and
 
 Regression example: F12 native font-manager discovery and a list of 33 uploaded font records were already archived, but an agent asked the owner to reopen the manager again instead of continuing native font binding verification. The archived inventory establishes discovery, not successful binding on a different site. Only the genuinely necessary site-specific check and unfinished binding/QA remain.
 
+### Mandatory evidence-before-question gate — owner decision 2026-12-10
+
+**No new chat is a new investigation.** This gate applies before any new or resumed project investigation, technical consultation, external research, experiment, implementation, delegation, or request to the owner or another expert/AI (including a proposed prompt that the owner would forward). It applies even when the project is new if the operation or question may already be covered by reusable system knowledge. A change of chat, executor, model, tool, donor or project name alone does not justify broad rediscovery.
+
+Before taking that action, resolve the specific question or operation and establish a compact, source-linked reuse decision in the existing execution context (use the existing issue/state/log for meaningful work; no separate form, new file, or owner-facing ritual for a trivial task):
+
+1. **Evidence:** actually open the applicable current project entrypoint/textbook or equivalent registry, relevant state/checkpoint, prior research/consultation, and relevant central capability/F35 entries when applicable. Use exact source pointers and inspect their contents; listing files, relying on chat memory, or merely saying “checked” does not pass.
+2. **Classify each material question/operation:** answered / proven executable within scope / researched but not accepted / partially answered / genuinely missing / stale or changed / inaccessible. An answered technical question is not necessarily an accepted implementation. An accessible recorded answer must be reused even when its execution still needs targeted verification.
+3. **Decision:** reuse the answer or operation as-is when applicable; resume unfinished execution at its documented checkpoint; verify only the specific changed or unproven part. If a necessary source is inaccessible, use the existing access-verification gate before escalation; absence of retrieval is not proof of absence of knowledge.
+4. **Question authorization:** a proposed question to the owner, external expert, vendor assistant, or delegated agent must address an explicitly identified unresolved item, with the checked source pointers, why those records do not answer it, and the exact missing fact/schema/verification that would unblock the next step. Remove already answered items from a mixed question. If all items are answered, do not send or propose the question. Ask the owner only when the needed input/action cannot be recovered or executed through an authorized supported route. Do not disclose project context to an external consultant when a standalone technical question suffices; do not transmit restricted or unauthorized data.
+5. **Resume:** the next action is the first unfinished applicable step, not a broad inventory, general research prompt, or repeat experiment. Preserve new evidence and update existing records so the next executor has the same answer and next step.
+
+**Fail closed at the redundant action, not the whole task:** without the source-linked reuse decision, do not launch repeated discovery or propose an avoidable owner action. Retrieve the missing canonical evidence first, or proceed with independent verified work. Keep mandatory live authorization, current-resource checks, and acceptance/regression QA; record the concrete reason for any necessary repeat. Do not invent a capability or suppress fresh verification to satisfy this gate.
+
+Regression cases for review:
+- A prior technical consultation has recorded component-tree, layout, style, breakpoint and animation methods. A new chat proposes a broad prompt asking those same questions: **FAIL**. Reopen the records, reuse answers, separate known methods from actual write acceptance, and ask only a specific missing schema or behavior if the current task requires it.
+- A new resource has a different measured structure, while the authoring operations are already known: reuse those operations, obtain fresh resource-specific evidence and diagnose the actual mapping gap. Repeating a general tool inventory is **FAIL**; required new-target measurement and scoped QA are **PASS**.
+- Prior evidence is incomplete, inaccessible, or contradicted by a changed version: document the exact missing/changed item and retrieve or verify only that item. Claiming a fully proven solution from a consultation alone is **FAIL**.
+
+This is a behavioral acceptance condition, not a claim that ordinary chat runtimes mechanically enforce repository instructions. A repeated violation must be treated as a system regression and corrected at the governing layer; test a fresh independent executor when available instead of treating a commit as behavioral proof.
+
 ## Mandatory discoverability and supersession gate — owner decision 2026-12-02
 
 Applies to all projects, agents, chats and interfaces, as an extension of the DO NOT REPEAT DISCOVERY gate above.
