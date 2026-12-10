@@ -84,8 +84,8 @@ async function getRef(branch: string) {
   return githubRequest<GitRef>(`/repos/${repo}/git/ref/heads/${encodeURIComponent(branch)}`)
 }
 
-async function ensureStagingBranch() {
-  const { repo, productionBranch, stagingBranch } = config()
+async function ensureStagingBranch(stagingBranch = config().stagingBranch) {
+  const { repo, productionBranch } = config()
   try {
     const ref = await getRef(stagingBranch)
     if (!ref.object?.sha) throw new CsgGitError('Staging branch has no head commit.', 502)
@@ -268,4 +268,31 @@ export async function publishCsgDraft() {
 export function csgGitConfigSummary() {
   const { repo, stagingBranch, productionBranch, statePath } = config()
   return { repo, stagingBranch, productionBranch, statePath, configured: isCsgGitConfigured() }
+}
+
+// CI-only reuse of the existing Git Data API path. Never targets a live GitHub repo.
+const IMPORT_PILOT_BRANCH = 'editor-import-pilot-staging'
+export function assertImportPilotMock() {
+  if (process.env.CI !== 'true' || config().apiBase !== 'http://127.0.0.1:4010' || token() !== 'ci-mock-github-token') {
+    throw new CsgGitError('Import pilot is restricted to the existing CI mock GitHub server.', 404)
+  }
+}
+function importPilotPath(site: string, digest: string) {
+  assertImportPilotMock()
+  if (!['vesper-home', 'olga-about'].includes(site) || !/^[a-f0-9]{64}$/.test(digest)) throw new CsgGitError('Invalid site or source revision.', 422)
+  return `projects/website-creation/engine/test-drafts/${site}/${digest}.json`
+}
+export async function readImportPilotDraft(site: string, digest: string) {
+  const path = importPilotPath(site, digest)
+  const file = await readFile(path, IMPORT_PILOT_BRANCH)
+  return file ? JSON.parse(decodeFile(file) || 'null') : null
+}
+export async function saveImportPilotDraft(site: string, digest: string, data: unknown) {
+  const path = importPilotPath(site, digest)
+  const value = data as {content?: Array<{type?: string; props?: {id?: string; headline?: unknown}}> } | null
+  const block = value?.content?.[0]
+  if (!Array.isArray(value?.content) || value.content.length !== 1 || block?.type !== 'ImportedRegion' || block.props?.id !== 'imported-region-1' || typeof block.props?.headline !== 'string' || block.props.headline.length > 2000) throw new CsgGitError('Invalid Puck draft.', 422)
+  const safeData = {root: {props: {}}, content: [{type: 'ImportedRegion', props: {id: 'imported-region-1', headline: block.props.headline}}]}
+  await ensureStagingBranch(IMPORT_PILOT_BRANCH)
+  return commitFiles(IMPORT_PILOT_BRANCH, [{path, content: JSON.stringify(safeData), encoding: 'utf-8'}], 'Editor import pilot: save isolated draft')
 }
