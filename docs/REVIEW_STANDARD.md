@@ -14,6 +14,7 @@ Review should check:
 - acceptance-criteria gaps;
 - unvalidated claims;
 - whether an existing solution was checked before custom work;
+- whether repeated discovery, technical consultation, delegation or an owner question was preceded by a source-linked reuse decision under the [mandatory evidence-before-question gate](EXISTING_SOLUTION_FIRST_STANDARD.md#mandatory-evidence-before-question-gate--owner-decision-2026-12-10); reject redundant questions or broad rediscovery, even if the implementation is still unfinished;
 - whether reuse was rejected with a real reason;
 - whether changed reusable methods remain discoverable from normal task-based routes and superseded instructions are explicitly scoped, following the discoverability and supersession gate in `docs/EXISTING_SOLUTION_FIRST_STANDARD.md`;
 - whether custom architecture was created unnecessarily;
