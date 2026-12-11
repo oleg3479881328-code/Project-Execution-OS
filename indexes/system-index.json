@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "916701d1d505ebb60eb294d98dbf1a8a6b11f6a6",
-  "generated_at": "2026-12-07T18:26:23-05:00",
-  "artifact_count": 639,
+  "repository_commit": "ca079f9690993aa1d4ae45b8afa2f273364cc950",
+  "generated_at": "2026-12-11T17:19:21-05:00",
+  "artifact_count": 640,
   "artifacts": [
     {
       "path": "AGENTS.md",
@@ -132,9 +132,10 @@
       "domain": "system",
       "status": "transfer_ready",
       "date": "- `docs/KNOWLEDGE_SYSTEM.md` -> v3;",
-      "sha256": "eb398471dab484c8e7e7bf34b40e61a46756cd06f61a6d089e3bf7f865f20617",
+      "sha256": "e8bdca1b4e2ed16a928217445ec1347a4321433cbfe8518a898b83b6a0d9c30a",
       "headings": [
         "PROJECT_STATE.md",
+        "Universal evidence-before-question gate — 2026-12-10",
         "Cross-cutting integrator-first reaffirmation — 2026-12-07",
         "Cross-cutting reliability update — 2026-11-30",
         "Current State",
@@ -5396,7 +5397,7 @@
       "domain": "system",
       "status": null,
       "date": null,
-      "sha256": "5c0057effa2e08be263e67214738a45378ad2f831adfdf30775e26cd10bb6219",
+      "sha256": "8982815bd413da5f35d81cc948b3f136d4967882da404427e1fa9d934d1afec2",
       "headings": [
         "Capability Block Registry",
         "Purpose",
@@ -6565,13 +6566,14 @@
       "domain": "system",
       "status": null,
       "date": null,
-      "sha256": "0f8424791f3dce090d26377710228bff74e884b5d298a316882998f9b18d0920",
+      "sha256": "e4f732021e0747a8d91ad1b84503101d4eb5987e0cb938892178b795c7b56e1e",
       "headings": [
         "Existing Solution First Standard",
         "Purpose",
         "Core Invariant",
         "Integrators, not builders — owner reaffirmation 2026-12-07",
         "Mandatory DO NOT REPEAT DISCOVERY Gate — owner decision 2026-11-30",
+        "Mandatory evidence-before-question gate — owner decision 2026-12-10",
         "Mandatory discoverability and supersession gate — owner decision 2026-12-02",
         "Scope",
         "Search Order",
@@ -7492,7 +7494,7 @@
       "domain": "system",
       "status": null,
       "date": null,
-      "sha256": "d00d3bcd9a2cdac0a066a7290cb60815f1741492b24b3773b945a8d9556e8e57",
+      "sha256": "24b99cc68872a58b1f88d75ae685b15fce4d99b456f84d17ac9c9b96d6658a5d",
       "headings": [
         "Review Standard v4",
         "Purpose",
@@ -7514,7 +7516,7 @@
       "domain": "system",
       "status": null,
       "date": null,
-      "sha256": "69c8136f9d79c649dd65b3870760946931a0585d22a957c6381cb30e70a7cab6",
+      "sha256": "b72de31b28607ac1b3c991a8b5f6656c70633d7ae817fc53f4bad776a061822f",
       "headings": [
         "Project Execution OS Router",
         "Purpose",
@@ -9187,6 +9189,23 @@
       ]
     },
     {
+      "path": "knowledge-library/verified-technical-solutions/wix-studio-two-origami-guarded-save.md",
+      "title": "Wix Studio Two — guarded cloud Origami save and stale workspace recovery",
+      "type": "knowledge-entry",
+      "domain": "knowledge:verified-technical-solutions",
+      "status": null,
+      "date": "2026-12-11",
+      "sha256": "0f21bb3c3f97748d81fcc7ee870bace88df53ac5cf187f2f00f0b3846ca14c90",
+      "headings": [
+        "Wix Studio Two — guarded cloud Origami save and stale workspace recovery",
+        "Problem and diagnosis",
+        "Proven solution",
+        "Verification",
+        "Boundaries / do not repeat",
+        "Applies to / triggers"
+      ]
+    },
+    {
       "path": "knowledge-library/verified-technical-solutions/youtube-transcript-ms-vs-seconds-scene-playback-stop.md",
       "title": "YouTube transcript timing normalization prevents immediate scene playback stop",
       "type": "knowledge-entry",
@@ -9941,9 +9960,10 @@
       "domain": "system",
       "status": "Completed the top-down architecture review of Project Execution OS and integrated the accepted clarification into the canonical project entrypoint without creating a competing startup workflow, fixed hierarchy, or parallel architecture standard.",
       "date": "2026-09-09",
-      "sha256": "7ad446c454c147c8a41507be65ddd81fce85f4c38d3b397804b7c8d98b0e0e92",
+      "sha256": "000a5fd839fee688692489e7289d12cb02a66482c7a843f1169ac6e216ce96e6",
       "headings": [
         "Latest Executor Status",
+        "Universal evidence-before-question gate — 2026-12-10",
         "2026-11-30 — Tool access verification gate",
         "Verdict",
         "Canonical architecture now explicit",
