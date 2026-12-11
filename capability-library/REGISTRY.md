@@ -14,6 +14,8 @@ A row records architectural intent and implementation status. It must not imply 
 
 **Native navigation/gallery parameterization (2026-12-09):** [F35 v0.4.13-dev](https://github.com/oleg3479881328-code/F35/blob/2b22ed3e6b0310e25c1f6ef08ef1ad740bf7eab7/workflows/wix-native-transfer/manifest.json) extends existing workflow with explicit fresh bundle/ID/hash-bound native Header pin, stock Menu appearance/layout and existing FastGallery style candidates, plus parameterized saved Header and gallery QA. [Test evidence](https://github.com/oleg3479881328-code/F35/blob/9cbe72d905b8cc410ccbdb00ef403297f278f57d/workflows/wix-native-transfer/evidence/2026-12-09-parameterized-native-navigation-gallery-regression.json): 12/12 units, 29/29 actual export read-only candidate checks, 30/30 saved Vesper browser checks. Candidate only; no new site save, universal donor acceptance, transparent contrast or gallery behavior parity. Use existing operation before adapting. No production authority.
 
+**Cloud Wix save reuse (2026-12-11):** [WIX-ORIGAMI-CLOUD-SAVE-001](../knowledge-library/verified-technical-solutions/wix-studio-two-origami-guarded-save.md) is the reviewed bounded save/recovery method. Native text save rev60 passed actual guarded import and independent readback plus owner visual confirmation; fixture script pinned in F12. Do not create a parallel importer, replay fixture IDs or infer universal production readiness. Parameterized executable integration remains pending.
+
 ## Status Definitions
 
 - `idea` — need and contract direction recorded; implementation not yet created.
