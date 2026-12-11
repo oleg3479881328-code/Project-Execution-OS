@@ -22,6 +22,10 @@ New bounded real-donor results: 19 native pages, 5 FastGallery instances / 48 or
 
 Operational time savers: capture donor public transition configuration and observed frames together; distinguish initial CSS entrance from later WAAPI effects (start browser polling before hydration); deduplicate exact donor video/photograph identities, require READY media descriptors; use explicit native video playbackRate and documented Builder.Video SDK-derived URLs. Re-export saved model before every new pass to obtain current native IDs. Origami may omit native data discriminators and video type URI fields during export; distinguish preexisting export artifacts from actual new errors, use documented narrow compatibility recovery only after substantive scoped lint/type/runtime checks and log the reason. Do not treat `--ignore-validation` as a default or bypass real validation. No new scanner or per-donor reconstruction; use the existing parameterized F35 workflow, map fresh measured inputs to provider contracts, and report unsupported gates. Historical archived adapters are evidence, not authorized writers for future sites.
 
+## Mandatory save-state reuse (2026-12-11)
+
+Before new cloud Origami saves or troubleshooting, read [WIX-ORIGAMI-CLOUD-SAVE-001](../../../../knowledge-library/verified-technical-solutions/wix-studio-two-origami-guarded-save.md). Use a complete current export, not a stale persistent root; cloud source autosave is not editor save. Bounded independent native text save rev60 passed guarded import, 106/106 protected readback, owner visual confirmation. Do not repeat this calibration or reinstall working tools without new evidence. Preserve current authorization, backup, independent saved-model and render QA; the unrelated main-site refusal remains unresolved. Reuse the pinned fixture as evidence, not as a generic writer.
+
 ## Current entry rule — URL to Wix Studio Two (2026-12-02)
 
 This entry rule takes precedence over the older ZIP-first intake and geometry-only pilot descriptions below. Preserve the proven geometry formulas and original evidence; do not reset their acceptance.
