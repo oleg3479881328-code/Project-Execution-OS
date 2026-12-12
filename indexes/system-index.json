@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "ca079f9690993aa1d4ae45b8afa2f273364cc950",
-  "generated_at": "2026-12-11T17:19:21-05:00",
+  "repository_commit": "1fa585dc970cf34a9fbc33d8751800deb15ca842",
+  "generated_at": "2026-12-11T19:31:23-05:00",
   "artifact_count": 640,
   "artifacts": [
     {
@@ -5397,7 +5397,7 @@
       "domain": "system",
       "status": null,
       "date": null,
-      "sha256": "8982815bd413da5f35d81cc948b3f136d4967882da404427e1fa9d934d1afec2",
+      "sha256": "51f93e32bb6598e9b4fed2d33183f2a61034180637f7f04baa0396f5ffbd77c8",
       "headings": [
         "Capability Block Registry",
         "Purpose",
@@ -8434,7 +8434,7 @@
       "domain": "knowledge:README.md",
       "status": null,
       "date": null,
-      "sha256": "7c2dfc301c5a789a8b443dd5520a87b9c386578b2eca608c12b2ccf3158c630e",
+      "sha256": "5bb537061d9f455a787fc1347b3ea21ebea1d4e4d6adc076aa0f020f0cfb3d2b",
       "headings": [
         "Central Knowledge Library",
         "Purpose",
@@ -9195,12 +9195,13 @@
       "domain": "knowledge:verified-technical-solutions",
       "status": null,
       "date": "2026-12-11",
-      "sha256": "0f21bb3c3f97748d81fcc7ee870bace88df53ac5cf187f2f00f0b3846ca14c90",
+      "sha256": "ca3154e5e537467d01c08a595f24d8cd404ebb7a48131d869f6d6ed206871b3d",
       "headings": [
         "Wix Studio Two — guarded cloud Origami save and stale workspace recovery",
         "Problem and diagnosis",
         "Proven solution",
         "Verification",
+        "Bounded extension — 2026-12-11: separate renderer and editor import gates",
         "Boundaries / do not repeat",
         "Applies to / triggers"
       ]
@@ -13195,11 +13196,12 @@
       "domain": "website-creation",
       "status": null,
       "date": null,
-      "sha256": "1e08b531c1b9ebcfa4f3eafefdec182ed6d5691711500af0724e4ed54cff7f38",
+      "sha256": "377a6186a9c7cd2e82f1cbf3dbdce27a9f75298a6c6ec7705d3f2ae710f55134",
       "headings": [
         "LOCALDESIGN → WIX STUDIO TWO — NATIVE GEOMETRY TRANSFER",
         "HARD TECHNICAL STANDARD — NEW CHAT KNOWLEDGE START HERE",
         "Real-donor reuse checkpoint — Vesper / My Site 23 (2026-12-03)",
+        "Mandatory save-state reuse (2026-12-11)",
         "Current entry rule — URL to Wix Studio Two (2026-12-02)",
         "Reuse gate — full-width layout and native motion (2026-12-02)",
         "1. Canonical startup",
