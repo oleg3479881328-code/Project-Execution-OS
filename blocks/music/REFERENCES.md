@@ -24,6 +24,10 @@ Why it matters:
 - relevant to creator tools, games, applications, and interactive systems;
 - requires separate validation for hardware support, production maturity, licensing, and commercial-use claims.
 
+## ACE Music v1 Flash (2026-12-12)
+
+[Research candidate and source trail](https://github.com/oleg3479881328-code/Reference-Idea-Library/blob/main/references/ai-music/ace-music-v1-flash.md). Official local full-song generation, native CLI/service/agent skill and ComfyUI workflow; vendor RTX 5060 Laptop 8 GB benchmark suggests feasibility. Compare with existing ACE-Step 1.5 baseline. No local generation or production acceptance yet; model license and hosted-service limits require review. Existing F35 integrated video pilot is the target for the first bounded test, not a new project.
+
 ## Research Directions
 
 Potential future comparison areas:
