@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "103d804fdc07aed537505cc87ff3f6a068675fbc",
-  "generated_at": "2026-12-13T18:16:04-05:00",
+  "repository_commit": "7302274997347c5ece4fca553801dcb66457caa1",
+  "generated_at": "2026-12-13T18:22:23-05:00",
   "artifact_count": 640,
   "artifacts": [
     {
@@ -5399,7 +5399,7 @@
       "domain": "system",
       "status": null,
       "date": null,
-      "sha256": "dd3483f475203e9af35026f958abbc958a56780a7286c097b7c96f231cc59eed",
+      "sha256": "eb48fba9ed52c3164e227643c723545682d18fee98cd69178f0bba51e21dab95",
       "headings": [
         "Capability Block Registry",
         "Purpose",
@@ -5409,7 +5409,8 @@
         "Candidate Evidence — media.probe 0.1.0",
         "Candidate Evidence — web.capture_structure 0.1.0",
         "Promotion Evidence",
-        "Final Rule"
+        "Final Rule",
+        "Visual feedback — research candidate (2026-12-13)"
       ]
     },
     {
@@ -12143,7 +12144,7 @@
       "domain": "soft",
       "status": null,
       "date": null,
-      "sha256": "9faeee5f484c5e955909c32098a3bbb1be0969b86a8f5e54efcf0fb7ff6e556b",
+      "sha256": "648f95f46d9f6d7a98bb58876ef447805843ad9edd2c54458bfc1f8ac57a7165",
       "headings": [
         "SOFT — PROJECT.md",
         "Project",
@@ -12161,7 +12162,8 @@
         "OpenGame reference — research only",
         "Craft Anything — candidate local integration (2026-11-30)",
         "Ghidra / GhidraMCP — reverse engineering candidate (2026-11-30)",
-        "Read Next"
+        "Read Next",
+        "Small Business AI Platform — research candidate (2026-12-13)"
       ]
     },
     {
