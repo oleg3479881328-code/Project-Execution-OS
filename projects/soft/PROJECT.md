@@ -125,3 +125,7 @@ Before proposing Codex, Work, paid API or a new local agent for authorized Windo
 7. `logs/latest.md`
 8. `../../docs/EXISTING_SOLUTION_FIRST_STANDARD.md`
 9. Google Drive SOFT root: https://drive.google.com/drive/folders/1wlTvVm6UN0yYEzz_hDRCtNfu3LpXl04M
+
+## Small Business AI Platform — research candidate (2026-12-13)
+
+[Canonical reviewed research and source trail](https://github.com/oleg3479881328-code/Reference-Idea-Library/blob/main/reviewed/2026-12-13-small-business-edge-ai-platform.md). One platform for small business websites, private portal, edge cameras, computer vision, thermal/IoT and business workflows. Candidate: reuse Website Creator and evaluate Frigate with built-in go2rtc plus MQTT; LiveKit interactive video and MediaMTX optional. No client deployment or installation, no accepted new F35 capability. Licensing/tenant isolation/privacy/real hardware gates retained. Do not restart general market survey; resume at isolated synthetic stream and event acceptance after scope approval.
