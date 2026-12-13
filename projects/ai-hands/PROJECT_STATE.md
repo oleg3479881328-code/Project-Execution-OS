@@ -1,5 +1,29 @@
 # AI Hands — Project State
 
+## 2026-12-13 — Visual feedback candidates and bounded CPU smoke
+
+Owner requested large review and durable capture after https://aiopenviewer.com/. Existing AI Hands fixed private GitHub Runner/native API and foreground-window evidence retained; no new remote access or unrestricted execution. Existing central registry and F35 state inspected; GitHub code search for OpenEye/OpenViewer/OmniParser returned no matching files (not proof of absence everywhere).
+
+**Research candidates, not accepted providers:** [OpenViewer](https://aiopenviewer.com/) / [release repo](https://github.com/sonnvntu/openviewer-releases): remote access plus AI camera/inference, free and paid packs; whole-product source/license and programmatic interface not established. Do not install a remote-access host merely to add vision. [OpenEye](https://github.com/aw3-technology/openeye.sh) / [installation](https://openeye.sh/docs/installation) / [quickstart](https://openeye.sh/docs/quickstart): MIT core, documented Python >=3.12, local CLI and stdio MCP, REST/WebSocket, models have separate licenses; hosted API paid credits and not selected. Site identifies v0.3.1, PyPI search surfaced 0.1.0 wheel, exact current installable version not established. [OmniParser](https://github.com/microsoft/OmniParser) / [model license](https://huggingface.co/microsoft/OmniParser-v2.0): screen-specific structured parsing, v3 detector + icon_caption MIT per upstream; old detectors AGPL. [Windows UI Automation / winapp CLI](https://learn.microsoft.com/en-us/windows/apps/dev-tools/winapp-cli/ui-automation): official semantic inspection candidate; native app API and DOM/CDP first, UIA for exposed desktop controls, screenshot vision only as supplemental visual evidence or fallback. No clicking requirement or desktop monitoring introduced.
+
+**Actual isolated ChatGPT Linux CPU probe:** Python 3.13.5, OpenCV 4.13.0, torch 2.10.0+cpu, CUDA False. PIL, FFmpeg present; openeye, mcp, ultralytics, transformers, onnxruntime, mss absent. `python -m pip index versions openeye-sh --timeout 3 --retries 0` -> No matching distribution found in current index; do not infer package nonexistent globally. No install, model download, Windows changes, desktop capture, or private screenshot transfer. Existing OpenCV native template matching synthetic fixture: exact positions at 640x360 (30,40), 1280x720 (900,500), 1920x1080 (1430,850); scores 1.000000, 1.000000, 0.999999; times 63.92, 249.68, 463.43 ms (single run, not throughput benchmark); negative uniform image score 0.0. 4/4 PASS, exact template only; no semantic or general GUI recognition accepted. Reproduction of actual probe:
+
+```python
+import cv2,numpy as np,torch,time
+print('opencv',cv2.__version__,'torch',torch.__version__,'cuda',torch.cuda.is_available())
+ref=np.full((48,120,3),230,np.uint8); cv2.rectangle(ref,(2,2),(117,45),(170,100,20),-1); cv2.putText(ref,'TEST',(20,32),cv2.FONT_HERSHEY_SIMPLEX,.85,(255,255,255),2)
+for w,h,x,y in [(640,360,30,40),(1280,720,900,500),(1920,1080,1430,850)]:
+    a=np.full((h,w,3),245,np.uint8); a[y:y+48,x:x+120]=ref
+    t=time.perf_counter(); _,score,_,pos=cv2.minMaxLoc(cv2.matchTemplate(a,ref,cv2.TM_CCOEFF_NORMED)); ms=(time.perf_counter()-t)*1000
+    print(f'{w}x{h}: expected={(x,y)} found={pos} score={score:.6f} elapsed_ms={ms:.2f} PASS={pos==(x,y) and score>.99}')
+neg=np.full((360,640,3),245,np.uint8); score=cv2.minMaxLoc(cv2.matchTemplate(neg,ref,cv2.TM_CCOEFF_NORMED))[1]; print('negative',score,'PASS',score<.9)
+```
+
+**Next unfinished gate:** resolve actual upstream package/version/weights and license; use isolated approved runtime with documented install; run native CLI inference on public/synthetic fixture, compare structured JSON across CLI/REST/MCP, measure CPU/GPU on actual host separately. For GUI QA first test official UIA on a disposable app window (read-only); compare OmniParser against known elements if needed. No capture of owner desktop or persistent remote access without specific scope/approval. No new custom engine, accepted F35 operation, or production promotion. This entry is exact test evidence and candidate research, not a standalone production provider.
+
+---
+
+
 ## 2026-11-28 — Foreground GUI visibility confirmed by owner screenshot
 
 Owner reported seeing Blender on the monitor during foreground-gated run 46208867930, then requested replay. [Replay run 46209139555](https://github.com/oleg3479881328-code/AI-Hands-Runner/actions/runs/46209139555), trigger 3796ab32ef5e8b44fd9082d6931216256f9275e9, job 141178644244. Owner supplied screenshot showing actual Blender 5.2.1 LTS GUI and completed Golden Gate native model with named collections and camera view. Actual log: FOREGROUND_CONFIRMED=True, GUI runtime PASS, 404 objects, 13 materials, 1500x1100 Eevee still, staged creation, 30s final hold, scene SHA256 7ddf61b02fdd6e8171420c09f20dc14a28c1ad78aef7c80ad8265feaf285c659. User-facing window visibility accepted; whether owner observed every intermediate construction stage remains unconfirmed. Final job upload was still in progress at check. Existing approved Golden Gate scene and render already archived on Drive, no need to duplicate replay output unless materially different. Reuse [foreground-gated workflow](https://github.com/oleg3479881328-code/AI-Hands-Runner/blob/golden-gate-live-v1/.github/workflows/golden-gate-foreground.yml), not the initial invisible GUI workflow. Normal Windows focus rules and runner cleanup remain; window can close after final hold. No general arbitrary live editing or persistent Blender control claimed.
