@@ -199,3 +199,5 @@ Before promoting from `candidate` to `validated`, record:
 The registry reports reality, not aspiration.
 
 Do not mark a block ready until executable code and verification evidence exist.
+
+**Native capped viewport/stretch reuse (2026-12-12):** [F35 v0.4.14-dev](https://github.com/oleg3479881328-code/F35/blob/d689be289ac687a80d7e33ed7390233a3b91a0ba/workflows/wix-native-transfer/manifest.json) extends the existing viewport-relative layout helper with parameterized measured stretch and bottom docking, preserves scaling cap and mobile override. 8/8 affected units, 1/1 actual F12 rev164→166 byte-exact read-only replay; saved 13/13 geometry and 4/4 motion. [Exact replay fixture and protected manifest](https://github.com/oleg3479881328-code/F12/blob/96422c0c7efe942289f2dcfb91d466c600a5f556/evidence/2026-12-12-vesper-rev166-sliding-replay-fixture.json). Use this candidate operation before writing a new layout adapter. Do not uncap the existing native scaling canvas or treat vertical acceptance as horizontal docking/gesture parity. Full regression, second donor and production promotion pending.
