@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "d27fcef357b1b0a9535b73b946000b756b33a1d8",
-  "generated_at": "2026-12-12T17:59:41-05:00",
+  "repository_commit": "103d804fdc07aed537505cc87ff3f6a068675fbc",
+  "generated_at": "2026-12-13T18:16:04-05:00",
   "artifact_count": 640,
   "artifacts": [
     {
@@ -5399,7 +5399,7 @@
       "domain": "system",
       "status": null,
       "date": null,
-      "sha256": "51f93e32bb6598e9b4fed2d33183f2a61034180637f7f04baa0396f5ffbd77c8",
+      "sha256": "dd3483f475203e9af35026f958abbc958a56780a7286c097b7c96f231cc59eed",
       "headings": [
         "Capability Block Registry",
         "Purpose",
@@ -10891,9 +10891,10 @@
       "domain": "ai-hands",
       "status": "two bounded native application smoke tests PASS (Blender and FFmpeg); ComfyUI health BLOCKED; no arbitrary project-file execution, production readiness, or unrestricted remote shell. Next safe action: confirm owner starts existing ComfyUI instance (not install a new one); verify its actual loopback endpoint; then separately run reviewed fixed native API health check and a known approved workflow before promoting ComfyUI. Do not repeat Blender/FFmpeg research. Temporary runner must be stopped with Ctrl+C after test review; stop not verified. For broader use, first establish independent workflow mutation/access controls and isolated execution account/VM; do not enable general-purpose remote execution, arbitrary code or unattended persistence. Preserve evidence in canonical storage and record every validation.",
       "date": null,
-      "sha256": "a05c0635fc054217580c4df4778c8448e8ec72bddcab0b4bab1bf8fc12567f2e",
+      "sha256": "ffcc80cf5012e83289deea4ef7c1df8e98a380dfc780cc0e8b13984b81b7e274",
       "headings": [
         "AI Hands — Project State",
+        "2026-12-13 — Visual feedback candidates and bounded CPU smoke",
         "2026-11-28 — Foreground GUI visibility confirmed by owner screenshot",
         "2026-11-28 — Desktop diagnosis PASS; foreground-gated retry in progress",
         "2026-11-28 — Live visibility acceptance FAILED (owner observation)",
