@@ -1,18 +1,18 @@
-name: Website Creator Engine
+name: Website Creator Engine — isolated Payload regression
 
 on:
   push:
-    paths:
-      - 'projects/website-creation/engine/**'
-      - '.github/workflows/website-creator-engine.yml'
-  pull_request:
+    branches: [development/smart-business-payload-regression]
     paths:
       - 'projects/website-creation/engine/**'
       - '.github/workflows/website-creator-engine.yml'
 
+permissions:
+  contents: read
 jobs:
   build-and-runtime-smoke:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
 
     defaults:
       run:
@@ -31,15 +31,35 @@ jobs:
 
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: pnpm/action-setup@v4
         with:
           version: 10.27.0
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: '22.23.5'
           cache: pnpm
           cache-dependency-path: projects/website-creation/engine/package.json
-      - run: pnpm install --no-frozen-lockfile
+      - name: Pin supported Payload family in disposable checkout
+        run: |
+          node --version
+          pnpm --version
+          node --input-type=module <<'JS'
+          import fs from 'node:fs'
+          const p=JSON.parse(fs.readFileSync('package.json','utf8'))
+          for (const k of Object.keys(p.dependencies)) if (k==='payload'||k.startsWith('@payloadcms/')) p.dependencies[k]='3.96.0'
+          p.engines.node='^22.23.5 || ^24.22.3 || >=26.13.1'
+          fs.writeFileSync('package.json',JSON.stringify(p,null,2)+'\n')
+          JS
+          pnpm install --no-frozen-lockfile
+          mkdir -p test-results
+          pnpm list --depth 0 --json > test-results/payload-candidate-dependencies.json
+          node -e "const p=require('./node_modules/payload/package.json');if(p.version!=='3.96.0')process.exit(1); console.log('PAYLOAD_VERSION_PASS',p.version)"
+          pnpm audit --json > test-results/dependency-audit.json || true
+          cp package.json test-results/candidate-package.json
+          cp pnpm-lock.yaml test-results/candidate-pnpm-lock.yaml
+
       - run: pnpm check
       - run: pnpm build
       - run: pnpm exec playwright install --with-deps chromium
@@ -50,7 +70,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: website-creator-car-garage-evidence
+          name: website-creator-payload-regression-evidence
           path: |
             projects/website-creation/engine/test-results/
             projects/website-creation/engine/src/migrations/
