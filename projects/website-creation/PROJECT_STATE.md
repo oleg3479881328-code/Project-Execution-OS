@@ -7,6 +7,11 @@
 - Phase: **first shared engine runtime verified; reusable component/editor workflow validation next**
 - Last updated: 2026-09-30
 
+
+## 2026-12-13 — Smart Business research: dependency and tenant-isolation gate
+
+[Third research review](https://github.com/oleg3479881328-code/Reference-Idea-Library/blob/6d04bdbf7902a1d4e36838d6a3388742bcf03382/reviewed/2026-12-13-small-business-edge-ai-platform.md). Current engine manifest blob 0f014791e41f4655c36881a6c10e1d22632e529b pins Payload 3.89.0; official multi-tenant plugin not declared. Upstream [September security update](https://github.com/payloadcms/payload/discussions/18210), [tenant advisories](https://github.com/payloadcms/payload/security/advisories/GHSA-p96c-xwx8-3cqj), [cross-tenant creation advisory](https://github.com/payloadcms/payload/security/advisories/GHSA-xhm9-gwgw-3q2q), and [newer advisories](https://github.com/payloadcms/payload/security/advisories) require dependency/deployment applicability review before any customer-data expansion. Existing live multi-site isolation remains unverified. Reuse [official multi-tenant example](https://github.com/payloadcms/payload/blob/main/examples/multi-tenant/README.md) only after approved patched-version migration and existing editor regressions in isolation; no separate auth engine by default. This is a research/security checkpoint, not evidence of a live exploit or installed plugin, no code or deployment changed. No production expansion or architecture approval.
+
 ## 2026-09-30 — Car Service Garage Git-backed production release evidence
 
 - Git-backed CSG implementation is on `main`.
