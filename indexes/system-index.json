@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "c300f9362ed7da6998b77e9eff701cfabae4e3a0",
-  "generated_at": "2026-12-14T10:51:56-05:00",
+  "repository_commit": "4943abb59a82fced18d8db3951cbca0a41640932",
+  "generated_at": "2026-12-14T17:16:13-05:00",
   "artifact_count": 640,
   "artifacts": [
     {
@@ -4684,7 +4684,7 @@
       "domain": "video-production",
       "status": "LOCAL-PROVEN for one owner-run authorized Shorts download on 2026-11-27. Colab executes yt-dlp/FFmpeg and uploads the verified MP4 directly to Drive using the authenticated Drive API; file size, checksum and destination parent are checked. No local bulk transfer or new server required. ChatGPT Drive metadata readback was successful. Automatic ChatGPT-to-Colab invocation, broader platform coverage and production reliability are not validated. Reuse the project textbook and frozen notebook; do not promote `media.download` to a packaged validated capability on this evidence alone.",
       "date": null,
-      "sha256": "f3615f54bbc4c89be1e8635c73f314b5bb36efbd2770cf960295156eabf1a099",
+      "sha256": "6d2f457af3e1d15ff0ace2b29f89161e52032ba7c3132d290a0733cecf3adf88",
       "headings": [
         "Video Production Ready Solutions",
         "Purpose",
@@ -4715,7 +4715,8 @@
         "Donor Evaluation Checklist",
         "Final Rule",
         "Prompt Motion — reference catalogue (2026-12-05)",
-        "C++ 3D Styles — native procedural animation (2026-12-12)"
+        "C++ 3D Styles — native procedural animation (2026-12-12)",
+        "Video style extraction and reconstruction — research candidates (2026-12-14)"
       ]
     },
     {
@@ -12931,7 +12932,7 @@
       "domain": "website-creation",
       "status": null,
       "date": null,
-      "sha256": "98d1823dcc29c508a0d453d43e494043de72315b3a5071cee91e27be2e8bfd18",
+      "sha256": "e09b8c1456b9afee2a0408c8774459bb31842322869e1e36a65c290f95aadffe",
       "headings": [
         "Website Creator — TOOL_DONOR_REGISTRY.md",
         "Purpose",
@@ -12989,7 +12990,8 @@
         "Factory Comparison Rule",
         "Selection Rule",
         "Final Rule",
-        "Dramaturg / playwright-repl + Stagecraft — STRONG DONOR / ACTIVE EVALUATION"
+        "Dramaturg / playwright-repl + Stagecraft — STRONG DONOR / ACTIVE EVALUATION",
+        "Style extraction interoperability — research candidates / pilot PARTIAL (2026-12-14)"
       ]
     },
     {
