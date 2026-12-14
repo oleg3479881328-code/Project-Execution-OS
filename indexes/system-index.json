@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "a4e7626bc9b0b222f49e8bd9f36b62eeb74e3981",
-  "generated_at": "2026-12-13T19:06:35-05:00",
+  "repository_commit": "3144975faf57f009471b90f49490f63405c9bfe1",
+  "generated_at": "2026-12-13T20:08:42-05:00",
   "artifact_count": 640,
   "artifacts": [
     {
@@ -12144,7 +12144,7 @@
       "domain": "soft",
       "status": null,
       "date": null,
-      "sha256": "46969cc4d9da6158a1e527ad1dd58ea9ed8d1b9af0202721ef64f70b94023470",
+      "sha256": "2f7bcbd163107e50b503d1484d7fd86912d9b0820e3e8297c5bf231d71dbe41d",
       "headings": [
         "SOFT — PROJECT.md",
         "Project",
@@ -12805,10 +12805,11 @@
       "domain": "website-creation",
       "status": "- direction accepted;",
       "date": null,
-      "sha256": "161e4b1dd128301a38b4db54cf952c843ce53192e091068655aa05004660c76d",
+      "sha256": "cd7c63d628fa2f6a0fae2fb470db16c0710a59ff99e7225e524025c0b40facc8",
       "headings": [
         "Website Creator — PROJECT_STATE.md",
         "Status",
+        "2026-12-13 — Smart Business research: dependency and tenant-isolation gate",
         "2026-09-30 — Car Service Garage Git-backed production release evidence",
         "Architecture Decision",
         "Canonical Core",
