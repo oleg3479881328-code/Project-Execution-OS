@@ -53,19 +53,19 @@ jobs:
           fs.writeFileSync('package.json',JSON.stringify(p,null,2)+'\n')
           JS
           pnpm install --no-frozen-lockfile
-          mkdir -p test-results
-          pnpm list --depth 0 --json > test-results/payload-candidate-dependencies.json
+          mkdir -p dependency-evidence
+          pnpm list --depth 0 --json > dependency-evidence/payload-candidate-dependencies.json
           node -e "const p=require('./node_modules/payload/package.json');if(p.version!=='3.96.0')process.exit(1); console.log('PAYLOAD_VERSION_PASS',p.version)"
-          pnpm audit --json > test-results/dependency-audit.json || true
-          cp package.json test-results/candidate-package.json
-          cp pnpm-lock.yaml test-results/candidate-pnpm-lock.yaml
+          pnpm audit --json > dependency-evidence/dependency-audit.json || true
+          cp package.json dependency-evidence/candidate-package.json
+          cp pnpm-lock.yaml dependency-evidence/candidate-pnpm-lock.yaml
 
       - run: pnpm check
       - run: pnpm build
       - run: pnpm exec playwright install --with-deps chromium
       - name: Start engine and run browser acceptance
         run: |
-          pnpm exec playwright test
+          pnpm exec playwright test tests/car-service-garage.spec.ts tests/editor-loop.spec.ts
       - name: Upload browser and migration evidence
         if: always()
         uses: actions/upload-artifact@v4
@@ -73,5 +73,61 @@ jobs:
           name: website-creator-payload-regression-evidence
           path: |
             projects/website-creation/engine/test-results/
+            projects/website-creation/engine/dependency-evidence/
             projects/website-creation/engine/src/migrations/
           if-no-files-found: ignore
+
+  private-events:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: pilot
+          POSTGRES_PASSWORD: disposable-pilot
+          POSTGRES_DB: pilot
+        ports:
+          - 127.0.0.1:5432:5432
+        options: --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    defaults:
+      run:
+        working-directory: projects/website-creation/engine
+    env:
+      SMART_BUSINESS_PILOT: '1'
+      CSG_GITHUB_MODE: '0'
+      DATABASE_URL: postgres://pilot:disposable-pilot@127.0.0.1:5432/pilot
+      PAYLOAD_SECRET: disposable-local-ci-only-not-production
+      PILOT_PASSWORD: disposable-fixture-password-2026
+      NEXT_PUBLIC_SERVER_URL: http://127.0.0.1:3000
+      PLAYWRIGHT_BASE_URL: http://127.0.0.1:3000
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10.27.0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22.23.5'
+      - run: pnpm install --no-frozen-lockfile
+      - name: Seed disposable PostgreSQL with accepted event replay
+        run: NODE_ENV=development pnpm exec tsx tests/smart-business-seed.ts
+      - run: pnpm check
+      - run: pnpm build
+      - run: pnpm exec playwright install --with-deps chromium
+      - run: pnpm exec playwright test tests/smart-business.spec.ts
+      - name: Preserve dependency and browser evidence
+        if: always()
+        run: |
+          mkdir -p pilot-evidence
+          cp package.json pnpm-lock.yaml pilot-evidence/ || true
+          pnpm audit --json > pilot-evidence/dependency-audit.json || true
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: smart-business-private-events-evidence
+          path: projects/website-creation/engine/pilot-evidence/
+          if-no-files-found: ignore
+          retention-days: 3
