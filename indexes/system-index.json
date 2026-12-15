@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "6ed2915b39feb5db3a03f7580316c742364f3da6",
-  "generated_at": "2026-12-14T18:10:04-05:00",
+  "repository_commit": "0827463dfc300c2019a908c1c55bf50296387377",
+  "generated_at": "2026-12-15T14:20:41-05:00",
   "artifact_count": 640,
   "artifacts": [
     {
@@ -4684,7 +4684,7 @@
       "domain": "video-production",
       "status": "LOCAL-PROVEN for one owner-run authorized Shorts download on 2026-11-27. Colab executes yt-dlp/FFmpeg and uploads the verified MP4 directly to Drive using the authenticated Drive API; file size, checksum and destination parent are checked. No local bulk transfer or new server required. ChatGPT Drive metadata readback was successful. Automatic ChatGPT-to-Colab invocation, broader platform coverage and production reliability are not validated. Reuse the project textbook and frozen notebook; do not promote `media.download` to a packaged validated capability on this evidence alone.",
       "date": null,
-      "sha256": "48300e3e1f3d93ff34f9afc3bbf801c8a1417e24cc85c7075612231df923431b",
+      "sha256": "1c04f399fd6258974acb8315dd474fca609d2196e6fdd9b6aa9a22f4037a4f1e",
       "headings": [
         "Video Production Ready Solutions",
         "Purpose",
@@ -4718,7 +4718,8 @@
         "C++ 3D Styles — native procedural animation (2026-12-12)",
         "Video style extraction and reconstruction — research candidates (2026-12-14)",
         "2026-12-14 — Copy Style native analysis: bounded technical PASS",
-        "2026-12-14 — Resumed: original style-inspired native render and single-text revision, bounded PASS"
+        "2026-12-14 — Resumed: original style-inspired native render and single-text revision, bounded PASS",
+        "Universal media technical runbook — F35 (2026-12-15)"
       ]
     },
     {
@@ -5402,7 +5403,7 @@
       "domain": "system",
       "status": null,
       "date": null,
-      "sha256": "ea7f902baf261b2742dc0b0e030d3fba4e0c866df17937fffbaa5040a47bbcde",
+      "sha256": "c2df55bef07423f60dd2ac949ace10b529ee94bc417eb681a878adae2c855090",
       "headings": [
         "Capability Block Registry",
         "Purpose",
