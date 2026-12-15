@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "90fb8a683bbc4d8ebacb73c9e421393d834af08b",
-  "generated_at": "2026-12-15T16:14:03-05:00",
+  "repository_commit": "2ddf973e0ca74e27676f3b189a2cd433a7765e07",
+  "generated_at": "2026-12-15T16:17:02-05:00",
   "artifact_count": 642,
   "artifacts": [
     {
@@ -9323,7 +9323,7 @@
       "domain": "knowledge:workflow-lessons",
       "status": null,
       "date": "2026-11-29",
-      "sha256": "7da20dc2afff638bb0b9003508c0cec1c5759cf790652472018d9e7fc0aecbeb",
+      "sha256": "2824a874a177cdb5b9f7da68f7fdcd11702d99b30913e3ada1ba463b9142bf42",
       "headings": [
         "ChatGPT Plus — December 2026 usage strategy",
         "Confirmed provider facts (checked 2026-11-29)",
@@ -9332,7 +9332,8 @@
         "Validation: first week of December 2026",
         "Scope and triggers",
         "2026-12-15 review — Instant-first execution with existing tools",
-        "2026-12-15 — ordinary Chat GPT-6.2 usage experiment (technical PASS, quota PARTIAL)"
+        "2026-12-15 — ordinary Chat GPT-6.2 usage experiment (technical PASS, quota PARTIAL)",
+        "2026-12-15 — final owner screenshot: display delta PASS"
       ]
     },
     {
