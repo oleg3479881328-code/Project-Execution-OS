@@ -72,3 +72,5 @@ Do not promote a historical claim as an active solution until current evidence s
 ## Candidate strategies pending validation
 
 - [ChatGPT Plus — December 2026 usage strategy](workflow-lessons/chatgpt-plus-december-2026-usage-strategy.md): Instant-first coordination, selective reasoning escalation, shared Codex/Work allowance, first-week validation; not an active mandatory rule.
+
+- [ChatGPT Wix — multiple selectable account connections](workflow-lessons/chatgpt-wix-multiple-account-connections.md): read-only dual-connection selection verified in F12; account isolation and Origami writes pending; candidate for broader reuse.
