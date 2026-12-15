@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "aaa0195a41b287416fcce69726c1886487ef1d5a",
-  "generated_at": "2026-12-15T15:48:53-05:00",
-  "artifact_count": 641,
+  "repository_commit": "f568f69f810f372ca89bf84eac7d84158d253823",
+  "generated_at": "2026-12-15T15:56:38-05:00",
+  "artifact_count": 642,
   "artifacts": [
     {
       "path": "AGENTS.md",
@@ -8441,7 +8441,7 @@
       "domain": "knowledge:README.md",
       "status": null,
       "date": null,
-      "sha256": "9a01869759a80e244abddf64f9cb4a6aa0ab58f3a9bfd8cd43f7cf66c77d6965",
+      "sha256": "236a66e425bb3ab97e73000db7d19902befc8dbcba3ed7b4a4332b18eca97595",
       "headings": [
         "Central Knowledge Library",
         "Purpose",
@@ -9402,6 +9402,24 @@
         "Evidence",
         "Related Central Artifacts",
         "Reuse Rule"
+      ]
+    },
+    {
+      "path": "knowledge-library/workflow-lessons/openai-official-agent-tooling-candidates.md",
+      "title": "OpenAI official agent tooling — integration candidates",
+      "type": "knowledge-entry",
+      "domain": "knowledge:workflow-lessons",
+      "status": null,
+      "date": "2026-12-15",
+      "sha256": "236296c606eed2a87fbad97b7f002a88ba795cbe8df1ad543b1f9dc4ebb94c1a",
+      "headings": [
+        "OpenAI official agent tooling — integration candidates",
+        "Sources",
+        "Reuse decision and architectural hypotheses",
+        "Costs and risks",
+        "First unfinished step (only on explicit continuation)",
+        "Related canonical nodes",
+        "Triggers / do not load"
       ]
     },
     {
