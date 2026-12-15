@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "3161815040677cc3dcdd69f738e45f0f5a87ea38",
-  "generated_at": "2026-12-15T15:59:13-05:00",
+  "repository_commit": "fe6be740c73c1943394b231706ec56943dcc143d",
+  "generated_at": "2026-12-15T16:05:50-05:00",
   "artifact_count": 642,
   "artifacts": [
     {
@@ -9411,7 +9411,7 @@
       "domain": "knowledge:workflow-lessons",
       "status": null,
       "date": "2026-12-15",
-      "sha256": "0ed11b0a9754af1ff7bc99f8ace5f9cdad392bdffda2915cbc5f35056f3b3ee8",
+      "sha256": "43d1e6267f87ebdc8fa4e0d44ccf13014d03f210edff0136f88f6608a8fb1486",
       "headings": [
         "OpenAI official agent tooling — integration candidates",
         "Sources",
@@ -9420,7 +9420,8 @@
         "First unfinished step (only on explicit continuation)",
         "Related canonical nodes",
         "Triggers / do not load",
-        "Symphony pilot — 2026-12-15"
+        "Symphony pilot — 2026-12-15",
+        "Owner constraint — subscription-first without Codex (2026-12-15)"
       ]
     },
     {
