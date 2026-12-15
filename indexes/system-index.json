@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "c7a516a4f40c941903486edbc9185789d43afcf0",
-  "generated_at": "2026-12-15T16:07:49-05:00",
+  "repository_commit": "eecc7755e25be3e535d90c07550b76d9c52fa502",
+  "generated_at": "2026-12-15T16:09:36-05:00",
   "artifact_count": 642,
   "artifacts": [
     {
@@ -9323,14 +9323,15 @@
       "domain": "knowledge:workflow-lessons",
       "status": null,
       "date": "2026-11-29",
-      "sha256": "f96a5c0a3d92b58ee2a1c947ee17e4269fce0aeca497e6469c27f0403f5f371d",
+      "sha256": "1a803215eff4c080d495909795ead672bcfedd74daddab45c1059ae732c6973d",
       "headings": [
         "ChatGPT Plus — December 2026 usage strategy",
         "Confirmed provider facts (checked 2026-11-29)",
         "Proposed operating strategy",
         "Existing Project Execution OS leverage",
         "Validation: first week of December 2026",
-        "Scope and triggers"
+        "Scope and triggers",
+        "2026-12-15 review — Instant-first execution with existing tools"
       ]
     },
     {
