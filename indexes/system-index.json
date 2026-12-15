@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "0827463dfc300c2019a908c1c55bf50296387377",
-  "generated_at": "2026-12-15T14:20:41-05:00",
-  "artifact_count": 640,
+  "repository_commit": "aaa0195a41b287416fcce69726c1886487ef1d5a",
+  "generated_at": "2026-12-15T15:48:53-05:00",
+  "artifact_count": 641,
   "artifacts": [
     {
       "path": "AGENTS.md",
@@ -5403,7 +5403,7 @@
       "domain": "system",
       "status": null,
       "date": null,
-      "sha256": "c2df55bef07423f60dd2ac949ace10b529ee94bc417eb681a878adae2c855090",
+      "sha256": "6fa02010a2b920d41fdeb4a6986c5a5083d5ccf3ddeaa12f8a6d1e410a9530e0",
       "headings": [
         "Capability Block Registry",
         "Purpose",
@@ -8441,7 +8441,7 @@
       "domain": "knowledge:README.md",
       "status": null,
       "date": null,
-      "sha256": "5bb537061d9f455a787fc1347b3ea21ebea1d4e4d6adc076aa0f020f0cfb3d2b",
+      "sha256": "9a01869759a80e244abddf64f9cb4a6aa0ab58f3a9bfd8cd43f7cf66c77d6965",
       "headings": [
         "Central Knowledge Library",
         "Purpose",
@@ -9331,6 +9331,21 @@
         "Existing Project Execution OS leverage",
         "Validation: first week of December 2026",
         "Scope and triggers"
+      ]
+    },
+    {
+      "path": "knowledge-library/workflow-lessons/chatgpt-wix-multiple-account-connections.md",
+      "title": "ChatGPT Wix — multiple selectable account connections",
+      "type": "knowledge-entry",
+      "domain": "knowledge:workflow-lessons",
+      "status": null,
+      "date": null,
+      "sha256": "60d2cf37bd8e930101bbc180e4ff3a82dd795c44f91f80008d1fb1b0e25bcce4",
+      "headings": [
+        "ChatGPT Wix — multiple selectable account connections",
+        "Problem",
+        "Verified pattern",
+        "Evidence and limits"
       ]
     },
     {
