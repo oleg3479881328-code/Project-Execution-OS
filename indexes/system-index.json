@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "7d7f7df1a004084d6766952c7577b4f1e5d16888",
-  "generated_at": "2026-12-16T20:08:55-05:00",
-  "artifact_count": 642,
+  "repository_commit": "3241590a05d105f644f55e27fd4f38f38ee6117f",
+  "generated_at": "2026-12-18T18:04:55-05:00",
+  "artifact_count": 643,
   "artifacts": [
     {
       "path": "AGENTS.md",
@@ -9409,6 +9409,21 @@
         "Evidence",
         "Related Central Artifacts",
         "Reuse Rule"
+      ]
+    },
+    {
+      "path": "knowledge-library/workflow-lessons/korea-ai-for-all-candidates.md",
+      "title": "South Korea AI for All — research candidates (2026-12-18)",
+      "type": "knowledge-entry",
+      "domain": "knowledge:workflow-lessons",
+      "status": "CANDIDATE / untested. Owner requested preservation, not execution.",
+      "date": null,
+      "sha256": "2b8a6e752b0f080a72b0dee58d8aa26a34c58f85114bd50e0ae6afafeb36dc9b",
+      "headings": [
+        "South Korea AI for All — research candidates (2026-12-18)",
+        "Source trail",
+        "Reported claims, not runtime acceptance",
+        "F35 relevance and next checkpoint"
       ]
     },
     {
