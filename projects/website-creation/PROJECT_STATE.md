@@ -9,6 +9,10 @@
 
 
 
+## 2026-12-18 — Korea AI for All isolated public landing acceptance
+
+[Public production](https://korea-ai-for-all.vercel.app/) — Vercel Hobby, new project prj_hd2PFJYg5eIkktsJiXiKkwlNIsRq, final deployment dpl_Hv1nzr8pQBH58qLVsxXiawnGbPfr READY. [Isolated Site Instance branch and build/QA record](https://github.com/oleg3479881328-code/Project-Execution-OS/tree/site/korea-ai-for-all/projects/website-creation/instances/korea-ai-for-all). Reused existing shared component configurations and Site Model 0.1-draft, React static export, site-specific data sections. Public Playwright QA PASS 6/6, including desktop, mobile and tablet, no horizontal overflow, 500ms card hover, scroll reveal, local navigation, source links and no JS errors. Static public files byte-matched. Initial tablet overflow fixed in the same new project. No paid resources, no other site changes, no changes to shared engine, no editor/CMS/full-runtime acceptance claim. Provider research remains CANDIDATE; see [knowledge record](https://github.com/oleg3479881328-code/Project-Execution-OS/blob/main/knowledge-library/workflow-lessons/korea-ai-for-all-candidates.md).
+
 ## 2026-12-14 — Smart Business terminal private-event acceptance
 
 [Terminal acceptance and security gate](https://github.com/oleg3479881328-code/F35/issues/23#issuecomment-7704906186). Existing engine isolated branch 452c455, run 49326406157 both jobs SUCCESS: 2/2 existing regression, private PostgreSQL seed/typecheck/build, 2/2 tenant lists/browser views and 15/15 negative access checks. [Browser evidence](https://drive.google.com/file/d/1vAsW1mIrjn51sgp6mMzPgCwabL3lh9ym/view), [audit evidence](https://drive.google.com/file/d/1qwWYOsg9LQb6Q51CJtN24lkd7EFYcaYR/view), independently verified. Production BLOCKED: 3 critical/6 high/14 moderate/1 low audit findings, Next >=16.4.1 and other fixes require targeted compatibility/advisory review. No live ingestion or complete portal/security/migration acceptance. Next remediate dependencies in isolated branch, rerun affected acceptance, then native MQTT event integration. Do not repeat earlier accepted media tests.
