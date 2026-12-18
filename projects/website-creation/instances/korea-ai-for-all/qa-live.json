@@ -1,0 +1,158 @@
+[
+  {
+    "viewport": [
+      1440,
+      900
+    ],
+    "http": 200,
+    "title": "Korea AI for All — три ИИ-помощника Южной Кореи",
+    "cards": 3,
+    "no_horizontal_overflow": true,
+    "hero": true,
+    "comparison": true,
+    "funding": true,
+    "developers": true,
+    "sources": 5,
+    "hover_duration": "0.5s, 0.5s, 0.5s",
+    "links": [
+      "https://all.adot.ai/",
+      "https://eeumcube.daum.net/",
+      "https://ai4all.kakao.com/"
+    ],
+    "broken_anchors": [],
+    "errors": [],
+    "scroll_animation": true,
+    "anchor_navigation": true,
+    "pass": true
+  },
+  {
+    "viewport": [
+      390,
+      844
+    ],
+    "http": 200,
+    "title": "Korea AI for All — три ИИ-помощника Южной Кореи",
+    "cards": 3,
+    "no_horizontal_overflow": true,
+    "hero": true,
+    "comparison": true,
+    "funding": true,
+    "developers": true,
+    "sources": 5,
+    "hover_duration": "0.5s, 0.5s, 0.5s",
+    "links": [
+      "https://all.adot.ai/",
+      "https://eeumcube.daum.net/",
+      "https://ai4all.kakao.com/"
+    ],
+    "broken_anchors": [],
+    "errors": [],
+    "scroll_animation": true,
+    "anchor_navigation": true,
+    "pass": true
+  },
+  {
+    "viewport": [
+      320,
+      740
+    ],
+    "http": 200,
+    "title": "Korea AI for All — три ИИ-помощника Южной Кореи",
+    "cards": 3,
+    "no_horizontal_overflow": true,
+    "hero": true,
+    "comparison": true,
+    "funding": true,
+    "developers": true,
+    "sources": 5,
+    "hover_duration": "0.5s, 0.5s, 0.5s",
+    "links": [
+      "https://all.adot.ai/",
+      "https://eeumcube.daum.net/",
+      "https://ai4all.kakao.com/"
+    ],
+    "broken_anchors": [],
+    "errors": [],
+    "scroll_animation": true,
+    "anchor_navigation": true,
+    "pass": true
+  },
+  {
+    "viewport": [
+      768,
+      1024
+    ],
+    "http": 200,
+    "title": "Korea AI for All — три ИИ-помощника Южной Кореи",
+    "cards": 3,
+    "no_horizontal_overflow": true,
+    "hero": true,
+    "comparison": true,
+    "funding": true,
+    "developers": true,
+    "sources": 5,
+    "hover_duration": "0.5s, 0.5s, 0.5s",
+    "links": [
+      "https://all.adot.ai/",
+      "https://eeumcube.daum.net/",
+      "https://ai4all.kakao.com/"
+    ],
+    "broken_anchors": [],
+    "errors": [],
+    "scroll_animation": true,
+    "anchor_navigation": true,
+    "pass": true
+  },
+  {
+    "viewport": [
+      900,
+      900
+    ],
+    "http": 200,
+    "title": "Korea AI for All — три ИИ-помощника Южной Кореи",
+    "cards": 3,
+    "no_horizontal_overflow": true,
+    "hero": true,
+    "comparison": true,
+    "funding": true,
+    "developers": true,
+    "sources": 5,
+    "hover_duration": "0.5s, 0.5s, 0.5s",
+    "links": [
+      "https://all.adot.ai/",
+      "https://eeumcube.daum.net/",
+      "https://ai4all.kakao.com/"
+    ],
+    "broken_anchors": [],
+    "errors": [],
+    "scroll_animation": true,
+    "anchor_navigation": true,
+    "pass": true
+  },
+  {
+    "viewport": [
+      1024,
+      900
+    ],
+    "http": 200,
+    "title": "Korea AI for All — три ИИ-помощника Южной Кореи",
+    "cards": 3,
+    "no_horizontal_overflow": true,
+    "hero": true,
+    "comparison": true,
+    "funding": true,
+    "developers": true,
+    "sources": 5,
+    "hover_duration": "0.5s, 0.5s, 0.5s",
+    "links": [
+      "https://all.adot.ai/",
+      "https://eeumcube.daum.net/",
+      "https://ai4all.kakao.com/"
+    ],
+    "broken_anchors": [],
+    "errors": [],
+    "scroll_animation": true,
+    "anchor_navigation": true,
+    "pass": true
+  }
+]
