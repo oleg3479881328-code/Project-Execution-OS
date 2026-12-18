@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "repository": "oleg3479881328-code/Project-Execution-OS",
-  "repository_commit": "3241590a05d105f644f55e27fd4f38f38ee6117f",
-  "generated_at": "2026-12-18T18:04:55-05:00",
+  "repository_commit": "f4c9fbfcc83a9ae48d21c27fa908c7d0d0cc1381",
+  "generated_at": "2026-12-18T18:19:25-05:00",
   "artifact_count": 643,
   "artifacts": [
     {
@@ -9418,12 +9418,13 @@
       "domain": "knowledge:workflow-lessons",
       "status": "CANDIDATE / untested. Owner requested preservation, not execution.",
       "date": null,
-      "sha256": "2b8a6e752b0f080a72b0dee58d8aa26a34c58f85114bd50e0ae6afafeb36dc9b",
+      "sha256": "8e0fa32be90d811ffe3bc883969d894319976ec13962961073b25ead33128b27",
       "headings": [
         "South Korea AI for All — research candidates (2026-12-18)",
         "Source trail",
         "Reported claims, not runtime acceptance",
-        "F35 relevance and next checkpoint"
+        "F35 relevance and next checkpoint",
+        "2026-12-18 — Public research landing released"
       ]
     },
     {
