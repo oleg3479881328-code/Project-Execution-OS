@@ -11,3 +11,7 @@ GitHub Actions artifact list and download PASS, artifact 16775945299 from run 49
 
 ## Checkpoints 5–6 and montage
 Owner screenshots show both usage balances 100%, credits 0, Instant selected after Drive handoff and previous OpenSCAD STL smoke. Prior turn reported archive integrity and watertight geometry PASS. Current local FFmpeg 7.1.5 montage uses existing documented FFmpeg route: three synthetic 2s scenes, title, generated sine audio with fades, H264/AAC 1280x720 24fps 6s 144 video frames; full decode PASS. SHA256 5feb646567f0965d77fbf7e1333f853e854dcdc5420debd1e86e11aa29391e11. Blender absent from PATH; photorealistic rendering not tested. No new Actions run or Chrome installation acceptance. No new usage measurement after montage. Technical smoke only, not production artistic acceptance.
+
+
+## Real wedding media checkpoint — 2026-12-19 local
+Existing AI VIDEO EDITING workflow, no new engine. Drive No Borders inventory 74 episodes; 13 retrieved, prior reported visual selection of 8. Preview independently decoded in full: H264 960x660 18 fps 24 s, no audio. Drive delivery https://drive.google.com/file/d/1sZBcNotxaiS7zIx9xR733Mm4qxikXy2c/view, parent 1tGIX-rKI-4B0Eadz_dZ6DsS2zKWqxctT, 7264892 bytes, local and Drive SHA256 match 2e937a12249c94ef9a6a9681f6039677eda4dfa0700ea8d1bf7b7094f45894cb. Preview only; full 74 episode analysis, music, artistic acceptance and current usage counters pending. No source changes.
