@@ -23,3 +23,7 @@ Rhythm MP4 delivered to https://drive.google.com/file/d/1q8CR9f4dYRSuSVINkNX-oPN
 
 ## Checkpoint 9 and vertical delivery
 Screenshot: Instant selected, five-hour 99%, weekly 100%, credits 0; unchanged displayed percentages from checkpoint 8. Vertical MP4 delivered https://drive.google.com/file/d/1IsJfFUKqrwWuozBuUOb28dCWEm1pTxhH/view; 20317120 bytes, Drive SHA256 matches recorded local SHA256 0630ff89230b8e3d2c108d90a873851de4d192c61ea84414c2d2bf736bef00e2. Technical delivery PASS; artistic reframing and full source analysis pending. No claim of exact zero metering.
+
+
+## Figma native editing smoke
+Starter plan, View seat; isolated design file https://www.figma.com/design/ryq7KZ0h6ZfsjKTZEfCPN7. Create file, inspect empty page, create native vertical auto-layout frame 1:2, text 1:3, rectangle 1:4, edit text and resize rectangle to 280x56. Independent persisted readback pass=true, native children verified. Visual QA, variables, components, and variants not yet tested. No existing design modified. Usage checkpoint pending.
