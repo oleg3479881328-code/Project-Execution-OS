@@ -19,3 +19,7 @@ Existing AI VIDEO EDITING workflow, no new engine. Drive No Borders inventory 74
 
 ## Rhythm delivery and vertical derivative
 Rhythm MP4 delivered to https://drive.google.com/file/d/1q8CR9f4dYRSuSVINkNX-oPN_KuzEqNQc/view, 7858846 bytes, local and Drive SHA256 match 00c2c0c0ed258e35050271050c71247ba0cdf0102d91b12481d7d92863392fba; full decode PASS. Checkpoint 8 screenshot: Instant, 99% five-hour, 100% weekly, zero credits; user confirmed concurrent work in another chat, attribution unknown. Vertical derivative rendered with native FFmpeg scale/pad preserving landscape composition (black bars), 1080x1920 H264/AAC, 432 frames, 24s, 20317120 bytes, full decode PASS, SHA256 0630ff89230b8e3d2c108d90a873851de4d192c61ea84414c2d2bf736bef00e2. Local only; artistic acceptance and full inventory analysis pending.
+
+
+## Checkpoint 9 and vertical delivery
+Screenshot: Instant selected, five-hour 99%, weekly 100%, credits 0; unchanged displayed percentages from checkpoint 8. Vertical MP4 delivered https://drive.google.com/file/d/1IsJfFUKqrwWuozBuUOb28dCWEm1pTxhH/view; 20317120 bytes, Drive SHA256 matches recorded local SHA256 0630ff89230b8e3d2c108d90a873851de4d192c61ea84414c2d2bf736bef00e2. Technical delivery PASS; artistic reframing and full source analysis pending. No claim of exact zero metering.
