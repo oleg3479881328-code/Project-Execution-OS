@@ -15,3 +15,7 @@ Owner screenshots show both usage balances 100%, credits 0, Instant selected aft
 
 ## Real wedding media checkpoint — 2026-12-19 local
 Existing AI VIDEO EDITING workflow, no new engine. Drive No Borders inventory 74 episodes; 13 retrieved, prior reported visual selection of 8. Preview independently decoded in full: H264 960x660 18 fps 24 s, no audio. Drive delivery https://drive.google.com/file/d/1sZBcNotxaiS7zIx9xR733Mm4qxikXy2c/view, parent 1tGIX-rKI-4B0Eadz_dZ6DsS2zKWqxctT, 7264892 bytes, local and Drive SHA256 match 2e937a12249c94ef9a6a9681f6039677eda4dfa0700ea8d1bf7b7094f45894cb. Preview only; full 74 episode analysis, music, artistic acceptance and current usage counters pending. No source changes.
+
+
+## Rhythm delivery and vertical derivative
+Rhythm MP4 delivered to https://drive.google.com/file/d/1q8CR9f4dYRSuSVINkNX-oPN_KuzEqNQc/view, 7858846 bytes, local and Drive SHA256 match 00c2c0c0ed258e35050271050c71247ba0cdf0102d91b12481d7d92863392fba; full decode PASS. Checkpoint 8 screenshot: Instant, 99% five-hour, 100% weekly, zero credits; user confirmed concurrent work in another chat, attribution unknown. Vertical derivative rendered with native FFmpeg scale/pad preserving landscape composition (black bars), 1080x1920 H264/AAC, 432 frames, 24s, 20317120 bytes, full decode PASS, SHA256 0630ff89230b8e3d2c108d90a873851de4d192c61ea84414c2d2bf736bef00e2. Local only; artistic acceptance and full inventory analysis pending.
