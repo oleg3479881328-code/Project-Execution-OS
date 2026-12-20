@@ -27,3 +27,7 @@ Screenshot: Instant selected, five-hour 99%, weekly 100%, credits 0; unchanged d
 
 ## Figma native editing smoke
 Starter plan, View seat; isolated design file https://www.figma.com/design/ryq7KZ0h6ZfsjKTZEfCPN7. Create file, inspect empty page, create native vertical auto-layout frame 1:2, text 1:3, rectangle 1:4, edit text and resize rectangle to 280x56. Independent persisted readback pass=true, native children verified. Visual QA, variables, components, and variants not yet tested. No existing design modified. Usage checkpoint pending.
+
+
+## Checkpoints 10–11 and spreadsheet smoke
+Checkpoint 10 after Figma and checkpoint 11 after XLSX creation: displayed five-hour 99%, weekly 100%, credits 0. User screenshot confirms XLSX preview values 20,40,60 and total 120. Native Sheets import returned INVALID_ARGUMENT twice; native creation and recalculation not verified. No exact zero-metering claim.
