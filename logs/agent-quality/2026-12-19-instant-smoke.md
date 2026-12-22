@@ -31,3 +31,7 @@ Starter plan, View seat; isolated design file https://www.figma.com/design/ryq7K
 
 ## Checkpoints 10–11 and spreadsheet smoke
 Checkpoint 10 after Figma and checkpoint 11 after XLSX creation: displayed five-hour 99%, weekly 100%, credits 0. User screenshot confirms XLSX preview values 20,40,60 and total 120. Native Sheets import returned INVALID_ARGUMENT twice; native creation and recalculation not verified. No exact zero-metering claim.
+
+
+## Checkpoint 12 and Canva smoke
+Screenshot Instant selected, five-hour 100%, weekly 100%, credits 0. Canva search, isolated one-page copy DAHeZ7ePxLo, structured native element read and draft transaction 3714869807788390049 succeeded. Draft title Instant Capability QA — Canva, text QA/test returned by edit tool; status applied_unverified. Visual comparison and explicit approval required before commit; export not tested. Original unchanged.
