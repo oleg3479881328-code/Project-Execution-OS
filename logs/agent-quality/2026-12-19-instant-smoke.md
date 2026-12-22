@@ -35,3 +35,7 @@ Checkpoint 10 after Figma and checkpoint 11 after XLSX creation: displayed five-
 
 ## Checkpoint 12 and Canva smoke
 Screenshot Instant selected, five-hour 100%, weekly 100%, credits 0. Canva search, isolated one-page copy DAHeZ7ePxLo, structured native element read and draft transaction 3714869807788390049 succeeded. Draft title Instant Capability QA — Canva, text QA/test returned by edit tool; status applied_unverified. Visual comparison and explicit approval required before commit; export not tested. Original unchanged.
+
+
+## Wix dual-account and Actions read probe
+Live Wix and Olga account lists each returned the same five site IDs, including Origami 261217 1530. Read-only PASS; no native editor mutation or account isolation proven. Actions run 49326406157 jobs 151783328257 and 151783328890 returned success. Historical run only; no new compute dispatched. Existing rerun tool is scoped to failed/cancelled jobs; neither qualifies. No direct workflow dispatch action found in live tool discovery. No production changes. Usage checkpoint pending.
